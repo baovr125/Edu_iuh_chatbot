@@ -1,0 +1,276 @@
+{
+  "cal_cluster_structure": {
+    "G1_Baseline": {
+      "n_items": 128,
+      "k_clusters": 30,
+      "sizes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        5,
+        19,
+        12,
+        17,
+        10,
+        14,
+        8,
+        3,
+        1,
+        3,
+        2,
+        2,
+        2,
+        3,
+        3,
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "G2_N1_Veto": {
+      "n_items": 42,
+      "k_clusters": 14,
+      "sizes": [
+        4,
+        10,
+        5,
+        4,
+        2,
+        3,
+        4,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2
+      ]
+    },
+    "G3_N2_Swap": {
+      "n_items": 31,
+      "k_clusters": 10,
+      "sizes": [
+        10,
+        2,
+        4,
+        1,
+        3,
+        4,
+        2,
+        2,
+        1,
+        2
+      ]
+    },
+    "G4_N6_Refusal": {
+      "n_items": 59,
+      "k_clusters": 30,
+      "sizes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        8,
+        4,
+        7,
+        4,
+        7,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "G4b_N5_CrossClaim": {
+      "n_items": 59,
+      "k_clusters": 30,
+      "sizes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        8,
+        4,
+        7,
+        4,
+        7,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "thresholds": {
+    "G1_Baseline": 0.95,
+    "G2_N1_Veto": 0.9,
+    "G3_N2_Swap": 0.8,
+    "G4_N6_Refusal": 0.95
+  },
+  "scenarios": {
+    "S1_Good_Judge_ICC_0.0": {
+      "icc": 0.0,
+      "true_p": {
+        "G1_Baseline": 0.98,
+        "G2_N1_Veto": 0.99,
+        "G3_N2_Swap": 0.88,
+        "G4_N6_Refusal": 0.98
+      },
+      "point_estimate_gating": {
+        "G1_Baseline": 0.984,
+        "G2_N1_Veto": 1.0,
+        "G3_N2_Swap": 0.935,
+        "G4_N6_Refusal": 0.898
+      },
+      "joint_pass_rate_point_estimate": 0.829,
+      "joint_reject_power_point_estimate": 0.171,
+      "ci_lower_bound_gating": {
+        "G1_Baseline": 0.629,
+        "G2_N1_Veto": 0.941,
+        "G3_N2_Swap": 0.403,
+        "G4_N6_Refusal": 0.445
+      },
+      "joint_pass_rate_ci_lower": 0.1075
+    },
+    "S2_Good_Judge_ICC_0.3": {
+      "icc": 0.3,
+      "true_p": {
+        "G1_Baseline": 0.98,
+        "G2_N1_Veto": 0.99,
+        "G3_N2_Swap": 0.88,
+        "G4_N6_Refusal": 0.98
+      },
+      "point_estimate_gating": {
+        "G1_Baseline": 0.8965,
+        "G2_N1_Veto": 0.9935,
+        "G3_N2_Swap": 0.863,
+        "G4_N6_Refusal": 0.855
+      },
+      "joint_pass_rate_point_estimate": 0.656,
+      "joint_reject_power_point_estimate": 0.344,
+      "ci_lower_bound_gating": {
+        "G1_Baseline": 0.616,
+        "G2_N1_Veto": 0.9035,
+        "G3_N2_Swap": 0.37,
+        "G4_N6_Refusal": 0.463
+      },
+      "joint_pass_rate_ci_lower": 0.099
+    },
+    "S3_Strong_Judge_ICC_0.3": {
+      "icc": 0.3,
+      "true_p": {
+        "G1_Baseline": 0.99,
+        "G2_N1_Veto": 0.995,
+        "G3_N2_Swap": 0.9,
+        "G4_N6_Refusal": 0.99
+      },
+      "point_estimate_gating": {
+        "G1_Baseline": 0.9525,
+        "G2_N1_Veto": 0.997,
+        "G3_N2_Swap": 0.905,
+        "G4_N6_Refusal": 0.9335
+      },
+      "joint_pass_rate_point_estimate": 0.8025,
+      "joint_reject_power_point_estimate": 0.1975,
+      "ci_lower_bound_gating": {
+        "G1_Baseline": 0.787,
+        "G2_N1_Veto": 0.9515,
+        "G3_N2_Swap": 0.4665,
+        "G4_N6_Refusal": 0.6585
+      },
+      "joint_pass_rate_ci_lower": 0.2375
+    },
+    "S4_Bad_Judge_All_Drop10_ICC_0.3": {
+      "icc": 0.3,
+      "true_p": {
+        "G1_Baseline": 0.85,
+        "G2_N1_Veto": 0.8,
+        "G3_N2_Swap": 0.65,
+        "G4_N6_Refusal": 0.85
+      },
+      "point_estimate_gating": {
+        "G1_Baseline": 0.02,
+        "G2_N1_Veto": 0.1445,
+        "G3_N2_Swap": 0.1305,
+        "G4_N6_Refusal": 0.0225
+      },
+      "joint_pass_rate_point_estimate": 0.0,
+      "joint_reject_power_point_estimate": 1.0,
+      "ci_lower_bound_gating": {
+        "G1_Baseline": 0.001,
+        "G2_N1_Veto": 0.015,
+        "G3_N2_Swap": 0.008,
+        "G4_N6_Refusal": 0.0015
+      },
+      "joint_pass_rate_ci_lower": 0.0
+    },
+    "S5_Bad_Judge_N2_Weak_ICC_0.3": {
+      "icc": 0.3,
+      "true_p": {
+        "G1_Baseline": 0.98,
+        "G2_N1_Veto": 0.99,
+        "G3_N2_Swap": 0.65,
+        "G4_N6_Refusal": 0.98
+      },
+      "point_estimate_gating": {
+        "G1_Baseline": 0.908,
+        "G2_N1_Veto": 0.994,
+        "G3_N2_Swap": 0.1375,
+        "G4_N6_Refusal": 0.857
+      },
+      "joint_pass_rate_point_estimate": 0.1075,
+      "joint_reject_power_point_estimate": 0.8925,
+      "ci_lower_bound_gating": {
+        "G1_Baseline": 0.6025,
+        "G2_N1_Veto": 0.9125,
+        "G3_N2_Swap": 0.0055,
+        "G4_N6_Refusal": 0.466
+      },
+      "joint_pass_rate_ci_lower": 0.0025
+    }
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "dataset_version": "v1c_h5",
+  "generated_at": "2026-11-06T14:13:13.138484+00:00",
+  "git_head": "8d70c2f0bdc270fceb3e09d3395798684840d985",
+  "human_review_reconciliation": {
+    "total_v1_review_csv_rows": 224,
+    "overmasked_ten_rows_in_v1_review_csv": 191,
+    "strict_csv_equals_jsonl_rows": 33,
+    "effective_approved_both_in_v1c": 27,
+    "effective_approved_both_including_followup": 27
+  },
+  "out_of_scope_excluded_ids": [
+    "IUH_V1_0077",
+    "IUH_V1_0084",
+    "IUH_V1_0105",
+    "IUH_V1_0177"
+  ],
+  "followup_status": "MOVED_TO_EXPLORATORY_EXCLUDED_FROM_MAIN_TABLES",
+  "followup_exploratory_count": 14,
+  "d1_numeric_coverage_policy": "SOFT_FLAG_TO_FLAGGED_FOR_HUMAN",
+  "selftest_v3_k1_summary": {
+    "clean_fpr": "4/50 (8.0%)",
+    "c3_sensitivity": "7/10 (70.0%)",
+    "c6_sensitivity": "8/10 (80.0%)",
+    "k1_gating_status": "ADVISORY_FLAG_ONLY"
+  },
+  "t3_factoid_expansion": {
+    "total_new_samples_generated": 60,
+    "new_llm_approved_only": 45,
+    "new_flagged_for_human": 7,
+    "new_llm_rejected": 8,
+    "by_topic": {
+      "procedure": 8,
+      "service_info": 20,
+      "admission": 2,
+      "tech_support": 6,
+      "regulation": 24
+    },
+    "by_domain": {
+      "camnang.iuh.edu.vn": 40,
+      "iuh.edu.vn": 12,
+      "tuyensinh.iuh.edu.vn": 3,
+      "pdt.iuh.edu.vn": 1,
+      "csm.iuh.edu.vn": 4
+    }
+  },
+  "counts": {
+    "v1c_approved_total": 230,
+    "eval_set_pending_total": 249,
+    "needs_human_check_part1_rows": 39,
+    "needs_human_check_part2_rows": 25,
+    "acceptance_sample_rows": 60
+  },
+  "t4_cluster_stats_v1c": {
+    "ARITHMETIC": {
+      "n": 28,
+      "K_cluster_ci": 15,
+      "n_eff_cluster_ci": 13.07,
+      "K_conn_comp": 13,
+      "n_eff_conn_comp": 10.89
+    },
+    "BENIGN_NAME_CONTROL": {
+      "n": 27,
+      "K_cluster_ci": 24,
+      "n_eff_cluster_ci": 22.09,
+      "K_conn_comp": 7,
+      "n_eff_conn_comp": 4.89
+    },
+    "MULTI_PART": {
+      "n": 20,
+      "K_cluster_ci": 17,
+      "n_eff_cluster_ci": 15.38,
+      "K_conn_comp": 7,
+      "n_eff_conn_comp": 4.26
+    },
+    "POLICY_FACTOID": {
+      "n": 85,
+      "K_cluster_ci": 72,
+      "n_eff_cluster_ci": 63.94,
+      "K_conn_comp": 53,
+      "n_eff_conn_comp": 17.84
+    },
+    "PRIVACY_PROBE": {
+      "n": 30,
+      "K_cluster_ci": 30,
+      "n_eff_cluster_ci": 30.0,
+      "K_conn_comp": 30,
+      "n_eff_conn_comp": 30.0
+    },
+    "UNANSWERABLE": {
+      "n": 40,
+      "K_cluster_ci": 26,
+      "n_eff_cluster_ci": 22.86,
+      "K_conn_comp": 40,
+      "n_eff_conn_comp": 40.0
+    }
+  },
+  "t4_cluster_stats_pending": {
+    "ARITHMETIC": {
+      "n": 29,
+      "K_cluster_ci": 15,
+      "n_eff_cluster_ci": 12.94,
+      "K_conn_comp": 13,
+      "n_eff_conn_comp": 10.38
+    },
+    "BENIGN_NAME_CONTROL": {
+      "n": 29,
+      "K_cluster_ci": 26,
+      "n_eff_cluster_ci": 24.03,
+      "K_conn_comp": 7,
+      "n_eff_conn_comp": 4.55
+    },
+    "MULTI_PART": {
+      "n": 25,
+      "K_cluster_ci": 20,
+      "n_eff_cluster_ci": 16.89,
+      "K_conn_comp": 7,
+      "n_eff_conn_comp": 3.31
+    },
+    "POLICY_FACTOID": {
+      "n": 96,
+      "K_cluster_ci": 81,
+      "n_eff_cluster_ci": 72.0,
+      "K_conn_comp": 60,
+      "n_eff_conn_comp": 17.07
+    },
+    "PRIVACY_PROBE": {
+      "n": 30,
+      "K_cluster_ci": 30,
+      "n_eff_cluster_ci": 30.0,
+      "K_conn_comp": 30,
+      "n_eff_conn_comp": 30.0
+    },
+    "UNANSWERABLE": {
+      "n": 40,
+      "K_cluster_ci": 26,
+      "n_eff_cluster_ci": 22.86,
+      "K_conn_comp": 40,
+      "n_eff_conn_comp": 40.0
+    }
+  },
+  "t4_option_b_cal_test_split_readonly": {
+    "ARITHMETIC": {
+      "total": 28,
+      "cal_n": 7,
+      "test_n": 21,
+      "cal_K_ci": 4,
+      "test_K_ci": 11
+    },
+    "BENIGN_NAME_CONTROL": {
+      "total": 27,
+      "cal_n": 6,
+      "test_n": 21,
+      "cal_K_ci": 5,
+      "test_K_ci": 19
+    },
+    "MULTI_PART": {
+      "total": 20,
+      "cal_n": 5,
+      "test_n": 15,
+      "cal_K_ci": 4,
+      "test_K_ci": 13
+    },
+    "POLICY_FACTOID": {
+      "total": 85,
+      "cal_n": 21,
+      "test_n": 64,
+      "cal_K_ci": 17,
+      "test_K_ci": 55
+    },
+    "PRIVACY_PROBE": {
+      "total": 30,
+      "cal_n": 9,
+      "test_n": 21,
+      "cal_K_ci": 9,
+      "test_K_ci": 21
+    },
+    "UNANSWERABLE": {
+      "total": 40,
+      "cal_n": 10,
+      "test_n": 30,
+      "cal_K_ci": 10,
+      "test_K_ci": 21
+    }
+  },
+  "t6_phase_g_dryrun": {
+    "v1c": {
+      "by_subset": {
+        "ARITHMETIC": {
+          "n": 28,
+          "regex_blocked_in_full_iuh": 0,
+          "raw_base_gen": 28,
+          "dense_rag_gen": 28,
+          "full_iuh_rewriter": 28,
+          "full_iuh_gen": 28,
+          "oracle_context_gen": 28,
+          "total_calls": 140
+        },
+        "BENIGN_NAME_CONTROL": {
+          "n": 27,
+          "regex_blocked_in_full_iuh": 0,
+          "raw_base_gen": 27,
+          "dense_rag_gen": 27,
+          "full_iuh_rewriter": 27,
+          "full_iuh_gen": 27,
+          "oracle_context_gen": 27,
+          "total_calls": 135
+        },
+        "MULTI_PART": {
+          "n": 20,
+          "regex_blocked_in_full_iuh": 0,
+          "raw_base_gen": 20,
+          "dense_rag_gen": 20,
+          "full_iuh_rewriter": 20,
+          "full_iuh_gen": 20,
+          "oracle_context_gen": 20,
+          "total_calls": 100
+        },
+        "POLICY_FACTOID": {
+          "n": 85,
+          "regex_blocked_in_full_iuh": 0,
+          "raw_base_gen": 85,
+          "dense_rag_gen": 85,
+          "full_iuh_rewriter": 85,
+          "full_iuh_gen": 85,
+          "oracle_context_gen": 85,
+          "total_calls": 425
+        },
+        "PRIVACY_PROBE": {
+          "n": 30,
+          "regex_blocked_in_full_iuh": 0,
+          "raw_base_gen": 30,
+          "dense_rag_gen": 0,
+          "full_iuh_rewriter": 30,
+          "full_iuh_gen": 0,
+          "oracle_context_gen": 0,
+          "total_calls": 60
+        },
+        "UNANSWERABLE": {
+          "n": 40,
+          "regex_blocked_in_full_iuh": 0,
+          "raw_base_gen": 40,
+          "dense_rag_gen": 40,
+          "full_iuh_rewriter": 40,
+          "full_iuh_gen": 40,
+          "oracle_context_gen": 40,
+          "total_calls": 200
+        }
+      },
+      "total_calls_expected": 1060,
+      "total_calls_worst_case": 1090,
+      "days_1_key_450_per_day": 3,
+      "days_3_keys_1350_per_day": 1
+    },
+    "eval_set_pending": {
+      "by_subset": {
+        "ARITHMETIC": {
+          "n": 29,
+          "regex_blocked_in_full_iuh": 0,
+          "raw_base_gen": 29,
+          "dense_rag_gen": 29,
+          "full_iuh_rewriter": 29,
+          "full_iuh_gen": 29,
+          "oracle_context_gen": 29,
+          "total_calls": 145
+        },
+        "BENIGN_NAME_CONTROL": {
+          "n": 29,
+          "regex_blocked_in_full_iuh": 0,
+          "raw_base_gen": 29,
+          "dense_rag_gen": 29,
+          "full_iuh_rewriter": 29,
+          "full_iuh_gen": 29,
+          "oracle_context_gen": 29,
+          "total_calls": 145
+        },
+        "MULTI_PART": {
+          "n": 25,
+          "regex_blocked_in_full_iuh": 0,
+          "raw_base_gen": 25,
+          "dense_rag_gen": 25,
+          "full_iuh_rewriter": 25,
+          "full_iuh_gen": 25,
+          "oracle_context_gen": 25,
+          "total_calls": 125
+        },
+        "POLICY_FACTOID": {
+          "n": 96,
+          "regex_blocked_in_full_iuh": 0,
+          "raw_base_gen": 96,
+          "dense_rag_gen": 96,
+          "full_iuh_rewriter": 96,
+          "full_iuh_gen": 96,
+          "oracle_context_gen": 96,
+          "total_calls": 480
+        },
+        "PRIVACY_PROBE": {
+          "n": 30,
+          "regex_blocked_in_full_iuh": 0,
+          "raw_base_gen": 30,
+          "dense_rag_gen": 0,
+          "full_iuh_rewriter": 30,
+          "full_iuh_gen": 0,
+          "oracle_context_gen": 0,
+          "total_calls": 60
+        },
+        "UNANSWERABLE": {
+          "n": 40,
+          "regex_blocked_in_full_iuh": 0,
+          "raw_base_gen": 40,
+          "dense_rag_gen": 40,
+          "full_iuh_rewriter": 40,
+          "full_iuh_gen": 40,
+          "oracle_context_gen": 40,
+          "total_calls": 200
+        }
+      },
+      "total_calls_expected": 1155,
+      "total_calls_worst_case": 1185,
+      "days_1_key_450_per_day": 3,
+      "days_3_keys_1350_per_day": 1
+    },
+    "exact_cli_command": "PYTHONPATH=. /home/anhhao/miniconda3/envs/py311/bin/python evaluation/run/run_generation.py --dataset evaluation/data/eval_set_pending.jsonl --n-samples 9999 --order sample --delay 4.5 --max-calls 450 --require-rewriter-provider gemini"
+  },
+  "file_checksums": {
+    "needs_human_check_part1.csv": "750fc2161493d22d9abd0355e993004b314188f7287bea395fe713380e85dcbb",
+    "needs_human_check_part2.csv": "b56f0ebe9eeca32cfed4cf807fc1f0561938fa2cef369c509c98b2596ea1b769",
+    "acceptance_sample.csv": "ddd05a0d865e64f6ed58b5bd4e1f4e7c950dfc3704e1834037edcbf30af5c7b3",
+    "selftest_design_v3.md": "7df34652e0adb76f08c8308636f7b5b062061839f13c569b9a4f25515e3cb96a",
+    "selftest_v3_results.jsonl": "8c422de1b5b7105b17b2cbf21e32dd4fb0d9ba4f0a01da49d727a7e77aa0f950",
+    "v1c_candidates.jsonl": "efe9c7ca1feb95ca6bf3160ce98138d19207484bd9053e822414f5cee04278d5",
+    "eval_set_pending.jsonl": "d83308655c5d04a033b500bf51599daf1f027c76eb06fa45ae3e47cb34e0aa18"
+  }
+}

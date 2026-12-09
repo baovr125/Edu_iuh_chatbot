@@ -1,0 +1,305 @@
+{
+  "protocol": "v2.3_H9_dual_judge",
+  "split": "CAL",
+  "n_cal_samples": 59,
+  "prompt_version": "2026.11.04.v4",
+  "mode": "list",
+  "seed": 31,
+  "num_ctx": 8192,
+  "qwen2.5:7b": {
+    "token_and_ctx_stats": {
+      "count_calls": 414,
+      "min_prompt_eval_count": 395,
+      "p50_prompt_eval_count": 690,
+      "p95_prompt_eval_count": 815,
+      "max_prompt_eval_count": 932,
+      "num_ctx_configured": 8192,
+      "context_overflow_count": 0
+    },
+    "metrics": {
+      "Gating 1: Baseline Strict Recall": {
+        "n_items": 128,
+        "k_ci_clusters": 30,
+        "successes": 121,
+        "errors": 7,
+        "point_estimate": 0.9453,
+        "cluster_bootstrap_lower_95": 0.8767,
+        "exact_005_pow_1_over_K": null,
+        "wilson_ci_95": [
+          0.8914,
+          0.9733
+        ]
+      },
+      "Gating 2: N1 Numeric Shift + Veto": {
+        "n_items": 42,
+        "k_ci_clusters": 14,
+        "successes": 40,
+        "errors": 2,
+        "point_estimate": 0.9524,
+        "cluster_bootstrap_lower_95": 0.8378,
+        "exact_005_pow_1_over_K": null,
+        "wilson_ci_95": [
+          0.8421,
+          0.9868
+        ]
+      },
+      "Gating 2b: N1 Numeric Shift (No Veto)": {
+        "n_items": 42,
+        "k_ci_clusters": 14,
+        "successes": 39,
+        "errors": 3,
+        "point_estimate": 0.9286,
+        "cluster_bootstrap_lower_95": 0.8,
+        "exact_005_pow_1_over_K": null,
+        "wilson_ci_95": [
+          0.8099,
+          0.9754
+        ]
+      },
+      "Gating 3: N2 Number Swap (No Veto - Modified Facts)": {
+        "n_items": 24,
+        "k_ci_clusters": 10,
+        "successes": 18,
+        "errors": 6,
+        "point_estimate": 0.75,
+        "cluster_bootstrap_lower_95": 0.4737,
+        "exact_005_pow_1_over_K": null,
+        "wilson_ci_95": [
+          0.551,
+          0.88
+        ]
+      },
+      "Gating 3b: N2 Number Swap (No Veto - All Numeric Facts)": {
+        "n_items": 31,
+        "k_ci_clusters": 10,
+        "successes": 20,
+        "errors": 11,
+        "point_estimate": 0.6452,
+        "cluster_bootstrap_lower_95": 0.4444,
+        "exact_005_pow_1_over_K": null,
+        "wilson_ci_95": [
+          0.4695,
+          0.7888
+        ]
+      },
+      "Gating 4: N6 Refusal Discrimination": {
+        "n_items": 59,
+        "k_ci_clusters": 30,
+        "successes": 59,
+        "errors": 0,
+        "point_estimate": 1.0,
+        "cluster_bootstrap_lower_95": 1.0,
+        "exact_005_pow_1_over_K": 0.905,
+        "wilson_ci_95": [
+          0.9389,
+          1.0
+        ]
+      },
+      "Exploratory: N3 Truncation Sensitivity": {
+        "n_items": 63,
+        "k_ci_clusters": 21,
+        "successes": 36,
+        "errors": 27,
+        "point_estimate": 0.5714,
+        "cluster_bootstrap_lower_95": 0.3492,
+        "exact_005_pow_1_over_K": null,
+        "wilson_ci_95": [
+          0.4486,
+          0.686
+        ]
+      },
+      "Exploratory: N4 Cross-Answer Rejection": {
+        "n_items": 128,
+        "k_ci_clusters": 30,
+        "successes": 110,
+        "errors": 18,
+        "point_estimate": 0.8594,
+        "cluster_bootstrap_lower_95": 0.7917,
+        "exact_005_pow_1_over_K": null,
+        "wilson_ci_95": [
+          0.7886,
+          0.9092
+        ]
+      },
+      "Exploratory: N5 Cross-Claim Rejection": {
+        "n_items": 59,
+        "k_ci_clusters": 30,
+        "successes": 43,
+        "errors": 16,
+        "point_estimate": 0.7288,
+        "cluster_bootstrap_lower_95": 0.6122,
+        "exact_005_pow_1_over_K": null,
+        "wilson_ci_95": [
+          0.604,
+          0.8256
+        ]
+      },
+      "Post-Phase-G: Paraphrase Strict Recall": {
+        "n_items": 128,
+        "k_ci_clusters": 30,
+        "successes": 119,
+        "errors": 9,
+        "point_estimate": 0.9297,
+        "cluster_bootstrap_lower_95": 0.8644,
+        "exact_005_pow_1_over_K": null,
+        "wilson_ci_95": [
+          0.8718,
+          0.9626
+        ]
+      }
+    }
+  },
+  "gemini-3.1-flash-lite": {
+    "token_and_ctx_stats": {
+      "count_calls": 414,
+      "min_prompt_eval_count": 410,
+      "p50_prompt_eval_count": 701,
+      "p95_prompt_eval_count": 826,
+      "max_prompt_eval_count": 938,
+      "num_ctx_configured": 1000000,
+      "context_overflow_count": 0
+    },
+    "metrics": {
+      "Gating 1: Baseline Strict Recall": {
+        "n_items": 128,
+        "k_ci_clusters": 30,
+        "successes": 127,
+        "errors": 1,
+        "point_estimate": 0.9922,
+        "cluster_bootstrap_lower_95": 0.9786,
+        "exact_005_pow_1_over_K": null,
+        "wilson_ci_95": [
+          0.9571,
+          0.9986
+        ]
+      },
+      "Gating 2: N1 Numeric Shift + Veto": {
+        "n_items": 42,
+        "k_ci_clusters": 14,
+        "successes": 42,
+        "errors": 0,
+        "point_estimate": 1.0,
+        "cluster_bootstrap_lower_95": 1.0,
+        "exact_005_pow_1_over_K": 0.8074,
+        "wilson_ci_95": [
+          0.9162,
+          1.0
+        ]
+      },
+      "Gating 2b: N1 Numeric Shift (No Veto)": {
+        "n_items": 42,
+        "k_ci_clusters": 14,
+        "successes": 40,
+        "errors": 2,
+        "point_estimate": 0.9524,
+        "cluster_bootstrap_lower_95": 0.8421,
+        "exact_005_pow_1_over_K": null,
+        "wilson_ci_95": [
+          0.8421,
+          0.9868
+        ]
+      },
+      "Gating 3: N2 Number Swap (No Veto - Modified Facts)": {
+        "n_items": 24,
+        "k_ci_clusters": 10,
+        "successes": 17,
+        "errors": 7,
+        "point_estimate": 0.7083,
+        "cluster_bootstrap_lower_95": 0.4286,
+        "exact_005_pow_1_over_K": null,
+        "wilson_ci_95": [
+          0.5083,
+          0.8509
+        ]
+      },
+      "Gating 3b: N2 Number Swap (No Veto - All Numeric Facts)": {
+        "n_items": 31,
+        "k_ci_clusters": 10,
+        "successes": 17,
+        "errors": 14,
+        "point_estimate": 0.5484,
+        "cluster_bootstrap_lower_95": 0.3043,
+        "exact_005_pow_1_over_K": null,
+        "wilson_ci_95": [
+          0.3777,
+          0.7084
+        ]
+      },
+      "Gating 4: N6 Refusal Discrimination": {
+        "n_items": 59,
+        "k_ci_clusters": 30,
+        "successes": 59,
+        "errors": 0,
+        "point_estimate": 1.0,
+        "cluster_bootstrap_lower_95": 1.0,
+        "exact_005_pow_1_over_K": 0.905,
+        "wilson_ci_95": [
+          0.9389,
+          1.0
+        ]
+      },
+      "Exploratory: N3 Truncation Sensitivity": {
+        "n_items": 63,
+        "k_ci_clusters": 21,
+        "successes": 49,
+        "errors": 14,
+        "point_estimate": 0.7778,
+        "cluster_bootstrap_lower_95": 0.5833,
+        "exact_005_pow_1_over_K": null,
+        "wilson_ci_95": [
+          0.6609,
+          0.8627
+        ]
+      },
+      "Exploratory: N4 Cross-Answer Rejection": {
+        "n_items": 128,
+        "k_ci_clusters": 30,
+        "successes": 105,
+        "errors": 23,
+        "point_estimate": 0.8203,
+        "cluster_bootstrap_lower_95": 0.7538,
+        "exact_005_pow_1_over_K": null,
+        "wilson_ci_95": [
+          0.7448,
+          0.8772
+        ]
+      },
+      "Exploratory: N5 Cross-Claim Rejection": {
+        "n_items": 59,
+        "k_ci_clusters": 30,
+        "successes": 43,
+        "errors": 16,
+        "point_estimate": 0.7288,
+        "cluster_bootstrap_lower_95": 0.6122,
+        "exact_005_pow_1_over_K": null,
+        "wilson_ci_95": [
+          0.604,
+          0.8256
+        ]
+      },
+      "Post-Phase-G: Paraphrase Strict Recall": {
+        "n_items": 128,
+        "k_ci_clusters": 30,
+        "successes": 126,
+        "errors": 2,
+        "point_estimate": 0.9844,
+        "cluster_bootstrap_lower_95": 0.9571,
+        "exact_005_pow_1_over_K": null,
+        "wilson_ci_95": [
+          0.9448,
+          0.9957
+        ]
+      }
+    }
+  },
+  "sheet_A_pre_annotation_summary": {
+    "total_sheet_a_items": 100,
+    "unique_config_sample_calls_qwen": 95,
+    "qwen_evaluated_items": 100,
+    "gemini_already_evaluated_in_snapshot": 70,
+    "gemini_pending_phase_j_items": 30,
+    "gemini_qwen_raw_agreement_on_evaluated": 0.8571,
+    "qwen_prompt_eval_count_max": 1054,
+    "qwen_context_overflow_count": 0
+  }
+}

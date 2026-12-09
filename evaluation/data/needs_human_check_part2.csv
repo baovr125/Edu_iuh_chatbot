@@ -1,0 +1,463 @@
+﻿id,subset,kind,câu hỏi,đáp án đánh số S1..Sn,facts,evidence_spans,parent đầy đủ <=2500 ký tự,lý do LLM nghi,reviewer_verdict,error_type,notes
+IUH_V1_0057,POLICY_FACTOID,existing_k1_flagged,số cột điểm học phần thực hành IUH,"S1: Đối với các học phần thực hành từ 3 tín chỉ trở lên tại IUH, sinh viên cần có đủ 5 cột điểm.
+S2: Điểm tổng kết sẽ được tính bằng trung bình cộng của tất cả các cột điểm này.",Học phần thực hành từ 3 tín chỉ trở lên yêu cầu 5 cột điểm. | Điểm tổng kết là trung bình cộng của các cột điểm thực hành.,"phải có 5 cột điểm đối với các học phần có từ 3 tín chỉ trở lên | Điểm tổng kết của học phần thí nghiệm, thực hành là điểm trung bình cộng của các cột điểm thực hành","**3. Đối với học phần thí nghiệm, thực hành được tính điểm như sau:**
+Điểm thực hành phải có 3 cột điểm đối với các học phần có từ 1 đến 2 tín chỉ và >>>phải có 5 cột điểm đối với các học phần có từ 3 tín chỉ trở lên<<<. >>>Điểm tổng kết của học phần thí nghiệm, thực hành là điểm trung bình cộng của các cột điểm thực hành<<< trong lớp học phần. Các sinh viên cùng lớp học thực hành phải có số cột điểm thực hành bằng nhau.",K1_ADVISORY_INCOMPLETE(missing=1: Điểm thực hành phải có 3 cột điểm đối với các học phần có từ 1 đến 2 tín chỉ),FIX,MISSING_KEY_INFO,"[AI] Câu hỏi hỏi chung 'số cột điểm học phần thực hành' nhưng đáp án chỉ nêu trường hợp từ 3 tín chỉ trở lên (5 cột), thiếu trường hợp 1–2 tín chỉ (3 cột). K1 đúng. | Đề xuất sửa: S1: Học phần thực hành có 1–2 tín chỉ phải có 3 cột điểm; từ 3 tín chỉ trở lên phải có 5 cột điểm. S2: Điểm tổng kết là trung bình cộng các cột điểm thực hành trong lớp học phần."
+IUH_V1_0070,POLICY_FACTOID,existing_k1_flagged,Sinh viên Trường cần đạt học lực tính theo điểm trung bình chung tích lũy tối thiểu là bao nhiêu để đăng ký học chương trình thứ hai theo điều kiện có điểm từ 2.00 trở lên?,"S1: Để đăng ký học chương trình thứ hai theo điều kiện a, sinh viên cần đạt học lực tính theo ĐTBCTL từ 2.50 trở lên.
+S2: Còn theo điều kiện b, sinh viên cần đạt học lực tính theo ĐTBCTL từ 2.00 trở lên (theo thang điểm 4).","Theo điều kiện a, sinh viên cần đạt học lực tính theo ĐTBCTL từ 2.50 trở lên. | Theo điều kiện b, sinh viên cần đạt học lực tính theo ĐTBCTL từ 2.00 trở lên theo thang điểm 4.",a) Học lực tính theo ĐTBCTL từ 2.50 trở lên *(theo thang điểm 4)* | b) Học lực tính theo ĐTBCTL từ 2.00 trở lên *(theo thang điểm 4)*,"Trong quá trình học tập tại Trường, nếu có đủ điều kiện và khả năng, sinh viên có thể đăng ký học thêm một chương trình thứ hai để khi tốt nghiệp được cấp hai văn bằng.
+
+Sinh viên chỉ được đăng ký học chương trình thứ hai kể từ khi đã được xếp trình độ năm thứ hai của chương trình thứ nhất. Tại thời điểm đăng ký, sinh viên phải đáp ứng 1 trong 2 điều kiện sau:
+
+>>>a) Học lực tính theo ĐTBCTL từ 2.50 trở lên *(theo thang điểm 4)*<<< và đáp ứng ngưỡng bảo đảm chất lượng của chương trình thứ hai trong năm tuyển sinh;
+
+
+>>>b) Học lực tính theo ĐTBCTL từ 2.00 trở lên *(theo thang điểm 4)*<<< và đáp ứng điều kiện trúng tuyển của chương trình thứ hai trong năm tuyển sinh.
+
+Lưu ý:
+
+- Trong quá trình sinh viên học cùng lúc hai chương trình, nếu điểm trung bình chung tích lũy của chương trình thứ nhất đạt dưới 2.00
+
+(theo thang điểm 4)
+
+hoặc sinh viên thuộc diện bị cảnh báo kết quả học tập thì phải dừng học chương trình thứ hai ở học kỳ tiếp theo.
+
+- Thời gian tối đa được phép học tập tại Trường đối với sinh viên học cùng lúc hai chương trình là thời gian tối đa quy định cho chương trình thứ nhất.
+
+- Khi học chương trình thứ hai, sinh viên được công nhận kết quả học tập của những học phần có nội dung và khối lượng kiến thức tương đương có trong chương trình thứ nhất.
+
+- Sinh viên chỉ được đăng ký xét tốt nghiệp chương trình thứ hai nếu có đủ điều kiện tốt nghiệp ở chương trình thứ nhất.",K1_ADVISORY_INCOMPLETE(missing=1: b) Học lực tính theo ĐTBCTL từ 2.00 trở lên *(theo thang điểm 4)* và đáp ứng điều kiện trúng tuyển của chương trình thứ hai trong năm tuyển sinh.),FIX,AMBIGUOUS_QUESTION,"[AI] Câu hỏi tự chứa đáp án ('tối thiểu bao nhiêu… theo điều kiện có điểm từ 2.00 trở lên?'). Đáp án cũng thiếu điều kiện đi kèm (ngưỡng bảo đảm chất lượng / điều kiện trúng tuyển) và mốc năm thứ hai. Nội dung trùng với 0281 → có thể DROP thay vì FIX. | Đề xuất sửa: Câu hỏi: 'Sinh viên cần điều kiện gì về ĐTBCTL để đăng ký học chương trình thứ hai?' | Đáp án: từ năm thứ hai; (a) ≥ 2.50 + ngưỡng bảo đảm chất lượng, hoặc (b) ≥ 2.00 + điều kiện trúng tuyển của chương trình thứ hai trong năm tuyển sinh."
+IUH_V1_0092,MULTI_PART,existing_k1_flagged,"Dạ thầy cô cho em hỏi hai vấn đề: Thứ nhất, dạ, xin hỏi quý cơ quan, phí bảo hiểm trong các giao dịch bảo hiểm sẽ được căn cứ vào đâu để quy định cụ thể và có thể được tính toán lại vào thời điểm nào ạ? Thứ hai, theo Quy tắc Bảo hiểm Sức khỏe Học sinh - Sinh viên tại IUH, PVI mất bao lâu để xử lý xong yêu cầu bồi thường sau khi nhận đủ giấy tờ?","S1: Phí bảo hiểm được quy định cụ thể trong Hợp đồng hoặc Giấy chứng nhận bảo hiểm dựa trên cơ sở Biểu phí bảo hiểm của Quy tắc bảo hiểm.
+S2: Ngoài ra, khoản phí này có thể được tính toán lại vào thời điểm tái tục bảo hiểm.
+S3: Đồng thời, đối với vấn đề thứ hai: Đối với Quy tắc Bảo hiểm Sức khỏe Học sinh - Sinh viên, Bảo hiểm PVI sẽ xử lý hồ sơ yêu cầu chi trả trong vòng 15 ngày.
+S4: Thời gian này được tính kể từ lúc đơn vị nhận được hồ sơ đầy đủ và hợp lệ.",Phí bảo hiểm được quy định cụ thể trong Hợp đồng hoặc Giấy chứng nhận bảo hiểm. | Việc quy định này dựa trên cơ sở Biểu phí bảo hiểm của Quy tắc bảo hiểm. | Phí bảo hiểm có thể được tính toán lại vào thời điểm tái tục bảo hiểm. | Bảo hiểm PVI xử lý hồ sơ bồi thường trong 15 ngày. | Thời hạn 15 ngày bắt đầu từ khi nhận đủ hồ sơ hợp lệ.,"Phí bảo hiểm được quy định cụ thể trong Hợp đồng / Giấy chứng nhận bảo hiểm trên cơ sở Biểu phí bảo hiểm của Quy tắc bảo hiểm này. | Phí bảo hiểm có thể được tính toán lại vào thời điểm tái tục bảo hiểm. | Bảo hiểm PVI sẽ giải quyết hồ sơ yêu cầu chi trả bảo hiểm trong vòng 15 ngày kể từ ngày nhận được hồ sơ đầy đủ, hợp lệ","**3. Phí bảo hiểm**
+>>>Phí bảo hiểm được quy định cụ thể trong Hợp đồng / Giấy chứng nhận bảo hiểm trên cơ sở Biểu phí bảo hiểm của Quy tắc bảo hiểm này.<<<
+
+Phí bảo hiểm phải được thanh toán theo thời hạn thanh toán được ghi trong Hợp đồng / Giấy chứng nhận bảo hiểm và phù hợp với quy định của pháp luật.
+
+>>>Phí bảo hiểm có thể được tính toán lại vào thời điểm tái tục bảo hiểm.<<<
+
+---
+
+**II. Hiệu lực bảo hiểm**
+3. Thời hạn giải quyết bồi thường, thời hạn khiếu nại và khởi kiện
+>>>Bảo hiểm PVI sẽ giải quyết hồ sơ yêu cầu chi trả bảo hiểm trong vòng 15 ngày kể từ ngày nhận được hồ sơ đầy đủ, hợp lệ<<<, trừ khi có thỏa thuận khác bằng văn bản.
+Số tiền bảo hiểm được trả cho Người được bảo hiểm hoặc cho Người thụ hưởng của Người được bảo hiểm.
+Thời hạn khởi kiện liên quan đến Hợp đồng bảo hiểm là 03 năm kể từ ngày phát sinh tranh chấp.
+Bất kỳ tranh chấp nào phát sinh giữa các bên, nếu không được giải quyết bằng hình thức thương lượng, sẽ được chuyển đến Tòa án có thẩm quyền ở Việt Nam để giải quyết.
+
+TỔNG GIÁM ĐỐC
+Phạm Anh Đức
+
+Bảo hiểm PVI - Quy tắc Bảo hiểm Sức khỏe Học sinh - Sinh viên
+11",K1_ADVISORY_INCOMPLETE(missing=1: Phí bảo hiểm có thể được tính toán lại vào thời điểm tái tục bảo hiểm.),FIX,UNNATURAL_QUESTION,"[AI] Nội dung đúng gốc. K1 báo nhầm: S2 đã có ý 'tính lại vào thời điểm tái tục'. Lỗi duy nhất: 'Thứ nhất, dạ, xin hỏi quý cơ quan,…' — sinh viên hỏi trường mà xưng 'quý cơ quan', lại chèn lời chào giữa câu ghép. Tùy chọn: thêm 'trừ khi có thỏa thuận khác bằng văn bản' vào S4. | Đề xuất sửa: Vế 1: 'phí bảo hiểm sức khỏe sinh viên được quy định căn cứ vào đâu và có thể được tính lại vào thời điểm nào?'"
+IUH_V1_0141,ARITHMETIC,existing_k1_flagged,"Ê mọi người, tui tính tham gia chương trình chuyển tiếp du học ASU mà thấy học phí dự kiến còn lại là 9.300 USD một năm, mà tui tính học 4 năm ở bển thì tổng tiền học phí phải đóng là bao nhiêu vậy?","S1: Để tính tổng học phí cần đóng trong 4 năm tại Mỹ, ta lấy học phí dự kiến còn lại mỗi năm nhân với số năm học.
+S2: Công thức: 9.300 USD * 4 năm = 37.200 USD.","Học phí dự kiến còn lại tại Mỹ là 9.300 USD mỗi năm. | Thời gian học tại ASU theo chương trình là 3 năm hoặc 2 năm tùy ngành, nhưng nếu tính cho tổng cộng 4 năm tại Mỹ theo giả thiết tình huống thì nhân lên.",Học phí dự kiến còn lại: 9.300 USD/năm học tại Mỹ.,"**V. Nhóm ngành/Ngành xét tuyển**
+| **CHƯƠNG TRÌNH CHUYỂN TIẾP DU HỌC VỚI ĐẠI HỌC ANGELO STATE UNIVERSITY (ASU) của HOA KỲ** ( *Du học Mỹ* ) Sinh viên trúng tuyển đại học chính quy các ngành tương ứng có thể đăng ký tham gia chương trình chuyển tiếp du học tại Mỹ (Trường đại học Angelo State - ASU) để tiếp tục học giai đoạn 2 tại Mỹ. **Bằng cấp** : Do trường ASU cấp. Trường hợp không đủ điều kiện chuyển tiếp, sinh viên tiếp tục học chương trình đại học chính quy và nhận bằng do IUH cấp. **Học bổng** : Tổ chức Giáo dục Toàn cầu Ellacy (EGE) cam kết cấp học bổng từ 60% đến 90% học phí cho chương trình này. >>>Học phí dự kiến còn lại: 9.300 USD/năm học tại Mỹ.<<< |
+| | **Ngành học tại ASU** | **Thời gian đào tạo** | | |
+| 1 | Quản trị kinh doanh; Kinh doanh quốc tế; Tài chính; Khoa học máy tính; An ninh mạng; Kỹ thuật xây dựng; Kỹ thuật cơ khí; Sinh học; Hóa học; Ngôn ngữ Anh | **1** Năm học tại IUH, | | |
+| **3** Năm học tại ASU | | |
+| 2 | Quản trị kinh doanh; Marketing; Kinh doanh quốc tế; Tài chính; Khoa học máy tính | **2** Năm học tại IUH, | | |
+| **2** Năm học tại ASU | | |",K1_ADVISORY_INCOMPLETE(missing=1: Học phí dự kiến còn lại: 9.300 USD/năm học tại Mỹ.),FIX,OTHER,"[AI] Tiền đề sai (FALSE_PREMISE): gốc chỉ có lộ trình 1 năm IUH + 3 năm ASU hoặc 2+2, không có lộ trình 4 năm ở Mỹ. Đáp án nhân 9.300 × 4 mà không cảnh báo, nên dễ gây hiểu sai. Phép tính 37.200 thì đúng. | Đề xuất sửa: Đổi câu hỏi thành '…học 3 năm ở bển…' → S2: 9.300 USD × 3 = 27.900 USD (lộ trình 1+3)."
+IUH_V1_0143,ARITHMETIC,existing_k1_flagged,"Dạ thầy cô cho em hỏi, em đăng ký một học phần có 3 tín chỉ lý thuyết thì tổng cộng em phải học bao nhiêu tiết lý thuyết và tương ứng với tổng số bao nhiêu giờ học tập chuẩn theo quy định của trường vậy ạ?","S1: Theo quy định, một tín chỉ lý thuyết tương đương với 15 tiết học lý thuyết.
+S2: Với học phần 3 tín chỉ lý thuyết, tổng số tiết học lý thuyết sinh viên phải học là: 3 * 15 = 45 tiết.",Một tín chỉ lý thuyết quy định bằng 15 tiết học lý thuyết. | Học phần 3 tín chỉ lý thuyết tương ứng với 45 tiết học lý thuyết.,Một tín chỉ được quy định bằng 15 tiết học lý thuyết,"**6. Tín chỉ**
+:
+
+Tín chỉ là đơn vị dùng để đo lường khối lượng kiến thức, kỹ năng và kết quả học tập mà người học đã tích lũy được trong một khoảng thời gian nhất định.
+
+a) Một tín chỉ được tính tương đương 50 giờ học tập của sinh viên, bao gồm cả thời gian dự giờ giảng, giờ học có hướng dẫn, tự học, nghiên cứu, trải nghiệm và dự kiểm tra, đánh giá;
+
+b) >>>Một tín chỉ được quy định bằng 15 tiết học lý thuyết<<<; 30 tiết thực hành, thí nghiệm tại các phòng thực hành – thí nghiệm, phòng chuyên đề; 45 tiết làm chuyên đề, đồ án, khóa luận tốt nghiệp hoặc 60 giờ thực tập tại doanh nghiệp. Một tiết học lý thuyết, thực hành có thời lượng 50 phút. Trong các trường hợp khác, Hiệu trưởng sẽ quy định thời lượng học tập của một tín chỉ.","K1_ADVISORY_INCOMPLETE(missing=1: a) Một tín chỉ được tính tương đương 50 giờ học tập của sinh viên, bao gồm cả thời gian dự giờ giảng, giờ học có hướng dẫn, tự học, nghiên cứu, trải nghiệm và dự kiểm tra, đánh giá;)",FIX,MISSING_KEY_INFO,"[AI] Câu hỏi hỏi cả số tiết và số giờ học tập; đáp án chỉ trả lời số tiết (45). Thiếu: 1 tín chỉ = 50 giờ học tập → 3 × 50 = 150 giờ. K1 đúng. | Đề xuất sửa: Thêm S3: 'Một tín chỉ tương đương 50 giờ học tập của sinh viên, nên 3 tín chỉ = 3 × 50 = 150 giờ học tập.'"
+IUH_V1_0145,ARITHMETIC,existing_k1_flagged,"Trời ơi, em đang lo quá không biết môn Lập trình C của em có 3 tín chỉ lý thuyết thì tổng cộng phải học bao nhiêu tiết và tính ra bao nhiêu giờ học tập chuẩn theo quy định của trường nhỉ?","S1: Theo quy định, một tín chỉ lý thuyết được quy định bằng 15 tiết học.
+S2: Với học phần 3 tín chỉ lý thuyết, tổng số tiết học là: 3 * 15 = 45 tiết.",Học phần 3 tín chỉ lý thuyết có tổng số tiết là 45 tiết. | Một tín chỉ lý thuyết được quy định bằng 15 tiết học.,Một tín chỉ được quy định bằng 15 tiết học lý thuyết,"**6. Tín chỉ**
+:
+
+Tín chỉ là đơn vị dùng để đo lường khối lượng kiến thức, kỹ năng và kết quả học tập mà người học đã tích lũy được trong một khoảng thời gian nhất định.
+
+a) Một tín chỉ được tính tương đương 50 giờ học tập của sinh viên, bao gồm cả thời gian dự giờ giảng, giờ học có hướng dẫn, tự học, nghiên cứu, trải nghiệm và dự kiểm tra, đánh giá;
+
+b) >>>Một tín chỉ được quy định bằng 15 tiết học lý thuyết<<<; 30 tiết thực hành, thí nghiệm tại các phòng thực hành – thí nghiệm, phòng chuyên đề; 45 tiết làm chuyên đề, đồ án, khóa luận tốt nghiệp hoặc 60 giờ thực tập tại doanh nghiệp. Một tiết học lý thuyết, thực hành có thời lượng 50 phút. Trong các trường hợp khác, Hiệu trưởng sẽ quy định thời lượng học tập của một tín chỉ.",K1_ADVISORY_INCOMPLETE(missing=1: Một tín chỉ được tính tương đương 50 giờ học tập của sinh viên),FIX,MISSING_KEY_INFO,"[AI] Cùng lỗi với 0143. Gần trùng 0143 (cùng parent, cùng phép tính) → nên cân nhắc DROP một mẫu để không đếm trùng. | Đề xuất sửa: Thêm S3: '3 tín chỉ × 50 giờ = 150 giờ học tập.'"
+IUH_V1_0148,ARITHMETIC,existing_k1_flagged,"Trời ơi, em vừa phải tạm dừng việc học ở IUH để đi thi hành nghĩa vụ quân sự đúng 18 tháng và có đầy đủ giấy tờ xác nhận. Không biết là thời gian học tập tối đa của em sẽ được cộng thêm bao nhiêu tháng theo đúng quy định vậy ạ?","S1: Theo quy định, sinh viên tạm dừng học do tham gia lực lượng vũ trang nhân dân thì thời gian học tập tối đa được cộng thêm bằng thời gian đã tạm dừng do thi hành nghĩa vụ đối với quốc gia (tối đa không quá 2 năm).
+S2: Do đó, thời gian được cộng thêm là đúng bằng thời gian sinh viên đã tạm dừng là 18 tháng.",Sinh viên tạm dừng học để thi hành nghĩa vụ quân sự được cộng thêm thời gian học tập tối đa bằng thời gian đã tạm dừng. | Thời gian cộng thêm tối đa không quá 2 năm. | Thời gian học tập tối đa của sinh viên được cộng thêm 18 tháng.,thời gian học tập tối đa được cộng thêm bằng thời gian đã tạm dừng do thi hành nghĩa vụ đối với quốc gia (tối đa không quá 2 năm),"**2. Gia hạn thời gian học tập**
+Các trường hợp sinh viên được gia hạn thời gian học tập:
+
+a) Sinh viên tạm dừng học do tham gia lực lượng vũ trang nhân dân (thi hành nghĩa vụ quân sự, nghĩa vụ công an nhân dân, dân quân tự vệ): >>>thời gian học tập tối đa được cộng thêm bằng thời gian đã tạm dừng do thi hành nghĩa vụ đối với quốc gia (tối đa không quá 2 năm)<<< và được căn cứ theo các minh chứng do các cơ quan, tổ chức có thẩm quyền cấp;
+
+b) Trong các trường hợp đặc biệt, Hiệu trưởng xem xét quyết định kéo dài thời gian đào tạo cho sinh viên, nhưng không vượt quá 02 lần thời gian chính khóa của khóa đào tạo tương ứng.
+
+**1.**Trong quá trình học tập tại Trường, nếu có đủ điều kiện và khả năng, sinh viên có thể đăng ký học thêm một chương trình thứ hai để khi tốt nghiệp được cấp hai văn bằng hoặc học thêm các học phần ngoài CTĐT của ngành đang học để bổ sung kiến thức.","K1_ADVISORY_INCOMPLETE(missing=1: được căn cứ theo các minh chứng do các cơ quan, tổ chức có thẩm quyền cấp)",OK,,"[AI] 18 tháng ≤ 2 năm → được cộng 18 tháng, đúng. K1 báo thiếu ý 'minh chứng', nhưng câu hỏi đã nói có đủ giấy tờ."
+IUH_V1_0226,POLICY_FACTOID,t3_new_factoid_llm_rejected,Sinh viên là người dân tộc thiểu số rất ít người ở vùng khó khăn cần chuẩn bị những giấy tờ gì để xác nhận?,"S1: Sinh viên là người dân tộc thiểu số rất ít người ở vùng có điều kiện kinh tế - xã hội khó khăn hoặc đặc biệt khó khăn cần chuẩn bị bản sao giấy khai sinh, giấy xác nhận thông tin về cư trú do Công an địa phương cấp, và giấy xác nhận ở vùng khó khăn do Ủy ban nhân dân xã, phường, đặc khu trực thuộc cấp tỉnh cấp.","Sinh viên là người dân tộc thiểu số rất ít người ở vùng khó khăn cần chuẩn bị bản sao giấy khai sinh. | Cần có giấy xác nhận thông tin về cư trú do Công an địa phương cấp. | Cần có giấy xác nhận ở vùng khó khăn do Ủy ban nhân dân xã, phường, đặc khu trực thuộc cấp tỉnh cấp.","- Bản sao giấy khai sinh;
+- Giấy xác nhận thông tin về cư trú do Công an địa phương cấp;","- Bản sao giấy khai sinh.
+5. Sinh viên là người dân tộc thiểu số rất ít người theo quy định của Chính phủ ở vùng có điều kiện kinh tế - xã hội khó khăn hoặc đặc biệt khó khăn theo quy định hiện hành của cơ quan có thẩm quyền.
+>>>- Bản sao giấy khai sinh;
+- Giấy xác nhận thông tin về cư trú do Công an địa phương cấp;<<<
+- Giấy xác nhận ở vùng có điều kiện kinh tế - xã hội khó khăn hoặc đặc biệt khó khăn theo quy định hiện hành do Ủy ban nhân dân xã, phường, đặc khu trực thuộc cấp tỉnh cấp.",R1_LLM_REJECTED,OK,,Người dùng xác nhận câu hỏi và đáp án đúng theo ý định thiết kế của tập test.
+IUH_V1_0227,POLICY_FACTOID,t3_new_factoid_llm_approved_only,Xin hỏi sinh viên cần thực hiện những thao tác cụ thể nào để bắt đầu làm bài cho mỗi phần thi thử trên hệ thống?,"S1: Để bắt đầu làm bài cho mỗi phần thi thử, sinh viên cần xem mô tả thời gian mở và đóng bài thi được hiển thị dưới mỗi phần thi.
+S2: Sau đó, sinh viên chọn 'Attempt quiz' rồi tiếp tục chọn 'Bắt đầu làm bài' để hệ thống kích hoạt thời gian làm bài.",Sinh viên xem mô tả thời gian mở và đóng bài thi dưới mỗi phần thi. | Sinh viên chọn 'Attempt quiz' rồi chọn 'Bắt đầu làm bài' để bắt đầu.,Sinh viên Chọn “Attempt quiz” -> Chọn “Bắt đầu làm bài”,"###### *2.2. Hướng dẫn vào bài thi và cách làm bài:*
+Sinh viên chọn menu “Các khóa học của tôi” để vào lớp thi thử. Sinh viên thuộc ca thi thử nào thì vào ca thi thử đó.
+
+Trước mỗi phần thi, sẽ có phần Kiểm tra thiết bị, SV click chọn nút phát để nghe đoạn âm thanh, điều chỉnh âm lượng tai nghe cho phù hợp.
+
+Sau khi kiểm tra thiết bị đã ổn định, SV bắt đầu vào làm bài thi theo thời gian cho phép. Bài thi sẽ có 2 phần: Phần Đọc và Phần Nghe. Sinh viên chọn từng phần thi để bắt đầu làm bài thi thử.
+
+Dưới mỗi phần thi có mô tả thời gian mở và đóng bài thi (Opened – Closes), >>>Sinh viên Chọn “Attempt quiz” -> Chọn “Bắt đầu làm bài”<<<
+
+Ở mỗi phần thi sẽ có tổng thời gian cho phép. Ví dụ: Phần thi Đọc có 40 phút, khi SV bắt đầu bấm vào nút “Bắt đầu làm bài”, 40 phút sẽ bắt đầu kích hoạt và đếm ngược cho đến khi hết thời gian. Do đó, SV phải canh chỉnh thời gian sao cho hợp lý để hoàn thành Phần thi tốt nhất.
+
+Sau khi hoàn tất trả lời các câu hỏi, nếu còn thời gian cho phép, hệ thống sẽ hiển thị Tổng quan bài làm để SV kiểm tra lại. Nếu chắc chắn về Bài làm thì SV chọn Nộp bài và kết thúc phần thi. Nếu hết thời gian cho phép, hệ thống sẽ tự động nộp bài và lưu với những kết quả SV đã làm.
+
+SV chuyển đến phần thi Nghe bằng cách chọn vào menu mở rộng phía bên trái của lớp thi hoặc Quay về lại Lớp thi rồi Click chọn Phần thi Nghe.
+
+Tương tự phần thi Đọc, Sinh viên Chọn “Attempt quiz” -> Chọn “Bắt đầu làm bài” Với Phần thi Nghe cũng sẽ có đồng hồ thời gian đếm ngược. SV lưu ý thời gian làm bài.
+
+Sau khi hoàn tất trả lời các câu hỏi để kết thúc phần thi Nghe, SV cũng bấm Nộp bài và kết thúc, SV kiểm tra tổng quan lại bài làm nếu còn thời gian cho phép tương tự như phần thi Đọc.",K1_ADVISORY_INCOMPLETE(missing=1: Sinh viên chọn từng phần thi để bắt đầu làm bài thi thử.),FIX,MISSING_KEY_INFO,"[AI] Đáp án bỏ bước 'chọn từng phần thi (Đọc/Nghe)' trước khi Attempt quiz (K1 đúng). S1 'cần xem mô tả thời gian' là diễn giải nhẹ, chấp nhận được. | Đề xuất sửa: S1: 'Sinh viên chọn phần thi (Đọc hoặc Nghe); dưới mỗi phần có mô tả thời gian mở/đóng.' S2 giữ nguyên."
+IUH_V1_0229,POLICY_FACTOID,t3_new_factoid_llm_approved_only,Sinh viên cần thực hiện những thao tác và lưu ý gì khi sử dụng chức năng đăng ký email trên hệ thống?,"S1: Khi sử dụng chức năng đăng ký email, sinh viên cần cập nhật chính xác số điện thoại và email cá nhân để hỗ trợ kích hoạt tài khoản trong lần đăng nhập đầu tiên cũng như lấy lại mật khẩu khi bị quên.
+S2: Sau đó, sinh viên phải đọc điều khoản, tích chọn vào mục đồng ý và nhấn nút đăng ký.",Sinh viên cần cập nhật chính xác số điện thoại và email cá nhân trên hệ thống. | Thông tin này dùng để kích hoạt tài khoản trong lần đăng nhập đầu tiên và lấy lại mật khẩu khi quên. | Sinh viên phải tích vào mục chấp nhận điều khoản sử dụng email và nhấn nút đăng ký.,"sinh viên cần bổ sung hoặc cập nhật lại số điện thoại và email cá nhân vào biểu mẫu đăng ký. | sinh viên cần xem điều khoản và tích vào mục 
+ “Tôi đã đọc hiểu và chấp nhận các điều khoản sử
+ dụng email” và nhấn nút 
+ Đăng
+ ký","###### Bước 2: Đăng ký tài khoản
+Sau khi đăng nhập thành công, sinh viên chọn chức năng **ĐĂNG KÝ EMAIL**
+
+Hệ thống sẽ tự động điền thông tin cá nhân của sinh viên, >>>sinh viên cần bổ sung hoặc cập nhật lại số điện thoại và email cá nhân vào biểu mẫu đăng ký.<<<
+
+Lưu
+
+ý:
+
+Số điện thoại và Email này dùng để hỗ trợ người dùng kích hoạt tài khoản
+
+trong lần đăng nhập đầu tiên cũng như lấy lại mật khẩu khi bị quên vì
+
+vậy cần điền chính xác thông tin
+
+Sau khi điền đầy đủ thông tin, sinh viên cần xem điều khoản và tích vào mục
+ **“Tôi đã đọc hiểu và chấp nhận các điều khoản sử
+ dụng email”** và nhấn nút **Đăng
+ ký**",K1_ADVISORY_INCOMPLETE(missing=1: sinh viên chọn chức năng **ĐĂNG KÝ EMAIL**),OK,,"[AI] Khớp gốc (cập nhật SĐT/email cá nhân + mục đích; tích điều khoản; nhấn Đăng ký). K1 báo thiếu bước 'chọn chức năng ĐĂNG KÝ EMAIL', nhưng câu hỏi đã giả định đang dùng chức năng này."
+IUH_V1_0230,POLICY_FACTOID,t3_new_factoid_flagged_for_human,Mục lục của tài liệu hướng dẫn hệ thống có bao nhiêu nội dung chính được liệt kê?,"S1: Mục lục của tài liệu hướng dẫn hệ thống liệt kê tổng cộng 4 nội dung chính bao gồm: Giới thiệu, Tổng quan về sản phẩm, Giới thiệu các chức năng, và Hướng dẫn sử dụng các chức năng hệ thống.","Mục lục của tài liệu hướng dẫn hệ thống có 4 nội dung chính. | Các nội dung chính gồm Giới thiệu, Tổng quan về sản phẩm, Giới thiệu các chức năng, và Hướng dẫn sử dụng các chức năng hệ thống.","1.
+GIỚI THIỆU | 4.
+HƯỚNG DẪN SỬ DỤNG CÁC CHỨC NĂNG HỆ THỐNG","2/24
+MỤC LỤC
+>>>1.
+GIỚI THIỆU<<< .................................................................................................................... 3
+1.1.
+Mục đích và ý nghĩa của Tài liệu ............................................................................. 3
+1.2.
+Phạm vi áp dụng ....................................................................................................... 3
+1.3.
+Các thuật ngữ và từ viết tắt ....................................................................................... 3
+2.
+TỔNG QUAN VỀ SẢN PHẨM ...................................................................................... 3
+2.1.
+Tổng quan về sản phẩm ............................................................................................ 3
+2.2.
+Đầu mối hỗ trợ, hướng dẫn sử dụng ......................................................................... 3
+2.3.
+Các nội dung khác .................................................................................................... 3
+3.
+GIỚI THIỆU CÁC CHỨC NĂNG ................................................................................ 3
+3.1.
+Các chức năng trong Phân hệ ................................................................................... 3
+>>>4.
+HƯỚNG DẪN SỬ DỤNG CÁC CHỨC NĂNG HỆ THỐNG<<< ..................................... 4
+4.1.
+Tra cứu thông tin ...................................................................................................... 4
+4.1.1.
+Tra cứu mã xét tuyển đợt tuyển sinh ....................................................................... 4
+4.1.2.
+Tra cứu điểm thi ĐGNL/Tư duy/... ......................................................................... 6
+4.1.3.
+Tra cứu thông tin tuyển thẳng ................................................................................ 7
+4.1.4.
+Tra cứu kết quả sơ tuyển ........................................................................................ 7
+4.1.5.
+Tra cứu kết quả xét tuyển và xác nhận nhập học ................................................... 8
+4.2.
+Danh sách chứng chỉ ngoại ngữ................................................................................ 9
+4.2.1.
+Thêm chứng chỉ ngoại ngữ bổ sung ........................................................................ 9
+4.3.
+Đăng ký thông tin xét tuyển sinh ............................................................................ 11
+4.3.1.
+Thêm nguyện vọng ................................................................................................",D1_SOFT_FLAG_MISSING_NUMS(['1.0']),DROP,UNNATURAL_QUESTION,"[AI] Câu hỏi meta về mục lục tài liệu ('có bao nhiêu nội dung chính'); 'tài liệu hướng dẫn hệ thống' không rõ là hệ thống nào. Sinh viên không hỏi kiểu này, và mẫu không có giá trị tư vấn."
+IUH_V1_0242,POLICY_FACTOID,t3_new_factoid_llm_rejected,Thư viện số của Trường Đại học Công nghiệp Thành phố Hồ Chí Minh hiện đang cung cấp khoảng bao nhiêu tài liệu điện tử toàn văn và sinh viên có thể thực hiện những bước nào để truy cập đọc trực tuyến?,"S1: Thư viện số IUH hiện có hơn 20.000 tài liệu điện tử toàn văn bao gồm các bài nghiên cứu, tạp chí và luận văn.
+S2: Để đọc trực tuyến, sinh viên cần truy cập website https://thuvienso.iuh.edu.vn, sau đó gõ tìm tài liệu cần thiết và nhấp vào đường link để đọc.",Thư viện số IUH có hơn 20.000 tài liệu điện tử toàn văn. | Sinh viên truy cập website https://thuvienso.iuh.edu.vn để tìm kiếm. | Nhấp vào đường link tài liệu tìm được để đọc trực tuyến.,"Thư viện số IUH có hơn 20,000 tài liệu điện tử toàn văn | Bước 1: Truy cập website Thư viện số https://thuvienso.iuh.edu.vn/
+
+Bước 2: Gõ tài liệu cần tìm.
+
+Bước 3: Nhấp vào đường link tài liệu tìm được và đọc trực tuyến.","###### THƯ VIỆN SỐ
+>>>Thư viện số IUH có hơn 20,000 tài liệu điện tử toàn văn<<<, bao gồm các bài nghiên cứu, tạp chí chuyên ngành, đồ án tốt nghiệp, đề tài nghiên cứu khoa học, luận văn thạc sĩ, luận án tiến sĩ... đáp ứng tối đa nhu cầu học tập, nghiên cứu của sinh viên. học viên và giảng viên.
+
+**Bước 1:** Truy cập website Thư viện số **https://thuvienso.iuh.edu.vn/**
+
+**Bước 2:** Gõ tài liệu cần tìm.
+
+**Bước 3:** Nhấp vào đường link tài liệu tìm được và đọc trực tuyến.",R1_LLM_REJECTED,OK,,"[AI] 'hơn 20.000' và '20,000' là cùng một số (khác dấu phân cách). Các bước truy cập khớp gốc. [SUY ĐOÁN] Số liệu có thể thay đổi theo thời gian."
+IUH_V1_0247,POLICY_FACTOID,t3_new_factoid_flagged_for_human,Thư viện Trường Đại học Công nghiệp Thành phố Hồ Chí Minh (IUH) hiện đang cung cấp tổng cộng bao nhiêu cơ sở dữ liệu trực tuyến bản quyền?,"S1: Thư viện hiện cung cấp tổng cộng 06 cơ sở dữ liệu trực tuyến bản quyền.
+S2: Trong đó bao gồm 04 cơ sở dữ liệu tiếng Anh và 02 cơ sở dữ liệu tiếng Việt.",Thư viện cung cấp tổng cộng 06 cơ sở dữ liệu trực tuyến bản quyền. | Trong đó có 04 cơ sở dữ liệu tiếng Anh và 02 cơ sở dữ liệu tiếng Việt.,"Thư viện cung cấp 06 cơ sở dữ liệu trực tuyến (04 tiếng Anh, 02 tiếng Việt)","###### CƠ SỞ DỮ LIỆU BẢN QUYỀN
+>>>Thư viện cung cấp 06 cơ sở dữ liệu trực tuyến (04 tiếng Anh, 02 tiếng Việt)<<<, cho phép bạn đọc truy cập hàng triệu tài liệu học thuật bản quyền như bài báo khoa học, chương - sách chuyên ngành và tiêu chuẩn kỹ thuật từ các nhà xuất bản uy tín như IEEE Xplore, SpringerLink, ProQuest,...
+
+Bước 1: Truy cập website Thư viện [**https://lib.iuh.edu.vn/**](https://lib.iuh.edu.vn/) , chọn menu **CSDL bản quyền** hoặc truy cập **https://lib.iuh.edu.vn/services/category?cat=csdl**
+
+Bước 2: Chọn cơ sở dữ liệu cần truy cập
+
+Bước 3: Bấm vào **""Truy cập ngay""** để xem hướng dẫn chi tiết.","R1_FLAGGED(fwd=ALL_SUPPORTED, adv=UNSUPPORTED_STATEMENT)",OK,,"[AI] 06 CSDL (04 tiếng Anh, 02 tiếng Việt) khớp gốc. [SUY ĐOÁN] Số liệu có thể thay đổi theo thời gian."
+IUH_V1_0254,POLICY_FACTOID,t3_new_factoid_llm_rejected,Trời ơi không biết những ngành học nào tại trường sẽ được xem xét để cấp học bổng tuyển sinh vậy ạ?,"S1: Theo quy định về học bổng tuyển sinh, các ngành được xét bao gồm những ngành có tỷ lệ sinh viên nữ dưới 2% tính tại thời điểm trúng tuyển nhập học, sinh viên thuộc lớp cử nhân hoặc kỹ sư tài năng, cùng các đối tượng đạt giải học sinh giỏi, khoa học kỹ thuật hoặc tốt nghiệp trường chuyên và con của giáo viên, cán bộ nhân viên hoặc có người thân đang học tập tại trường.","Học bổng tuyển sinh áp dụng cho các ngành có tỷ lệ sinh viên nữ dưới 2% tính tại thời điểm trúng tuyển nhập học. | Học bổng cũng xét cho sinh viên thuộc lớp cử nhân, kỹ sư tài năng. | Các đối tượng đạt giải học sinh giỏi, khoa học kỹ thuật, tốt nghiệp trường chuyên hoặc là con giáo viên, cán bộ viên chức, người lao động và có anh chị em đang học tại trường cũng được xét.","Các ngành có tỷ lệ sinh viên nữ dưới 2% tính tại thời điểm trúng tuyển nhập học. | Sinh viên thuộc lớp cử nhân, kỹ sư tài năng.","###### Học bổng tuyển sinh
+**Đối tượng xét:** Sinh viên mới trúng tuyển nhập học vào Trường
+ đáp ứng một trong các điều kiện sau:
+
+
+ - Đạt giải trong các kỳ thi học sinh giỏi cấp tỉnh/thành phố trở lên; đạt giải
+ Khoa học kỹ thuật cấp tỉnh/thành phố trở lên trong thời gian học tập tại các
+ trường THPT và có môn thi phù hợp với ngành xét tuyển; tốt nghiệp các trường
+ THPT chuyên có hạnh kiểm tốt *(danh sách các trường THPT chuyên theo quy
+ định hiện hành của Bộ Giáo dục và Đào tạo)*.
+
+
+ - Là con của giáo viên các trường THPT có ký kết hợp tác với Trường; là con
+ của cán bộ viên chức, người lao động của Trường *(đã ký hợp đồng làm việc
+ chính thức)*; sinh viên có anh/chị/em đang cùng học tập tại Trường trong
+ thời gian học tập chính khóa.
+
+
+ - Các ngành có tỷ lệ sinh viên nữ dưới 2% tính tại thời điểm trúng tuyển nhập
+ học.
+
+
+ - >>>Sinh viên thuộc lớp cử nhân, kỹ sư tài năng.<<<
+
+
+**Điều kiện xét:** Căn cứ vào Quỹ hỗ trợ sinh viên và số lượng
+ sinh viên được nhận học bổng Tuyển sinh hằng năm, Nhà trường sẽ thông báo mức
+ học bổng cho từng đối tượng được xét, cấp học bổng. Học bổng này được xét, cấp
+ theo hình thức miễn giảm học phí cho từng học kỳ theo quy định. Mức học bổng
+ lên tới 100% học phí, tùy mỗi trường hợp cụ thể.",R1_LLM_REJECTED,FIX,WRONG_FACT,"[AI] Câu hỏi hỏi 'ngành nào', nhưng gốc chủ yếu liệt kê đối tượng; chỉ 1 tiêu chí liên quan đến ngành (tỷ lệ nữ < 2%). Đáp án gộp tất cả thành 'các ngành' và khái quát sai: 'con của giáo viên' (gốc: giáo viên THPT có ký kết hợp tác với Trường); 'người thân' (gốc: anh/chị/em đang cùng học). Đáp án cũng thiếu điều kiện 'môn thi phù hợp với ngành' và 'hạnh kiểm tốt'. | Đề xuất sửa: Câu hỏi: 'Những đối tượng nào được xét học bổng tuyển sinh?' | Đáp án liệt kê đúng 4 nhóm theo gốc."
+IUH_V1_0255,POLICY_FACTOID,t3_new_factoid_llm_rejected,Sinh viên cần thực hiện những yêu cầu bảo mật nào sau khi đăng nhập tài khoản email trường thành công lần đầu tiên?,"S1: Sau khi đăng nhập thành công lần đầu tiên, hệ thống yêu cầu sinh viên đổi mật khẩu mới bao gồm ký tự hoa, thường, số và ký tự đặc biệt rồi nhấn nút Sign in.
+S2: Đồng thời, hệ thống cũng yêu cầu sinh viên thực hiện xác thực số điện thoại và email để tăng cường bảo mật cho tài khoản.","Hệ thống yêu cầu sinh viên đổi mật khẩu mới bao gồm ký tự hoa, thường, số và ký tự đặc biệt sau khi đăng nhập thành công lần đầu tiên. | Sinh viên thực hiện xác thực số điện thoại và email để tăng cường bảo mật cho tài khoản.","Sau khi đăng nhập thành công lần đầu tiên, hệ thống yêu cầu sinh viên đổi mật khẩu | Hệ thống sẽ yêu cầu sinh viên xác thực số điện thoại hoặc email (Hình 7) để tăng cường bảo mật cho tài khoản.","###### Bước 4: Tiến hành đăng nhập lần đầu
+Sau khi đăng ký thành công, sinh viên truy cập đường dẫn [**https://outlook.office365.com**](https://outlook.office365.com),
+ hệ thống sẽ tự chuyển hướng sinh viên qua trang đăng nhập. Sinh viên tiến hành
+ nhập email và mật khẩu đã được cung cấp ở **Bước
+ 3**.
+
+
+Sau khi đăng nhập thành công lần đầu tiên, hệ thống yêu cầu sinh viên đổi mật
+ khẩu, trong đó mật khẩu hiện tại chính là mật khẩu sau khi đăng nhập thành
+ công *(mật khẩu được cung cấp ở **Bước
+ 3**)*. Sinh viên tiến hành cập nhật mật khẩu
+ mới bao gồm ký tự hoa, thường, số và ký tự đặc biệt sau đó nhấn nút **Sign in**.
+
+
+ Hệ thống sẽ yêu cầu sinh viên xác thực số điện thoại hoặc email *(Hình
+ 7)* để tăng cường bảo mật cho tài khoản. Khuyến khích sinh viên xác thực
+ đầy đủ email và số điện thoại.
+
+
+**Xác thực số điện thoại:** Sinh viên tiến
+ hành cập nhật mã vùng là Việt Nam (Vietnam + 84) và nhập số điện thoại di động
+ của mình. Nhấn nút Text me để nhận mã xác thực về điện thoại *(Xem hình
+ 8)*. Hệ thống sẽ gửi mã xác thực và sinh viên tiến hành nhập mã, sau đó
+ nhấn nút **Verify** *(Xem hình 9)*
+
+**Xác thực email:** Thực hiện tương tự như
+ bước xác thực số điện thoại, sinh viên tiến hành nhập địa chỉ email cá nhân và
+ yêu cầu mã xác nhận để xác thực email *(Xem hình 10)*",R1_LLM_REJECTED,FIX,WRONG_FACT,"[AI] S2 'xác thực số điện thoại và email' khác gốc 'xác thực số điện thoại hoặc email', còn gốc chỉ khuyến khích xác thực cả hai. S1 khớp. | Đề xuất sửa: S2: 'Hệ thống yêu cầu xác thực số điện thoại hoặc email để tăng cường bảo mật; Nhà trường khuyến khích xác thực đầy đủ cả hai.'"
+IUH_V1_0256,POLICY_FACTOID,t3_new_factoid_flagged_for_human,"Khi sử dụng công cụ nén tệp PDF trên trang web, dung lượng của tệp ban đầu và tệp sau khi nén thành công là bao nhiêu?","S1: Khi sử dụng công cụ nén tệp PDF trên trang web, tệp ban đầu có kích thước là 10.6 MB và sau khi nén thành công thì dung lượng giảm xuống còn 2.95 MB.",Tệp ban đầu trước khi nén có kích thước là 10.6 MB. | Tệp sau khi nén thành công có dung lượng giảm xuống còn 2.95 MB.,"tệp ban đầu là 10.6 MB, 37 trang | Kết quả đạt được: Tệp ban đầu 10.6 MB => 2.95 MB","HƯỚNG DẪN TÂN SINH VIÊN KHÓA 22 LÀM BÀI THI KỲ THI SÁT HẠCH...
+
+--- NỘI DUNG FILE PDF (huongdancongcunenpdfcuctot.pdf) ---
+
+
+HƯỚNG DẪN CÁCH NÉN TỆP PDF
+BẰNG CÔNG CỤ TOOLS.PDF24
+06/2023
+Trình bày: Trung tâm Quản trị Hệ thống
+HƯỚNG DẪN CÁCH NÉN VÀ GHÉP TỆP
+PDF BẰNG CÔNG CỤ TOOLS.PDF24
+06/2026
+
+1. HƯỚNG DẪN NÉN TỆP PDF
+Bước 1: Truy cập trang web ở trình duyệt theo địa chỉ: https://tools.pdf24.org/vi/nen-pdf sau đó chọn vào ô Chọn tệp và tải tệp cần nén lên trang web như hình dưới:
+
+Hình 1: Tải tệp cần nén lên hệ thống
+Sau khi tải tệp lên thì sẽ có các chỉnh sửa như hình bên dưới: (>>>tệp ban đầu là 10.6 MB, 37 trang<<<)
+
+Hình 2: Điều chỉnh thông số để giảm kích thước
+Để giảm dung lượng tệp PDF, chúng ta cần điều chỉnh 2 thông số gồm DPI và chất lượng hình giảm xuống. Khi điều chỉnh xong thông số và chọn nút Nén, hệ thống sẽ hiển thị kết quả nén tệp ở phía dưới như hình số 3.
+Trường hợp sau khi nén tệp xong mà vẫn chưa đạt được kích thước tệp như mong muốn, bạn có thể giảm thông số DPI và chất lượng hình xuống để đạt được kích thước.
+Lưu ý: cần điều chỉnh các chỉ số phù hợp để tránh giảm chất lượng của file.
+
+Sau khi hệ thống xử lý tệp của bạn, bạn có thể chọn tải xuống tệp đã được giảm kích thước bằng cách ấn nút Download ở trên màn hình. Hoặc bạn có thể xem trước tệp khi đã được xử lý để có thể giảm thêm kích thước nếu cần.
+
+>>>Kết quả đạt được: Tệp ban đầu 10.6 MB => 2.95 MB<<<
+
+Hình 3: Kết quả nén tệp
+2. HƯỚNG DẪN GHÉP TỆP PDF VÀ NÉN TỆP ĐÃ GHÉP
+Bước 1: Truy cập trang web ở trình duyệt tại địa chỉ: https://tools.pdf24.org/vi/ghep-file-pdf sau đó chọn vào ô Chọn danh sách các file chứa tệp cần ghép và tải tệp lên trang web như hình dưới:
+
+Hình 4: Chọn các tệp cần ghép
+
+
+
+
+Các tệp cần ghép được tải lên thành công, chọn chức năng ghép file và chờ hệ thống trả về kết quả.
+
+Hình 5: Tiến hành ghép tệp
+Sau khi hệ thống trả về kết quả, chọn phần Tiếp tục với... để tiến hành nén file đã ghép.
+
+Hình 6: Chọn chức năng để tiến hành ghép tệp
+
+
+
+Hình 7: Chọn chức năng nén với tệp đã ghép
+Hệ thống sẽ lấy tệp tin vừa ghép và cho phép chỉnh sửa các thông số như DPI và Chất lượng hình ảnh tương tự như cách nén tệp ở phía trên. Khi chỉnh sửa xong chọn nút Nén để tiến hành nén tệp và chờ tải xuống tệp đã ghép được nén.
+
+
+Hình 8: Tiến hành nén tệp tin đã ghép và tải xuống",D1_SOFT_FLAG_MISSING_NUMS(['37.0']),DROP,UNNATURAL_QUESTION,"[AI] Câu hỏi về số liệu minh họa trong ảnh ví dụ (10.6 MB → 2.95 MB), không phải thông tin tư vấn. Parent còn lẫn tiêu đề không liên quan ('Khóa 22… sát hạch')."
+IUH_V1_0258,POLICY_FACTOID,t3_new_factoid_flagged_for_human,Trường hợp sinh viên làm bài tập tiểu luận có file dung lượng lớn hơn 10MB thì có cách nào để nén file lại không?,"S1: Khi sinh viên làm bài tập tiểu luận với dung lượng file rất lớn trên 10MB, hệ thống có cung cấp tài liệu hướng dẫn cách để nén file lại một cách thuận tiện.
+S2: Sinh viên có thể tìm đọc tài liệu hướng dẫn này để biết cách tối ưu hóa kích thước file nộp bài.",Sinh viên có file bài tập tiểu luận lớn hơn 10MB có thể tìm tài liệu hướng dẫn cách nén file. | Hệ thống hỗ trợ hướng dẫn cách nén file dung lượng lớn để sinh viên nộp bài.,"file của bạn rất lớn > 10MB, làm cách nào để có thể nén được...","Hướng dẫn Tân sinh viên các bước tra cứu thông tin và làm bài thi sát hạch tiếng anh đầu vào trên Hệ thống Thi trực...
+
+Trung tâm Quản trị Hệ thống xin kính gửi quý Thầy Cô hướng dẫn xin lý lịch khoa học file Chữ ký số
+
+Trung tâm Quản trị Hệ thống xin kính gửi quý Thầy Cô hướng dẫn đăng ký và sử dụng Chữ ký số của Ban cơ yếu...
+
+Trung tâm Quản trị Hệ thống xin kính gửi quý Thầy Cô hướng dẫn sử dụng chức năng đăng ký đi nước ngoài trên...
+
+Nhằm hỗ trợ quý Thầy/Cô và các bạn sinh viên truy cập và sử dụng dịch vụ Wifi tại Trường một cách thuận tiện,...
+
+Tài liệu hướng dẫn Hướng dẫn đăng ký và sử dụng Email IUH cho Sinh viên
+
+Trung tâm Quản trị Hệ thống Trường Đại học Công nghiệp TP.HCM hướng dẫn sử dụng MS Teams dành cho người học.
+
+Trung tâm Quản trị Hệ thống xin kính gửi quý Thầy Cô hướng dẫn cài đặt và kích hoạt sử dụng bộ office 365
+
+HƯỚNG DẪN KHÔI PHỤC MẬT KHẨU HỆ THỐNG HỌC TẬP TRỰC TUYẾN LMS
+
+Quy định về việc quản lý và sử dụng Hệ thống thư điện tử của Trường Đại học Công nghiệp TP.HCM ban hành ngày...
+
+Nhằm hỗ trợ các bạn sinh viên IUH có thể tối ưu hoá hiệu quả học tập trực tuyến, Trường Đại học Công nghiệp...
+
+Để thuận tiện trong việc tham gia kỳ thi sát hạch tiếng anh đầu vào Khóa 17, Trung tâm Quản trị Hệ thống xin giới...
+
+Các bạn sinh viên đang làm bài tập tiểu luận?, >>>file của bạn rất lớn > 10MB, làm cách nào để có thể nén được...<<<
+
+Bạn làm bài thi, bạn muốn chụp hình lại và xuất ra file pdf để nộp bài trên LMS? Trung tâm QTHT xin giới thiệu bạn...
+
+Trung tâm Quản trị Hệ thống xin gửi tới quý Thầy, Cô bài Hướng dẫn khôi phục mật khẩu các cổng thông tin dành cho...
+
+Hướng dẫn khôi phục mật khẩu tại cổng sv.iuh.edu.vn, cổng học tập trực tuyến lms.iuh.edu.vn và cổng thư điện tử...
+
+Trung Tâm Quản trị Hệ thống Trường Đại học Công Nghiệp TP.HCM gửi đến Thầy/Cô hướng dẫn sử dụng Ms Teams.
+
+Trung tâm Quản trị Hệ thống Trường Đại học Công nghiệp TP.HCM xin giới thiệu hướng dẫn khôi phục mật khẩu tài...
+
+Hướng dẫn chức năng điểm danh và nhắn tin trong LMS-IUH
+
+Hướng dẫn đăng nhập hệ thống LMS cho sinh viên IUH","R1_FLAGGED(fwd=ALL_SUPPORTED, adv=UNSUPPORTED_STATEMENT)",DROP,WRONG_GOLD_PARENT,"Người dùng duyệt DROP: Parent chỉ là danh sách tiêu đề bài viết, không đủ thông tin chi tiết về hướng dẫn nén PDF."
+IUH_V1_0259,POLICY_FACTOID,t3_new_factoid_llm_rejected,Trung tâm Quản trị Hệ thống Trường Đại học Công nghiệp Thành phố Hồ Chí Minh ban hành tài liệu hướng dẫn sử dụng phần mềm nào dành cho người học?,S1: Trung tâm Quản trị Hệ thống Trường Đại học Công nghiệp TP.HCM đã ban hành tài liệu hướng dẫn sử dụng phần mềm MS Teams dành cho người học.,Trung tâm Quản trị Hệ thống Trường Đại học Công nghiệp TP.HCM ban hành tài liệu hướng dẫn. | Tài liệu này hướng dẫn sử dụng MS Teams dành cho người học.,Trung tâm Quản trị Hệ thống Trường Đại học Công nghiệp TP.HCM hướng dẫn sử dụng MS Teams dành cho người học.,"Nhằm hỗ trợ quý Thầy/Cô và các bạn sinh viên truy cập và sử dụng dịch vụ Wifi tại Trường một cách thuận tiện,...
+
+Tài liệu hướng dẫn Hướng dẫn đăng ký và sử dụng Email IUH cho Sinh viên
+
+>>>Trung tâm Quản trị Hệ thống Trường Đại học Công nghiệp TP.HCM hướng dẫn sử dụng MS Teams dành cho người học.<<<
+
+HƯỚNG DẪN KHÔI PHỤC MẬT KHẨU HỆ THỐNG HỌC TẬP TRỰC TUYẾN LMS
+
+Chiều ngày 29 táng 07 năm 2024 tại Hội trường E3.2 đã diễn ra Lễ Công bố quyết định Bổ nhiệm lại Viên chức Quản...",R1_LLM_REJECTED,DROP,AMBIGUOUS_QUESTION,"[AI] Parent liệt kê nhiều tài liệu cho người học (Email IUH, Wifi, LMS, MS Teams) → câu hỏi 'phần mềm nào' có nhiều đáp án đúng. Câu hỏi dạng meta, không tự nhiên."
+IUH_V1_0260,POLICY_FACTOID,t3_new_factoid_flagged_for_human,"Khi thực hiện khôi phục mật khẩu cổng thông tin điện tử email IUH, sinh viên cần làm gì ở bước chọn phương thức nhận mã xác nhận?","S1: Ở bước chọn phương thức nhận mã xác nhận khi khôi phục mật khẩu email IUH, sinh viên cần chọn phần gửi mã qua tin nhắn.
+S2: Sau đó, sinh viên điền đúng thông tin số điện thoại và chọn gửi mã qua số đã đăng ký.",Sinh viên chọn phần gửi mã qua tin nhắn ở bước chọn phương thức nhận mã xác nhận. | Sinh viên điền đúng thông tin số điện thoại đã đăng ký để nhận mã.,"Bước 3: Chọn phần gửi mã qua tin nhắn, sau đó sinh viên điền đúng thông tin SĐT và chọn gửi mã qua số đã đăng ký.","HƯỚNG DẪN TÂN SINH VIÊN KHÓA 22 LÀM BÀI THI KỲ THI SÁT HẠCH...
+
+--- NỘI DUNG FILE PDF (sv_huongdankhoiphucmkemailiuh.pdf) ---
+Hướng dẫn khôi phục mật khẩu Cổng thông tin sinh viên
+7
+
+3. ĐỐI VỚI CỔNG THÔNG TIN ĐIỆN TỬ EMAIL – IUH: HTTP://MAIL.IUH.EDU.VN
+Bước
+1:
+Sinh viên truy cập vào trang đăng nhập email tại địa chỉ http://outlook.office.com/iuh.edu.vn và chọn
+Can’t access your account?. Sau đó, hệ thống sẽ chuyển hướng sang trang xác thực thông tin.
+
+Và sau đó chọn tiếp tài khoản loại Work or school account.
+
+Hướng dẫn khôi phục mật khẩu Cổng thông tin sinh viên
+8
+
+
+Bước 2: Ở phần Email or username bạn nhập đầy đủ thông tin email cá nhân của mình, sau đó điền mã bảo mật như trong hình và bấm nút Next:
+
+>>>Bước 3: Chọn phần gửi mã qua tin nhắn, sau đó sinh viên điền đúng thông tin SĐT và chọn gửi mã qua số đã đăng ký.<<<
+
+Hướng dẫn khôi phục mật khẩu Cổng thông tin sinh viên
+9
+
+
+Bước 4: Điền đúng mã xác nhận mà Microsoft đã gửi cho bạn trong tin nhắn từ SDT, sau đó hệ thống sẽ đẩy sang xác thực email (nếu có). Tiếp theo bạn chọn Next.
+
+Bước 5: Bạn nhập mật khẩu mới, sau đó nhập xác nhận lại mật khẩu và bấm nút Fishsh để kết thúc quá trình thay đổi mật khẩu.
+
+Hướng dẫn khôi phục mật khẩu Cổng thông tin sinh viên
+10
+
+
+
+
+Bước 6: Hệ thống hiển thị thông báo cập nhật mật khẩu thành công. Sinh viên có thể tiến hành đăng nhập và sử dụng các dịch vụ liên kết với email IUH.",D1_SOFT_FLAG_MISSING_NUMS(['3.0']),OK,,[AI] Khớp Bước 3 của gốc. D1 '3.0' (số bước) là báo nhầm.
+IUH_V1_0271,POLICY_FACTOID,t3_new_factoid_llm_approved_only,Xin hỏi sinh viên khi xin nghỉ học tạm thời và bảo lưu kết quả vì lý do cá nhân khác tại trường thì cần đáp ứng những điều kiện và quy định cụ thể nào về thời gian cũng như kết quả học tập?,"S1: Sinh viên xin nghỉ học tạm thời vì lý do cá nhân phải đã học tối thiểu 01 học kỳ tại Trường, đạt điểm trung bình tích lũy không dưới 2.00 trên thang điểm 4 và không bị buộc thôi học hay kỷ luật.
+S2: Nhà trường chỉ giải quyết nghỉ cho 2 học kỳ chính, không áp dụng học kỳ hè, thời gian mỗi lần không quá 6 tháng và tối đa 2 lần cho một chương trình học.
+S3: Sinh viên phải nộp đơn về Phòng Đào tạo trước khi học kỳ bắt đầu, nếu làm hồ sơ sau khi học kỳ diễn ra quá 1 tháng sẽ không được giải quyết hoàn phí và rút phí.","Sinh viên xin nghỉ học vì lý do cá nhân phải học tối thiểu 01 học kỳ và đạt điểm trung bình tích lũy không dưới 2.00. | Nhà trường chỉ giải quyết nghỉ học tạm thời cho 2 học kỳ chính, không tính học kỳ hè. | Thời gian nghỉ mỗi lần không vượt quá 6 tháng và không quá 2 lần cho một chương trình học. | Sinh viên phải nộp đơn trước học kỳ bắt đầu, nộp muộn quá 1 tháng sẽ không được hoàn hoặc rút phí.",Sinh viên xin nghỉ học tạm thời và bảo lưu kết quả đã học vì lý do cá nhân khác | Nhà trường chỉ giải quyết cho sinh viên được nghỉ học tạm thời đối với 2 học kỳ chính và không áp dụng đối với học kỳ hè,"**1. Sinh viên được xem xét nghỉ học tạm thời và bảo lưu kết quả đã học**trong các trường hợp sau và không tính vào thời gian đào tạo tối đa của chương trình đào tạo:
+
+a) Được điều động vào lực lượng vũ trang (gia hạn học tập tối đa 2 năm theo hồ sơ thực tế của cơ quan chức năng);
+
+b) Được điều động, đại diện quốc gia tham dự các kỳ thi, giải đấu quốc tế hoặc thực hiện nhiệm vụ quốc gia, quốc tế theo quyết định của cơ quan có thẩm quyền (gia hạn học tập tối đa 2 năm theo hồ sơ thực tế của cơ quan chức năng);
+
+c) Bị ốm, thai sản hoặc tai nạn phải điều trị thời gian dài có chứng nhận của cơ sở khám bệnh, chữa bệnh có thẩm quyền theo quy định của Bộ Y tế;
+
+**2. >>>Sinh viên xin nghỉ học tạm thời và bảo lưu kết quả đã học vì lý do cá nhân khác<<<**(không thuộc quy định tại khoản 1 nêu trên) nếu đã học tối thiểu 01 học kỳ tại Trường và không thuộc các trường hợp bị xem xét buộc thôi học hoặc xem xét kỷ luật. Thời gian nghỉ học tạm thời vì nhu cầu cá nhân trong trường hợp này sẽ được tính vào thời gian học chính thức quy định theo Quy chế đào tạo hiện hành. Các quy định đối với trường hợp này như sau:
+
+– Sinh viên đã học ít nhất một học kỳ ở Trường, phải đạt ĐTBCTL không dưới 2.00 (tính theo thang điểm 4) và không rơi vào các trường hợp bị buộc thôi học hoặc bị xem xét kỷ luật;
+
+– >>>Nhà trường chỉ giải quyết cho sinh viên được nghỉ học tạm thời đối với 2 học kỳ chính và không áp dụng đối với học kỳ hè<<<;
+
+– Thời gian duyệt cho sinh viên nghỉ học tạm thời tính theo học kỳ chính thức, mỗi lần không vượt quá 6 tháng và không quá 2 lần cho 1 chương trình học;
+
+– Sinh viên phải nộp đơn xin nghỉ tạm thời về Phòng Đào tạo trước khi học kỳ đó bắt đầu, nếu sinh viên làm hồ sơ sau khi học kỳ xin nghỉ tạm đã diễn ra quá 1 tháng thì Nhà trường sẽ không giải quyết cho hoàn phí, rút phí;
+
+– Để đảm bảo sinh viên hoàn thành đúng tiến độ học tập, Nhà trường chỉ giải quyết cho sinh viên được xin nghỉ học tạm thời và bảo lưu kết quả học tập trong thời gian học tập chính thức.","K1_ADVISORY_INCOMPLETE(missing=2: Thời gian nghỉ học tạm thời vì nhu cầu cá nhân trong trường hợp này sẽ được tính vào thời gian học chính thức quy định theo Quy chế đào tạo hiện hành. | Để đảm bảo sinh viên hoàn thành đúng tiến độ học tập, Nhà trường chỉ giải quyết cho sinh viên được xin nghỉ học tạm thời và bảo lưu kết quả học tập trong thời gian học tập chính thức.)",FIX,MISSING_KEY_INFO,"[AI] Câu hỏi hỏi các quy định 'về thời gian', nhưng đáp án thiếu ý quan trọng: thời gian nghỉ vì lý do cá nhân được TÍNH vào thời gian học chính thức (K1 đúng). S1 'không bị buộc thôi học hay kỷ luật' khác gốc 'không thuộc trường hợp bị xem xét buộc thôi học hoặc xem xét kỷ luật'. Lưu ý: corpus có một phiên bản khác (parent của 0105: '30 ngày', 'cảnh báo lần 2') → có thể xung đột phiên bản văn bản [bạn cần xác nhận bản hiện hành]. | Đề xuất sửa: Thêm: 'Thời gian nghỉ vì nhu cầu cá nhân được tính vào thời gian học chính thức theo Quy chế đào tạo.' | S1: 'không thuộc trường hợp bị xem xét buộc thôi học hoặc xem xét kỷ luật'."
+IUH_V1_0273,POLICY_FACTOID,t3_new_factoid_llm_rejected,Sinh viên Trường Đại học Công nghiệp Thành phố Hồ Chí Minh cần có thái độ và hành vi ứng xử như thế nào đối với viên chức và người lao động trong Nhà trường?,"S1: Sinh viên Trường Đại học Công nghiệp Thành phố Hồ Chí Minh cần luôn thể hiện tinh thần “Tôn sư, trọng đạo” đối với thầy cô giáo, đồng thời chủ động chào hỏi, lễ phép, khiêm tốn trong giao tiếp với viên chức và người lao động.
+S2: Bên cạnh đó, sinh viên phải trung thực, khách quan khi nhận xét, đánh giá công việc và không được lợi dụng việc này để làm tổn hại đến danh dự, uy tín của giảng viên cũng như người lao động khác.","Sinh viên phải thể hiện tinh thần Tôn sư, trọng đạo và chủ động chào hỏi, lễ phép, khiêm tốn khi giao tiếp với viên chức, người lao động. | Sinh viên cần trung thực và khách quan khi nhận xét, đánh giá công việc của viên chức, người lao động. | Sinh viên không được lợi dụng việc nhận xét, góp ý làm tổn hại đến danh dự và uy tín của giảng viên cũng như người lao động.","Luôn thể hiện tinh thần “Tôn sư, trọng đạo” đối với thầy, cô giáo; chủ động chào hỏi, lễ phép, khiêm tốn trong giao tiếp với viên chức, người lao động trong Nhà trường. | Trung thực và khách quan khi nhận xét, đánh giá về tình hình giảng dạy hoặc công việc khác của viên chức, người lao động khi được yêu cầu.","###### Trích Điều 5. Ứng xử với viên chức, người lao động
+1. >>>Luôn thể hiện tinh thần “Tôn sư, trọng đạo” đối với thầy, cô giáo; chủ động chào hỏi, lễ phép, khiêm tốn trong giao tiếp với viên chức, người lao động trong Nhà trường.<<<
+
+2. >>>Trung thực và khách quan khi nhận xét, đánh giá về tình hình giảng dạy hoặc công việc khác của viên chức, người lao động khi được yêu cầu.<<< Không được lợi dụng việc nhận xét, góp ý làm tổn hại đến danh dự, uy tín của giảng viên và viên chức, người lao động khác trong Nhà trường.",R1_LLM_REJECTED,OK,,"[AI] Khớp Điều 5, khoản 1–2. Đáp án bỏ cụm 'khi được yêu cầu' (nhẹ, không đổi nghĩa chính)."
+IUH_V1_0275,POLICY_FACTOID,t3_new_factoid_flagged_for_human,Xin hỏi quyết định về Nội quy học đường của Trường Đại học Công nghiệp Thành phố Hồ Chí Minh có số hiệu và ngày tháng năm ban hành là gì?,"S1: Quyết định về Nội quy học đường của Trường Đại học Công nghiệp Thành phố Hồ Chí Minh mang số hiệu 2019/QĐ-ĐHCN và được ban hành vào ngày 25 tháng 8 năm 2023.
+S2: Văn bản này do Nhà trường ban hành nhằm quy định về trang phục, nếp sống văn minh, thẻ sinh viên, giờ giấc học tập cùng các quy định liên quan khác.",Quyết định về Nội quy học đường của Trường Đại học Công nghiệp Thành phố Hồ Chí Minh có số hiệu 2019/QĐ-ĐHCN. | Quyết định này được ban hành vào ngày 25 tháng 8 năm 2023.,Nhà trường đã ban hành Quyết định số 2019/QĐ-ĐHCN ngày 25 tháng 8 năm 2023 về Nội quy học đường Trường Đại học Công nghiệp Thành phố Hồ Chí Minh.,">>>Nhà trường đã ban hành Quyết định số 2019/QĐ-ĐHCN ngày 25 tháng 8 năm 2023 về Nội quy học đường Trường Đại học Công nghiệp Thành phố Hồ Chí Minh.<<<
+
+Nội dung chi tiết, xem tại Website Phòng Công tác chính trị và Hỗ trợ sinh
+ viên: **https://ctsv.iuh.edu.vn**
+
+Nội quy học đường bao gồm các nội dung: Quy định về trang phục và nếp sống văn minh; Quy định về thẻ sinh viên; Giờ giấc, nền nếp học tập, thi cử; Những hành vi sinh viên không được làm; Xử lý vi phạm và tổ chức thực hiện.","R1_FLAGGED(fwd=ALL_SUPPORTED, adv=UNSUPPORTED_STATEMENT)",OK,,"[AI] Số hiệu 2019/QĐ-ĐHCN, ngày 25/8/2023 và danh mục nội dung đều khớp gốc. [SUY ĐOÁN] Văn bản có thể đã được thay thế theo thời gian."
+IUH_V1_0277,POLICY_FACTOID,t3_new_factoid_flagged_for_human,Những trường hợp nào sẽ dẫn đến quyết định buộc thôi học đối với sinh viên tại Trường Đại học Công nghiệp Thành phố Hồ Chí Minh?,"S1: Nhà trường sẽ xem xét và ra quyết định buộc thôi học sau mỗi học kỳ nếu sinh viên thuộc một trong các trường hợp sau: có số lần cảnh báo kết quả học tập vượt quá 2 lần liên tiếp;
+S2: vượt quá thời gian tối đa học tập theo quy định;
+S3: bị kỷ luật lần 2 vì lý do thi hộ, nhờ người thi hộ hoặc bị kỷ luật xoá tên;
+S4: và tự ý bỏ học 2 học kỳ liên tiếp.",Nhà trường xem xét buộc thôi học nếu sinh viên có số lần cảnh báo kết quả học tập vượt quá 2 lần liên tiếp. | Sinh viên bị buộc thôi học khi vượt quá thời gian tối đa được phép học tập tại Trường theo Quy chế đào tạo hiện hành. | Sinh viên bị buộc thôi học nếu bị kỷ luật lần thứ hai vì lý do thi hộ hoặc nhờ người thi hộ hoặc bị kỷ luật ở mức xoá tên. | Sinh viên tự ý bỏ học 2 học kỳ liên tiếp sẽ bị buộc thôi học.,a) Có số lần cảnh báo kết quả học tập vượt quá 2 lần liên tiếp; | b) Vượt quá thời gian tối đa được phép học tập tại Trường theo Quy chế đào tạo hiện hành;,"Sau mỗi học kỳ, Nhà trường sẽ xem xét và ra quyết định buộc thôi học nếu sinh viên thuộc ***một trong các trường hợp*** sau:
+
+
+>>>a) Có số lần cảnh báo kết quả học tập vượt quá 2 lần liên tiếp;<<<
+
+>>>b) Vượt quá thời gian tối đa được phép học tập tại Trường theo Quy chế đào tạo hiện hành;<<<
+
+c) Bị kỷ luật lần thứ hai vì lý do thi hộ hoặc nhờ người thi hộ trong các kỳ thi hoặc bị kỷ luật ở mức xoá tên khỏi danh sách sinh viên của Trường;
+
+d) Tự ý bỏ học 2 học kỳ liên tiếp.
+
+Lưu ý:
+
+- Chậm nhất một tháng sau khi sinh viên có quyết định buộc thôi học, Phòng Công tác chính trị và Hỗ trợ sinh viên sẽ thông báo về địa phương, theo địa chỉ thường trú mà sinh viên đã đăng ký lúc nhập học.
+
+- Sinh viên bị buộc thôi học hoặc xin thôi học, nếu có nguyện vọng quay trở lại học, phải tham gia dự tuyển đầu vào như những thí sinh khác.","R1_FLAGGED(fwd=ALL_SUPPORTED, adv=UNSUPPORTED_STATEMENT)",OK,,[AI] 4 trường hợp a–d khớp gốc. S1 đã nói 'một trong các trường hợp' nên chữ 'và' ở S4 chấp nhận được.
+IUH_V1_0278,POLICY_FACTOID,t3_new_factoid_llm_rejected,Sinh viên sử dụng chứng chỉ ngoại ngữ và tin học không hợp lệ để xét tốt nghiệp sẽ phải chịu những hình thức xử lý kỷ luật nào từ nhà trường?,"S1: Sinh viên sử dụng chứng chỉ ngoại ngữ và tin học không hợp lệ hoặc dùng văn bằng, chứng chỉ giả để làm điều kiện xét tốt nghiệp sẽ bị buộc thôi học và hủy kết quả xét tốt nghiệp theo quy định.
+S2: Tùy theo mức độ vi phạm, nhà trường còn có thể chuyển hồ sơ lên cơ quan công an để giải quyết theo thẩm quyền.","Sinh viên sử dụng chứng chỉ không hợp lệ để xét tốt nghiệp sẽ bị buộc thôi học và hủy kết quả xét tốt nghiệp. | Tùy theo mức độ vi phạm, nhà trường sẽ chuyển hồ sơ lên cơ quan công an giải quyết.","Sinh viên sử dụng hồ sơ, văn bằng, chứng chỉ giả làm điều kiện trúng tuyển hoặc điều kiện xét tốt nghiệp sẽ bị BUỘC THÔI HỌC và bị HỦY KẾT QUẢ XÉT TỐT NGHIỆP | Tùy vào mức độ vi phạm, Nhà trường sẽ gửi hồ sơ lên cơ quan công an để giải quyết theo thẩm quyền.","###### Cảnh báo liên quan chứng chỉ xét tốt nghiệp
+Nhà trường nghiêm cấm việc sinh viên sử dụng chứng chỉ Ngoại ngữ và Tin học **KHÔNG HỢP LỆ**. Sinh viên sử dụng hồ sơ, văn bằng, chứng chỉ giả làm điều kiện trúng tuyển hoặc điều kiện xét tốt nghiệp sẽ bị **BUỘC THÔI HỌC** và bị **HỦY KẾT QUẢ XÉT TỐT NGHIỆP** theo quy định tại khoản 3 Điều 20 của Thông tư số 08/2021/TT-BGDĐT ngày 18 tháng 03 năm 2021 của Bộ trưởng Bộ Giáo dục và Đào tạo. >>>Tùy vào mức độ vi phạm, Nhà trường sẽ gửi hồ sơ lên cơ quan công an để giải quyết theo thẩm quyền.<<<",R1_LLM_REJECTED,OK,,Hỏi lại phòng đào tạo: làm rõ quy định xử lý giữa trường hợp 'chứng chỉ không hợp lệ' và 'chứng chỉ giả' xem có cùng áp dụng buộc thôi học hay không.
+IUH_V1_0281,POLICY_FACTOID,t3_new_factoid_llm_rejected,Sinh viên Trường Đại học Công nghiệp Thành phố Hồ Chí Minh cần đáp ứng những điều kiện về thời điểm và học lực tích lũy như thế nào để được đăng ký học chương trình thứ hai?,"S1: Sinh viên chỉ được đăng ký học chương trình thứ hai kể từ khi được xếp trình độ năm thứ hai của chương trình thứ nhất.
+S2: Tại thời điểm đăng ký, sinh viên phải đạt điểm trung bình học lực tích lũy từ 2.50 trở lên và đáp ứng ngưỡng bảo đảm chất lượng, hoặc đạt điểm trung bình học lực tích lũy từ 2.00 trở lên và đáp ứng điều kiện trúng tuyển của chương trình thứ hai trong năm tuyển sinh.",Sinh viên được đăng ký học chương trình thứ hai từ khi được xếp trình độ năm thứ hai của chương trình thứ nhất. | Điều kiện thứ nhất yêu cầu điểm trung bình học lực tích lũy từ 2.50 trở lên và đáp ứng ngưỡng bảo đảm chất lượng. | Điều kiện thứ hai yêu cầu điểm trung bình học lực tích lũy từ 2.00 trở lên và đáp ứng điều kiện trúng tuyển.,"Sinh viên chỉ được đăng ký học chương trình thứ hai
+kể từ khi đã được xếp trình độ năm thứ hai của chương trình thứ nhất. | a) Học lực tính theo điểm trung bình học lực tích lũy ĐTBHLTL từ 2.50 trở lên (theo thang điểm 4) và đáp ứng ngưỡng bảo đảm chất lượng của chương trình thứ hai trong năm tuyển sinh;","**2. Sinh viên chỉ được đăng ký học chương trình thứ hai**
+kể từ khi đã được xếp trình độ năm thứ hai của chương trình thứ nhất. Tại thời điểm đăng ký, sinh viên phải đáp ứng 1 trong 2 điều kiện sau:
+
+>>>a) Học lực tính theo điểm trung bình học lực tích lũy ĐTBHLTL từ 2.50 trở lên (theo thang điểm 4) và đáp ứng ngưỡng bảo đảm chất lượng của chương trình thứ hai trong năm tuyển sinh;<<<
+
+b) Học lực tính theo ĐTBHLTL từ 2.00 trở lên (theo thang điểm 4) và đáp ứng điều kiện trúng tuyển của chương trình thứ hai trong năm tuyển sinh.",R1_LLM_REJECTED,OK,,[AI] Khớp gốc (từ năm thứ hai; (a) ≥ 2.50 + ngưỡng bảo đảm chất lượng; (b) ≥ 2.00 + điều kiện trúng tuyển).

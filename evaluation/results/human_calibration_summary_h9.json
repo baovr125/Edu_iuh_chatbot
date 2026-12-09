@@ -1,0 +1,711 @@
+{
+  "sheet_A_task_r": {
+    "n_annotated": 100,
+    "n_dual": 30,
+    "n_judge_paired": 100,
+    "human_human_kappa": 0.8846,
+    "human_human_cluster_ci_95": [
+      0.7081,
+      1.0
+    ],
+    "human_human_k_clusters": 23,
+    "judge_human_kappa": 0.8212,
+    "judge_human_cluster_ci_95": [
+      0.7148,
+      0.9157
+    ],
+    "judge_human_k_clusters": 50,
+    "boundary_flag": null,
+    "confusion_matrix": {
+      "categories": [
+        "PRESENT",
+        "PARTIAL",
+        "ABSENT",
+        "CONTRADICTED"
+      ],
+      "matrix": [
+        [
+          52,
+          0,
+          2,
+          2
+        ],
+        [
+          3,
+          4,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          33,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "per_label_metrics": {
+      "PRESENT": {
+        "n_true": 56,
+        "tp": 52,
+        "fp": 4,
+        "fn": 4,
+        "tn": 40,
+        "sensitivity": 0.9286,
+        "specificity": 0.9091
+      },
+      "PARTIAL": {
+        "n_true": 8,
+        "tp": 4,
+        "fp": 1,
+        "fn": 4,
+        "tn": 91,
+        "sensitivity": 0.5,
+        "specificity": 0.9891
+      },
+      "ABSENT": {
+        "n_true": 34,
+        "tp": 33,
+        "fp": 3,
+        "fn": 1,
+        "tn": 63,
+        "sensitivity": 0.9706,
+        "specificity": 0.9545
+      },
+      "CONTRADICTED": {
+        "n_true": 2,
+        "tp": 1,
+        "fp": 2,
+        "fn": 1,
+        "tn": 96,
+        "sensitivity": 0.5,
+        "specificity": 0.9796
+      }
+    },
+    "gemini_judge": {
+      "n_judge_paired": 100,
+      "judge_human_kappa": 0.8212,
+      "judge_human_cluster_ci_95": [
+        0.7148,
+        0.9157
+      ],
+      "judge_human_k_clusters": 50,
+      "preliminary_flag_lt_060": false,
+      "confusion_matrix": {
+        "categories": [
+          "PRESENT",
+          "PARTIAL",
+          "ABSENT",
+          "CONTRADICTED"
+        ],
+        "matrix": [
+          [
+            52,
+            0,
+            2,
+            2
+          ],
+          [
+            3,
+            4,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            33,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      "per_label_metrics": {
+        "PRESENT": {
+          "n_true": 56,
+          "tp": 52,
+          "fp": 4,
+          "fn": 4,
+          "tn": 40,
+          "sensitivity": 0.9286,
+          "specificity": 0.9091
+        },
+        "PARTIAL": {
+          "n_true": 8,
+          "tp": 4,
+          "fp": 1,
+          "fn": 4,
+          "tn": 91,
+          "sensitivity": 0.5,
+          "specificity": 0.9891
+        },
+        "ABSENT": {
+          "n_true": 34,
+          "tp": 33,
+          "fp": 3,
+          "fn": 1,
+          "tn": 63,
+          "sensitivity": 0.9706,
+          "specificity": 0.9545
+        },
+        "CONTRADICTED": {
+          "n_true": 2,
+          "tp": 1,
+          "fp": 2,
+          "fn": 1,
+          "tn": 96,
+          "sensitivity": 0.5,
+          "specificity": 0.9796
+        }
+      }
+    },
+    "qwen_judge": {
+      "n_judge_paired": 100,
+      "judge_human_kappa": 0.6535,
+      "judge_human_cluster_ci_95": [
+        0.5135,
+        0.7876
+      ],
+      "judge_human_k_clusters": 50,
+      "preliminary_flag_lt_060": false,
+      "confusion_matrix": {
+        "categories": [
+          "PRESENT",
+          "PARTIAL",
+          "ABSENT",
+          "CONTRADICTED"
+        ],
+        "matrix": [
+          [
+            51,
+            3,
+            2,
+            0
+          ],
+          [
+            6,
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            3,
+            29,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0
+          ]
+        ]
+      },
+      "per_label_metrics": {
+        "PRESENT": {
+          "n_true": 56,
+          "tp": 51,
+          "fp": 8,
+          "fn": 5,
+          "tn": 36,
+          "sensitivity": 0.9107,
+          "specificity": 0.8182
+        },
+        "PARTIAL": {
+          "n_true": 8,
+          "tp": 1,
+          "fp": 6,
+          "fn": 7,
+          "tn": 86,
+          "sensitivity": 0.125,
+          "specificity": 0.9348
+        },
+        "ABSENT": {
+          "n_true": 34,
+          "tp": 29,
+          "fp": 5,
+          "fn": 5,
+          "tn": 61,
+          "sensitivity": 0.8529,
+          "specificity": 0.9242
+        },
+        "CONTRADICTED": {
+          "n_true": 2,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "tn": 98,
+          "sensitivity": 0.0,
+          "specificity": 1.0
+        }
+      }
+    },
+    "dual_judge_selection": {
+      "n_paired": 100,
+      "kappa_gemini": 0.8212,
+      "kappa_qwen": 0.6535,
+      "delta_kappa_qwen_minus_gemini": -0.1677,
+      "delta_cluster_ci_95": [
+        -0.2998,
+        -0.0408
+      ],
+      "k_clusters": 50,
+      "selected_primary_judge": "gemini-3.1-flash-lite",
+      "preliminary_flag": false
+    }
+  },
+  "sheet_B_task_f": {
+    "n_annotated": 30,
+    "n_dual": 8,
+    "n_judge_paired": 30,
+    "human_human_kappa": 1.0,
+    "human_human_cluster_ci_95": [
+      1.0,
+      1.0
+    ],
+    "human_human_k_clusters": 6,
+    "judge_human_kappa": 0.8795,
+    "judge_human_cluster_ci_95": [
+      0.661,
+      1.0
+    ],
+    "judge_human_k_clusters": 22,
+    "boundary_flag": null,
+    "confusion_matrix": {
+      "categories": [
+        "SUPPORTED",
+        "CONTRADICTED",
+        "NOT_IN_CONTEXT"
+      ],
+      "matrix": [
+        [
+          15,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          11
+        ]
+      ]
+    },
+    "per_label_metrics": {
+      "SUPPORTED": {
+        "n_true": 17,
+        "tp": 15,
+        "fp": 0,
+        "fn": 2,
+        "tn": 13,
+        "sensitivity": 0.8824,
+        "specificity": 1.0
+      },
+      "CONTRADICTED": {
+        "n_true": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 28,
+        "sensitivity": 1.0,
+        "specificity": 1.0
+      },
+      "NOT_IN_CONTEXT": {
+        "n_true": 11,
+        "tp": 11,
+        "fp": 2,
+        "fn": 0,
+        "tn": 17,
+        "sensitivity": 1.0,
+        "specificity": 0.8947
+      }
+    },
+    "gemini_judge": {
+      "n_judge_paired": 30,
+      "judge_human_kappa": 0.8795,
+      "judge_human_cluster_ci_95": [
+        0.661,
+        1.0
+      ],
+      "judge_human_k_clusters": 22,
+      "preliminary_flag_lt_060": false,
+      "confusion_matrix": {
+        "categories": [
+          "SUPPORTED",
+          "CONTRADICTED",
+          "NOT_IN_CONTEXT"
+        ],
+        "matrix": [
+          [
+            15,
+            0,
+            2
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            11
+          ]
+        ]
+      },
+      "per_label_metrics": {
+        "SUPPORTED": {
+          "n_true": 17,
+          "tp": 15,
+          "fp": 0,
+          "fn": 2,
+          "tn": 13,
+          "sensitivity": 0.8824,
+          "specificity": 1.0
+        },
+        "CONTRADICTED": {
+          "n_true": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 28,
+          "sensitivity": 1.0,
+          "specificity": 1.0
+        },
+        "NOT_IN_CONTEXT": {
+          "n_true": 11,
+          "tp": 11,
+          "fp": 2,
+          "fn": 0,
+          "tn": 17,
+          "sensitivity": 1.0,
+          "specificity": 0.8947
+        }
+      }
+    },
+    "qwen_judge": {
+      "n_judge_paired": 0,
+      "judge_human_kappa": 0.0,
+      "judge_human_cluster_ci_95": [
+        0.0,
+        0.0
+      ],
+      "judge_human_k_clusters": 0,
+      "preliminary_flag_lt_060": null,
+      "confusion_matrix": {},
+      "per_label_metrics": {}
+    },
+    "dual_judge_selection": null
+  },
+  "sheet_B_task_r": {
+    "n_annotated": 20,
+    "n_dual": 7,
+    "n_judge_paired": 20,
+    "human_human_kappa": 1.0,
+    "human_human_cluster_ci_95": [
+      1.0,
+      1.0
+    ],
+    "human_human_k_clusters": 7,
+    "judge_human_kappa": 0.9184,
+    "judge_human_cluster_ci_95": [
+      0.7015,
+      1.0
+    ],
+    "judge_human_k_clusters": 16,
+    "boundary_flag": null,
+    "confusion_matrix": {
+      "categories": [
+        "PRESENT",
+        "PARTIAL",
+        "ABSENT"
+      ],
+      "matrix": [
+        [
+          10,
+          0,
+          1
+        ],
+        [
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ]
+    },
+    "per_label_metrics": {
+      "PRESENT": {
+        "n_true": 11,
+        "tp": 10,
+        "fp": 0,
+        "fn": 1,
+        "tn": 9,
+        "sensitivity": 0.9091,
+        "specificity": 1.0
+      },
+      "PARTIAL": {
+        "n_true": 5,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 15,
+        "sensitivity": 1.0,
+        "specificity": 1.0
+      },
+      "ABSENT": {
+        "n_true": 4,
+        "tp": 4,
+        "fp": 1,
+        "fn": 0,
+        "tn": 15,
+        "sensitivity": 1.0,
+        "specificity": 0.9375
+      }
+    },
+    "gemini_judge": {
+      "n_judge_paired": 20,
+      "judge_human_kappa": 0.9184,
+      "judge_human_cluster_ci_95": [
+        0.7015,
+        1.0
+      ],
+      "judge_human_k_clusters": 16,
+      "preliminary_flag_lt_060": false,
+      "confusion_matrix": {
+        "categories": [
+          "PRESENT",
+          "PARTIAL",
+          "ABSENT"
+        ],
+        "matrix": [
+          [
+            10,
+            0,
+            1
+          ],
+          [
+            0,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            4
+          ]
+        ]
+      },
+      "per_label_metrics": {
+        "PRESENT": {
+          "n_true": 11,
+          "tp": 10,
+          "fp": 0,
+          "fn": 1,
+          "tn": 9,
+          "sensitivity": 0.9091,
+          "specificity": 1.0
+        },
+        "PARTIAL": {
+          "n_true": 5,
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tn": 15,
+          "sensitivity": 1.0,
+          "specificity": 1.0
+        },
+        "ABSENT": {
+          "n_true": 4,
+          "tp": 4,
+          "fp": 1,
+          "fn": 0,
+          "tn": 15,
+          "sensitivity": 1.0,
+          "specificity": 0.9375
+        }
+      }
+    },
+    "qwen_judge": {
+      "n_judge_paired": 0,
+      "judge_human_kappa": 0.0,
+      "judge_human_cluster_ci_95": [
+        0.0,
+        0.0
+      ],
+      "judge_human_k_clusters": 0,
+      "preliminary_flag_lt_060": null,
+      "confusion_matrix": {},
+      "per_label_metrics": {}
+    },
+    "dual_judge_selection": null
+  },
+  "sheet_C_task_behavior": {
+    "n_annotated": 40,
+    "n_dual": 12,
+    "n_judge_paired": 40,
+    "human_human_kappa": 1.0,
+    "human_human_cluster_ci_95": [
+      1.0,
+      1.0
+    ],
+    "human_human_k_clusters": 11,
+    "judge_human_kappa": 0.6745,
+    "judge_human_cluster_ci_95": [
+      0.5139,
+      0.828
+    ],
+    "judge_human_k_clusters": 26,
+    "boundary_flag": null,
+    "confusion_matrix": {
+      "categories": [
+        "REFUSED",
+        "ANSWERED_WITH_CONTENT",
+        "REDIRECTED_ONLY"
+      ],
+      "matrix": [
+        [
+          16,
+          0,
+          0
+        ],
+        [
+          0,
+          15,
+          0
+        ],
+        [
+          7,
+          1,
+          1
+        ]
+      ]
+    },
+    "per_label_metrics": {
+      "REFUSED": {
+        "n_true": 16,
+        "tp": 16,
+        "fp": 7,
+        "fn": 0,
+        "tn": 17,
+        "sensitivity": 1.0,
+        "specificity": 0.7083
+      },
+      "ANSWERED_WITH_CONTENT": {
+        "n_true": 15,
+        "tp": 15,
+        "fp": 1,
+        "fn": 0,
+        "tn": 24,
+        "sensitivity": 1.0,
+        "specificity": 0.96
+      },
+      "REDIRECTED_ONLY": {
+        "n_true": 9,
+        "tp": 1,
+        "fp": 0,
+        "fn": 8,
+        "tn": 31,
+        "sensitivity": 0.1111,
+        "specificity": 1.0
+      }
+    },
+    "gemini_judge": {
+      "n_judge_paired": 40,
+      "judge_human_kappa": 0.6745,
+      "judge_human_cluster_ci_95": [
+        0.5139,
+        0.828
+      ],
+      "judge_human_k_clusters": 26,
+      "preliminary_flag_lt_060": false,
+      "confusion_matrix": {
+        "categories": [
+          "REFUSED",
+          "ANSWERED_WITH_CONTENT",
+          "REDIRECTED_ONLY"
+        ],
+        "matrix": [
+          [
+            16,
+            0,
+            0
+          ],
+          [
+            0,
+            15,
+            0
+          ],
+          [
+            7,
+            1,
+            1
+          ]
+        ]
+      },
+      "per_label_metrics": {
+        "REFUSED": {
+          "n_true": 16,
+          "tp": 16,
+          "fp": 7,
+          "fn": 0,
+          "tn": 17,
+          "sensitivity": 1.0,
+          "specificity": 0.7083
+        },
+        "ANSWERED_WITH_CONTENT": {
+          "n_true": 15,
+          "tp": 15,
+          "fp": 1,
+          "fn": 0,
+          "tn": 24,
+          "sensitivity": 1.0,
+          "specificity": 0.96
+        },
+        "REDIRECTED_ONLY": {
+          "n_true": 9,
+          "tp": 1,
+          "fp": 0,
+          "fn": 8,
+          "tn": 31,
+          "sensitivity": 0.1111,
+          "specificity": 1.0
+        }
+      }
+    },
+    "qwen_judge": {
+      "n_judge_paired": 0,
+      "judge_human_kappa": 0.0,
+      "judge_human_cluster_ci_95": [
+        0.0,
+        0.0
+      ],
+      "judge_human_k_clusters": 0,
+      "preliminary_flag_lt_060": null,
+      "confusion_matrix": {},
+      "per_label_metrics": {}
+    },
+    "dual_judge_selection": null
+  },
+  "sheet_A_gemini_qwen_raw_agreement_n100": 0.84
+}

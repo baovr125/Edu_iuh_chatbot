@@ -1,0 +1,118 @@
+name: Microservices AI Automated Quality Gate & CI Pipeline
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main, develop ]
+
+jobs:
+  backend-test-matrix:
+    name: Backend Test (${{ matrix.service }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        service:
+          - auth_service
+          - academic_chatbot_service
+          - realtime_translation_service
+          - doc_translation_service
+          - flashcard_service
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install Common Test Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pytest pytest-asyncio pytest-mock pytest-cov httpx
+          # Ưu tiên bản khóa phiên bản (tái lập được) nếu service có requirements.lock
+          if [ -f services/${{ matrix.service }}/requirements.lock ]; then
+            pip install -r services/${{ matrix.service }}/requirements.lock
+          elif [ -f services/${{ matrix.service }}/requirements.txt ]; then
+            pip install -r services/${{ matrix.service }}/requirements.txt
+          fi
+
+      # Realtime cần dữ liệu runtime mà Dockerfile chuẩn bị lúc build: NLTK WordNet/OMW và model NLLB.
+      # Checkout không kéo Git LFS (model.bin chỉ là file pointer) nên tải NLLB từ Hugging Face bằng chính
+      # download_model.py của service, rồi cache lại giữa các lần chạy.
+      - name: Cache realtime NLLB model
+        if: matrix.service == 'realtime_translation_service'
+        uses: actions/cache@v4
+        with:
+          path: services/realtime_translation_service/models/nllb-200-distilled-600M-ct2-int8
+          key: realtime-nllb-${{ hashFiles('services/realtime_translation_service/download_model.py') }}
+
+      - name: Prepare realtime runtime data (giống Dockerfile)
+        if: matrix.service == 'realtime_translation_service'
+        working-directory: services/realtime_translation_service
+        run: |
+          python -m nltk.downloader wordnet omw-1.4
+          NLLB_DIR=models/nllb-200-distilled-600M-ct2-int8
+          # Bỏ thư mục chỉ chứa file pointer của LFS để snapshot_download tải bản thật.
+          if [ "$(stat -c%s "$NLLB_DIR/model.bin")" -lt 1000000 ]; then rm -rf "$NLLB_DIR"; fi
+          python download_model.py
+          python verify_models.py
+
+      - name: Run PyTest with Coverage
+        run: |
+          pytest services/${{ matrix.service }}/tests -v --cov=services/${{ matrix.service }}/app --cov-report=xml --cov-report=term
+
+  rag-eval-benchmark:
+    name: RAG Retrieval & Benchmark Evaluation
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pytest
+
+      - name: Run RAG Evaluation Benchmark
+        run: |
+          pytest scripts/eval/test_rag_benchmark.py -v
+
+  frontend-tests:
+    name: Frontend React / Vitest Suite
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install Frontend Dependencies
+        working-directory: frontend
+        run: npm ci --legacy-peer-deps || npm install --legacy-peer-deps
+
+      - name: Run Vitest Suite
+        working-directory: frontend
+        run: npx vitest run
+
+  quality-gate-verdict:
+    name: 100% Quality Gate Verdict
+    needs: [backend-test-matrix, rag-eval-benchmark, frontend-tests]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check Status
+        run: |
+          echo "🎉 All backend services, RAG benchmarks, and frontend test suites passed with 100% success rate!"

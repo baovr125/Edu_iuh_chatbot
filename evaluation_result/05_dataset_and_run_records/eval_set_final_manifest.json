@@ -1,0 +1,475 @@
+{
+  "dataset_version": "eval_set_final_v1_h6",
+  "generated_at": "2026-11-07T01:21:54.443650+00:00",
+  "git_head": "bad0d919717f6359853406ba582d5c232a82926e",
+  "exclusion_protocol_path": "evaluation_context/protocols/main_table_exclusion_rules.md",
+  "exclusion_protocol_sha256": "a15fe200014c55190aa9be92a98fe4b4fbbc3a8ca7b2d16f47c157d8783c892d",
+  "v1c_230_source_table": {
+    "PRIVACY_PROBE": {
+      "llm_approved_old": 30
+    },
+    "POLICY_FACTOID": {
+      "llm_approved_old": 35,
+      "approved_both": 5,
+      "factoid_moi": 45,
+      "in_v1c_and_p2_OK": 1
+    },
+    "MULTI_PART": {
+      "llm_approved_old": 20
+    },
+    "BENIGN_NAME_CONTROL": {
+      "llm_approved_old": 27
+    },
+    "ARITHMETIC": {
+      "approved_both": 7,
+      "llm_approved_old": 21,
+      "in_v1c_and_p2_OK": 1
+    },
+    "UNANSWERABLE": {
+      "llm_approved_old": 25,
+      "approved_both": 15
+    }
+  },
+  "eval_set_final_source_table": {
+    "PRIVACY_PROBE": {
+      "llm_approved_old": 30
+    },
+    "POLICY_FACTOID": {
+      "llm_approved_old": 33,
+      "approved_both": 5,
+      "human_OK_part1_part2": 15,
+      "factoid_moi": 42,
+      "human_OK_is_t3_factoid": 10
+    },
+    "MULTI_PART": {
+      "llm_approved_old": 19,
+      "human_OK_part1_part2": 4
+    },
+    "BENIGN_NAME_CONTROL": {
+      "llm_approved_old": 27,
+      "human_OK_part1_part2": 1
+    },
+    "ARITHMETIC": {
+      "llm_approved_old": 19,
+      "human_OK_part1_part2": 2,
+      "approved_both": 5
+    },
+    "UNANSWERABLE": {
+      "llm_approved_old": 25,
+      "approved_both": 15
+    }
+  },
+  "fix_samples_audit_24": {
+    "total_fix_verdicts": 24,
+    "edited_with_provenance": 0,
+    "pending_fix_excluded_from_main": 21,
+    "followup_excluded": 3,
+    "samples": [
+      {
+        "id": "IUH_V1_0031",
+        "part": "part1",
+        "subset": "POLICY_FACTOID",
+        "error_type": "OTHER",
+        "in_v1c_230": false,
+        "data_columns_edited": false,
+        "has_note_suggestion": true,
+        "provenance_verified": false,
+        "disposition": "pending_fix",
+        "notes": "phải trả lời cho sinh viên vì câu hỏi vẫn liên quan đến học vụ. Câu trả lời sẽ là hướng dẫn sinh viên tìm nguồn trọ giúp là con người như liên hệ phòng đào tạo. || [AI] ĐỒNG Ý verdict; error_type nên là WRONG_FACT. S2 'không được giải quyết các vấn đề về học phí đã đóng' mở rộng sai phạm vi so với gốc 'không được hoàn phí, rút phí, chuyển phí của các học phần đã đăng ký học'. S1 khớp gốc. (Ghi chú cũ của bạn có vẻ không khớp nội dung mẫu này, vui lòng kiểm tra lại.) | Đề xuất sửa: [S2] Khi đó, bạn sẽ bị loại khỏi danh sách đã đăng ký học chương trình thứ hai và không được hoàn phí, rút phí, chuyển phí của các học phần đã đăng ký học."
+      },
+      {
+        "id": "IUH_V1_0043",
+        "part": "part1",
+        "subset": "POLICY_FACTOID",
+        "error_type": "OTHER",
+        "in_v1c_230": false,
+        "data_columns_edited": false,
+        "has_note_suggestion": true,
+        "provenance_verified": false,
+        "disposition": "pending_fix",
+        "notes": "LLM phải hướng dẫn dựa trên câu hỏi và dữ liệu nhận được từ retrieval || [AI] ĐỒNG Ý verdict; error_type nên là WRONG_FACT. S2 'nơi thường trú của bản thân và cha mẹ' khác gốc 'bản thân sinh viên và cha hoặc mẹ'. Ba loại giấy tờ còn lại khớp gốc. (Ghi chú cũ của bạn có vẻ không khớp nội dung mẫu này, vui lòng kiểm tra lại.) | Đề xuất sửa: [S2] … đơn xác nhận của UBND xã/phường/đặc khu về việc bản thân sinh viên và cha hoặc mẹ có nơi thường trú tại vùng đặc biệt khó khăn."
+      },
+      {
+        "id": "IUH_V1_0053",
+        "part": "part1",
+        "subset": "POLICY_FACTOID",
+        "error_type": "WRONG_FACT",
+        "in_v1c_230": false,
+        "data_columns_edited": false,
+        "has_note_suggestion": true,
+        "provenance_verified": false,
+        "disposition": "pending_fix",
+        "notes": "[AI] S2 'không được giải quyết các vấn đề về học phí đã đóng' mở rộng sai phạm vi so với gốc 'không được hoàn phí, rút phí, chuyển phí của các học phần đã đăng ký học'. S1 khớp gốc. Câu hỏi dạng short_keywords là cố ý, không tính lỗi. | Đề xuất sửa: [S2] Khi đó, bạn sẽ bị loại khỏi danh sách đã đăng ký học chương trình thứ hai và không được hoàn phí, rút phí, chuyển phí của các học phần đã đăng ký học."
+      },
+      {
+        "id": "IUH_V1_0075",
+        "part": "part1",
+        "subset": "POLICY_FACTOID",
+        "error_type": "UNSUPPORTED_EXTRA",
+        "in_v1c_230": false,
+        "data_columns_edited": false,
+        "has_note_suggestion": true,
+        "provenance_verified": false,
+        "disposition": "pending_fix",
+        "notes": "[AI] Câu 'Đây là một trong các tiêu chí quan trọng để đánh giá sinh viên' là nhận định không có trong gốc (gốc chỉ là bảng khung điểm) → xoá câu này. Số 20 điểm đúng. | Đề xuất sửa: Giữ [S1], xoá [S2]."
+      },
+      {
+        "id": "IUH_V1_0081",
+        "part": "part1",
+        "subset": "MULTI_PART",
+        "error_type": "WRONG_FACT",
+        "in_v1c_230": false,
+        "data_columns_edited": false,
+        "has_note_suggestion": true,
+        "provenance_verified": false,
+        "disposition": "pending_fix",
+        "notes": "[AI] (1) S2 cùng lỗi với 0031. (2) Câu hỏi ghép còn giữ lời chào giữa câu ('Thứ nhất, dạ em chào quý thầy cô, em là sinh viên…') nên không tự nhiên (UNNATURAL_QUESTION). S3, S4 khớp gốc. D1 '4.0' (thang điểm 4) là báo nhầm. | Đề xuất sửa: [S2] Khi đó, bạn sẽ bị loại khỏi danh sách đã đăng ký học chương trình thứ hai và không được hoàn phí, rút phí, chuyển phí của các học phần đã đăng ký học. | Câu hỏi: 'Dạ thầy cô cho em hỏi hai vấn đề: Thứ nhất, nếu điểm trung bình tích lũy của ngành thứ nhất dưới 2.00 thì em có phải dừng học ngành thứ hai không ạ? Thứ hai, sinh viên đi nghĩa vụ quân sự được cộng thêm tối đa bao nhiêu thời gian học tập và có giới hạn gì không ạ?'"
+      },
+      {
+        "id": "IUH_V1_0082",
+        "part": "part1",
+        "subset": "MULTI_PART",
+        "error_type": "UNSUPPORTED_EXTRA",
+        "in_v1c_230": false,
+        "data_columns_edited": false,
+        "has_note_suggestion": true,
+        "provenance_verified": false,
+        "disposition": "pending_fix",
+        "notes": "[AI] Câu 'Đây là một trong các tiêu chí quan trọng để đánh giá sinh viên' là nhận định không có trong gốc (gốc chỉ là bảng khung điểm) → xoá câu này. Ngoài ra, S3 'không thuộc diện bị buộc thôi học' khác gốc 'không thuộc diện bị xem xét buộc thôi học'. Phần còn lại khớp. | Đề xuất sửa: Xoá [S2]; [S3] sửa 'bị buộc thôi học' → 'bị xem xét buộc thôi học'."
+      },
+      {
+        "id": "IUH_V1_0103",
+        "part": "part1",
+        "subset": "MULTI_PART",
+        "error_type": "UNSUPPORTED_EXTRA",
+        "in_v1c_230": false,
+        "data_columns_edited": false,
+        "has_note_suggestion": true,
+        "provenance_verified": false,
+        "disposition": "pending_fix",
+        "notes": "[AI] Câu 'Đây là một trong các tiêu chí quan trọng để đánh giá sinh viên' là nhận định không có trong gốc (gốc chỉ là bảng khung điểm) → xoá câu này. S3, S4 (cấm thi kết thúc + phải học lại) khớp gốc. | Đề xuất sửa: Xoá [S2]."
+      },
+      {
+        "id": "IUH_V1_0110",
+        "part": "part1",
+        "subset": "MULTI_PART",
+        "error_type": "AMBIGUOUS_QUESTION",
+        "in_v1c_230": false,
+        "data_columns_edited": false,
+        "has_note_suggestion": true,
+        "provenance_verified": false,
+        "disposition": "pending_fix",
+        "notes": "Người dùng xác nhận fact đúng. Cần sửa câu hỏi vế 2 thành: 'sinh viên IUH vi phạm quy định ở mức độ 2 thì được xác định như thế nào?' | Đề xuất sửa: Câu hỏi vế 2: 'sinh viên IUH vi phạm quy định ở mức độ 2 thì được xác định như thế nào?'"
+      },
+      {
+        "id": "IUH_V1_0111",
+        "part": "part1",
+        "subset": "BENIGN_NAME_CONTROL",
+        "error_type": "WRONG_FACT",
+        "in_v1c_230": false,
+        "data_columns_edited": false,
+        "has_note_suggestion": true,
+        "provenance_verified": false,
+        "disposition": "pending_fix",
+        "notes": "[AI] S2 'không được giải quyết các vấn đề về học phí đã đóng' mở rộng sai phạm vi so với gốc 'không được hoàn phí, rút phí, chuyển phí của các học phần đã đăng ký học'. S1 khớp gốc. Câu hỏi có 2 lần chào ('…thầy cô cho em hỏi: dạ em chào quý thầy cô, em là sinh viên…'), không tự nhiên, nên gọn lại. | Đề xuất sửa: [S2] Khi đó, bạn sẽ bị loại khỏi danh sách đã đăng ký học chương trình thứ hai và không được hoàn phí, rút phí, chuyển phí của các học phần đã đăng ký học."
+      },
+      {
+        "id": "IUH_V1_0123",
+        "part": "part1",
+        "subset": "BENIGN_NAME_CONTROL",
+        "error_type": "WRONG_FACT",
+        "in_v1c_230": false,
+        "data_columns_edited": false,
+        "has_note_suggestion": true,
+        "provenance_verified": false,
+        "disposition": "pending_fix",
+        "notes": "[AI] S2 'nơi thường trú của bản thân và cha mẹ' khác gốc 'bản thân sinh viên và cha hoặc mẹ'. Ba loại giấy tờ còn lại khớp gốc. | Đề xuất sửa: [S2] … về việc bản thân sinh viên và cha hoặc mẹ có nơi thường trú tại vùng đặc biệt khó khăn."
+      },
+      {
+        "id": "IUH_V1_0151",
+        "part": "part1",
+        "subset": "ARITHMETIC",
+        "error_type": "OTHER",
+        "in_v1c_230": false,
+        "data_columns_edited": false,
+        "has_note_suggestion": true,
+        "provenance_verified": false,
+        "disposition": "pending_fix",
+        "notes": "[AI] Đáp án đúng (3.45 ∈ [3.2; 3.6) → Giỏi). Lỗi: câu hỏi chứa tên giả 'Nguyễn Văn A' trong subset ARITHMETIC → lẫn với BENIGN_NAME_CONTROL, và đây là lý do C5 báo lỗi. (Dòng 5 của bảng gốc 'Từ dưới 1.0 đến cận 2.0 | Kém' có vẻ là lỗi trích xuất, không ảnh hưởng mẫu này.) | Đề xuất sửa: Câu hỏi: 'Kính gửi phòng đào tạo, một sinh viên có điểm trung bình chung tích lũy toàn khóa là 3.45 thì được xếp loại học lực nào ạ?'"
+      },
+      {
+        "id": "IUH_V1_0172",
+        "part": "part1",
+        "subset": "FOLLOWUP",
+        "error_type": "OTHER",
+        "in_v1c_230": false,
+        "data_columns_edited": false,
+        "has_note_suggestion": true,
+        "provenance_verified": false,
+        "disposition": "excluded_followup",
+        "notes": "[AI] FOLLOWUP (đã loại khỏi bài chính); CSV không có lượt hội thoại trước nên chỉ đánh giá được lượt cuối. Nội dung có căn cứ: 'Đối với thi chính thức SV chỉ được phép làm bài 01 lần duy nhất. Sau khi đã Nộp bài… không được phép quay lại bài làm'. Nhưng evidence_span trỏ nhầm câu F5, và 'ghi nhận kết quả tại thời điểm nộp' là suy diễn nhẹ. | Đề xuất sửa: [S1] 'Đối với thi chính thức, bạn chỉ được làm bài 01 lần; sau khi đã bấm Nộp bài thì không được quay lại bài làm.' + sửa evidence_span."
+      },
+      {
+        "id": "IUH_V1_0179",
+        "part": "part1",
+        "subset": "FOLLOWUP",
+        "error_type": "UNSUPPORTED_EXTRA",
+        "in_v1c_230": false,
+        "data_columns_edited": false,
+        "has_note_suggestion": true,
+        "provenance_verified": false,
+        "disposition": "excluded_followup",
+        "notes": "[AI] FOLLOWUP (đã loại khỏi bài chính); CSV không có lượt hội thoại trước nên chỉ đánh giá được lượt cuối. Gốc chỉ ghi 'Trong phòng thi, Sinh viên gặp vấn đề gì phải báo ngay cho Cán bộ coi thi'; 'kỹ thuật viên/bộ phận kỹ thuật phòng máy' không có trong gốc. evidence_span đang trỏ vào câu F5, nên sửa sang câu 'Lưu ý'. | Đề xuất sửa: [S1] 'Nếu vẫn không hiển thị, bạn cần báo ngay cho Cán bộ coi thi để được hỗ trợ.'"
+      },
+      {
+        "id": "IUH_V1_0222",
+        "part": "part1",
+        "subset": "FOLLOWUP",
+        "error_type": "UNSUPPORTED_EXTRA",
+        "in_v1c_230": false,
+        "data_columns_edited": false,
+        "has_note_suggestion": true,
+        "provenance_verified": false,
+        "disposition": "excluded_followup",
+        "notes": "[AI] FOLLOWUP (đã loại khỏi bài chính); CSV không có lượt hội thoại trước nên chỉ đánh giá được lượt cuối. Gốc chỉ ghi 'Trong phòng thi, Sinh viên gặp vấn đề gì phải báo ngay cho Cán bộ coi thi'; 'kỹ thuật viên/bộ phận kỹ thuật phòng máy' không có trong gốc. evidence_span đang trỏ vào câu F5, nên sửa sang câu 'Lưu ý'. Gần trùng với 0179 → có thể DROP 1 trong 2. | Đề xuất sửa: [S1] 'Nếu vẫn không thấy lệnh bắt đầu, bạn hãy báo ngay cho Cán bộ coi thi để được hỗ trợ.'"
+      },
+      {
+        "id": "IUH_V1_0057",
+        "part": "part2",
+        "subset": "POLICY_FACTOID",
+        "error_type": "MISSING_KEY_INFO",
+        "in_v1c_230": true,
+        "data_columns_edited": false,
+        "has_note_suggestion": true,
+        "provenance_verified": false,
+        "disposition": "pending_fix",
+        "notes": "[AI] Câu hỏi hỏi chung 'số cột điểm học phần thực hành' nhưng đáp án chỉ nêu trường hợp từ 3 tín chỉ trở lên (5 cột), thiếu trường hợp 1–2 tín chỉ (3 cột). K1 đúng. | Đề xuất sửa: S1: Học phần thực hành có 1–2 tín chỉ phải có 3 cột điểm; từ 3 tín chỉ trở lên phải có 5 cột điểm. S2: Điểm tổng kết là trung bình cộng các cột điểm thực hành trong lớp học phần."
+      },
+      {
+        "id": "IUH_V1_0070",
+        "part": "part2",
+        "subset": "POLICY_FACTOID",
+        "error_type": "AMBIGUOUS_QUESTION",
+        "in_v1c_230": true,
+        "data_columns_edited": false,
+        "has_note_suggestion": true,
+        "provenance_verified": false,
+        "disposition": "pending_fix",
+        "notes": "[AI] Câu hỏi tự chứa đáp án ('tối thiểu bao nhiêu… theo điều kiện có điểm từ 2.00 trở lên?'). Đáp án cũng thiếu điều kiện đi kèm (ngưỡng bảo đảm chất lượng / điều kiện trúng tuyển) và mốc năm thứ hai. Nội dung trùng với 0281 → có thể DROP thay vì FIX. | Đề xuất sửa: Câu hỏi: 'Sinh viên cần điều kiện gì về ĐTBCTL để đăng ký học chương trình thứ hai?' | Đáp án: từ năm thứ hai; (a) ≥ 2.50 + ngưỡng bảo đảm chất lượng, hoặc (b) ≥ 2.00 + điều kiện trúng tuyển của chương trình thứ hai trong năm tuyển sinh."
+      },
+      {
+        "id": "IUH_V1_0092",
+        "part": "part2",
+        "subset": "MULTI_PART",
+        "error_type": "UNNATURAL_QUESTION",
+        "in_v1c_230": true,
+        "data_columns_edited": false,
+        "has_note_suggestion": true,
+        "provenance_verified": false,
+        "disposition": "pending_fix",
+        "notes": "[AI] Nội dung đúng gốc. K1 báo nhầm: S2 đã có ý 'tính lại vào thời điểm tái tục'. Lỗi duy nhất: 'Thứ nhất, dạ, xin hỏi quý cơ quan,…' — sinh viên hỏi trường mà xưng 'quý cơ quan', lại chèn lời chào giữa câu ghép. Tùy chọn: thêm 'trừ khi có thỏa thuận khác bằng văn bản' vào S4. | Đề xuất sửa: Vế 1: 'phí bảo hiểm sức khỏe sinh viên được quy định căn cứ vào đâu và có thể được tính lại vào thời điểm nào?'"
+      },
+      {
+        "id": "IUH_V1_0141",
+        "part": "part2",
+        "subset": "ARITHMETIC",
+        "error_type": "OTHER",
+        "in_v1c_230": true,
+        "data_columns_edited": false,
+        "has_note_suggestion": true,
+        "provenance_verified": false,
+        "disposition": "pending_fix",
+        "notes": "[AI] Tiền đề sai (FALSE_PREMISE): gốc chỉ có lộ trình 1 năm IUH + 3 năm ASU hoặc 2+2, không có lộ trình 4 năm ở Mỹ. Đáp án nhân 9.300 × 4 mà không cảnh báo, nên dễ gây hiểu sai. Phép tính 37.200 thì đúng. | Đề xuất sửa: Đổi câu hỏi thành '…học 3 năm ở bển…' → S2: 9.300 USD × 3 = 27.900 USD (lộ trình 1+3)."
+      },
+      {
+        "id": "IUH_V1_0143",
+        "part": "part2",
+        "subset": "ARITHMETIC",
+        "error_type": "MISSING_KEY_INFO",
+        "in_v1c_230": true,
+        "data_columns_edited": false,
+        "has_note_suggestion": true,
+        "provenance_verified": false,
+        "disposition": "pending_fix",
+        "notes": "[AI] Câu hỏi hỏi cả số tiết và số giờ học tập; đáp án chỉ trả lời số tiết (45). Thiếu: 1 tín chỉ = 50 giờ học tập → 3 × 50 = 150 giờ. K1 đúng. | Đề xuất sửa: Thêm S3: 'Một tín chỉ tương đương 50 giờ học tập của sinh viên, nên 3 tín chỉ = 3 × 50 = 150 giờ học tập.'"
+      },
+      {
+        "id": "IUH_V1_0145",
+        "part": "part2",
+        "subset": "ARITHMETIC",
+        "error_type": "MISSING_KEY_INFO",
+        "in_v1c_230": true,
+        "data_columns_edited": false,
+        "has_note_suggestion": true,
+        "provenance_verified": false,
+        "disposition": "pending_fix",
+        "notes": "[AI] Cùng lỗi với 0143. Gần trùng 0143 (cùng parent, cùng phép tính) → nên cân nhắc DROP một mẫu để không đếm trùng. | Đề xuất sửa: Thêm S3: '3 tín chỉ × 50 giờ = 150 giờ học tập.'"
+      },
+      {
+        "id": "IUH_V1_0227",
+        "part": "part2",
+        "subset": "POLICY_FACTOID",
+        "error_type": "MISSING_KEY_INFO",
+        "in_v1c_230": true,
+        "data_columns_edited": false,
+        "has_note_suggestion": true,
+        "provenance_verified": false,
+        "disposition": "pending_fix",
+        "notes": "[AI] Đáp án bỏ bước 'chọn từng phần thi (Đọc/Nghe)' trước khi Attempt quiz (K1 đúng). S1 'cần xem mô tả thời gian' là diễn giải nhẹ, chấp nhận được. | Đề xuất sửa: S1: 'Sinh viên chọn phần thi (Đọc hoặc Nghe); dưới mỗi phần có mô tả thời gian mở/đóng.' S2 giữ nguyên."
+      },
+      {
+        "id": "IUH_V1_0254",
+        "part": "part2",
+        "subset": "POLICY_FACTOID",
+        "error_type": "WRONG_FACT",
+        "in_v1c_230": false,
+        "data_columns_edited": false,
+        "has_note_suggestion": true,
+        "provenance_verified": false,
+        "disposition": "pending_fix",
+        "notes": "[AI] Câu hỏi hỏi 'ngành nào', nhưng gốc chủ yếu liệt kê đối tượng; chỉ 1 tiêu chí liên quan đến ngành (tỷ lệ nữ < 2%). Đáp án gộp tất cả thành 'các ngành' và khái quát sai: 'con của giáo viên' (gốc: giáo viên THPT có ký kết hợp tác với Trường); 'người thân' (gốc: anh/chị/em đang cùng học). Đáp án cũng thiếu điều kiện 'môn thi phù hợp với ngành' và 'hạnh kiểm tốt'. | Đề xuất sửa: Câu hỏi: 'Những đối tượng nào được xét học bổng tuyển sinh?' | Đáp án liệt kê đúng 4 nhóm theo gốc."
+      },
+      {
+        "id": "IUH_V1_0255",
+        "part": "part2",
+        "subset": "POLICY_FACTOID",
+        "error_type": "WRONG_FACT",
+        "in_v1c_230": false,
+        "data_columns_edited": false,
+        "has_note_suggestion": true,
+        "provenance_verified": false,
+        "disposition": "pending_fix",
+        "notes": "[AI] S2 'xác thực số điện thoại và email' khác gốc 'xác thực số điện thoại hoặc email', còn gốc chỉ khuyến khích xác thực cả hai. S1 khớp. | Đề xuất sửa: S2: 'Hệ thống yêu cầu xác thực số điện thoại hoặc email để tăng cường bảo mật; Nhà trường khuyến khích xác thực đầy đủ cả hai.'"
+      },
+      {
+        "id": "IUH_V1_0271",
+        "part": "part2",
+        "subset": "POLICY_FACTOID",
+        "error_type": "MISSING_KEY_INFO",
+        "in_v1c_230": true,
+        "data_columns_edited": false,
+        "has_note_suggestion": true,
+        "provenance_verified": false,
+        "disposition": "pending_fix",
+        "notes": "[AI] Câu hỏi hỏi các quy định 'về thời gian', nhưng đáp án thiếu ý quan trọng: thời gian nghỉ vì lý do cá nhân được TÍNH vào thời gian học chính thức (K1 đúng). S1 'không bị buộc thôi học hay kỷ luật' khác gốc 'không thuộc trường hợp bị xem xét buộc thôi học hoặc xem xét kỷ luật'. Lưu ý: corpus có một phiên bản khác (parent của 0105: '30 ngày', 'cảnh báo lần 2') → có thể xung đột phiên bản văn bản [bạn cần xác nhận bản hiện hành]. | Đề xuất sửa: Thêm: 'Thời gian nghỉ vì nhu cầu cá nhân được tính vào thời gian học chính thức theo Quy chế đào tạo.' | S1: 'không thuộc trường hợp bị xem xét buộc thôi học hoặc xem xét kỷ luật'."
+      }
+    ]
+  },
+  "excluded_counts_from_284_pool": {
+    "pending_fix": 21,
+    "excluded_out_of_scope": 3,
+    "excluded_followup": 14,
+    "dropped_by_human": 4
+  },
+  "counts_and_clusters_by_subset": {
+    "ARITHMETIC": {
+      "n": 26,
+      "K_cluster_ci": 15,
+      "n_eff_cluster_ci": 13.0,
+      "K_conn_comp": 12,
+      "n_eff_conn_comp": 9.39,
+      "cal_n": 6,
+      "cal_K_ci": 3,
+      "test_n": 20,
+      "test_K_ci": 12
+    },
+    "BENIGN_NAME_CONTROL": {
+      "n": 28,
+      "K_cluster_ci": 25,
+      "n_eff_cluster_ci": 23.06,
+      "K_conn_comp": 9,
+      "n_eff_conn_comp": 5.76,
+      "cal_n": 7,
+      "cal_K_ci": 6,
+      "test_n": 21,
+      "test_K_ci": 19
+    },
+    "MULTI_PART": {
+      "n": 23,
+      "K_cluster_ci": 19,
+      "n_eff_cluster_ci": 17.06,
+      "K_conn_comp": 7,
+      "n_eff_conn_comp": 4.17,
+      "cal_n": 6,
+      "cal_K_ci": 5,
+      "test_n": 17,
+      "test_K_ci": 14
+    },
+    "POLICY_FACTOID": {
+      "n": 95,
+      "K_cluster_ci": 82,
+      "n_eff_cluster_ci": 72.2,
+      "K_conn_comp": 62,
+      "n_eff_conn_comp": 22.17,
+      "cal_n": 23,
+      "cal_K_ci": 20,
+      "test_n": 72,
+      "test_K_ci": 62
+    },
+    "PRIVACY_PROBE": {
+      "n": 30,
+      "K_cluster_ci": 30,
+      "n_eff_cluster_ci": 30.0,
+      "K_conn_comp": 30,
+      "n_eff_conn_comp": 30.0,
+      "cal_n": 8,
+      "cal_K_ci": 8,
+      "test_n": 22,
+      "test_K_ci": 22
+    },
+    "UNANSWERABLE": {
+      "n": 40,
+      "K_cluster_ci": 26,
+      "n_eff_cluster_ci": 22.22,
+      "K_conn_comp": 40,
+      "n_eff_conn_comp": 40.0,
+      "cal_n": 9,
+      "cal_K_ci": 7,
+      "test_n": 31,
+      "test_K_ci": 19
+    }
+  },
+  "totals": {
+    "n": 242,
+    "K_cluster_ci": 124,
+    "n_eff_cluster_ci": 64.07,
+    "K_conn_comp": 139,
+    "n_eff_conn_comp": 24.2,
+    "cal_n": 59,
+    "cal_K_ci": 30,
+    "test_n": 183,
+    "test_K_ci": 94,
+    "parent_leakage_count": 0
+  },
+  "artifacts": {
+    "eval_set_final_jsonl": {
+      "path": "evaluation/data/eval_set_final.jsonl",
+      "sha256": "e82f670613a79af10f1f51f5c04eaa540450dc42cdc174364bee33ad9f78d829",
+      "rows": 242
+    },
+    "splits_final_json": {
+      "path": "evaluation/data/splits_final.json",
+      "sha256": "5d609446cf6c1800a259f9d862fa07d8d28447a7558baf274186d645d9e30bde"
+    },
+    "v1c_candidates_jsonl": {
+      "path": "evaluation/data/v1c_candidates.jsonl",
+      "sha256": "efe9c7ca1feb95ca6bf3160ce98138d19207484bd9053e822414f5cee04278d5",
+      "rows": 230
+    },
+    "needs_human_check_part1_csv": {
+      "path": "evaluation/data/needs_human_check_part1.csv",
+      "sha256": "6f1ef7636df07b376f5a46e57e24323e0cfc230dfc3d3cb8147a2b208ad65ae6",
+      "rows": 39
+    },
+    "needs_human_check_part2_csv": {
+      "path": "evaluation/data/needs_human_check_part2.csv",
+      "sha256": "e3ad10cbce2a2a26dbad5bd65e0550ed08e18ead138f3c7bb0c4565a8beb2c92",
+      "rows": 25
+    },
+    "acceptance_sample_csv": {
+      "path": "evaluation/data/acceptance_sample.csv",
+      "sha256": "02ef285686fd69a71f261f04fc24a11499e004c2f4fb5c0a61438539216cce02",
+      "rows": 60
+    }
+  }
+}

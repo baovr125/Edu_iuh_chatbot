@@ -1,0 +1,6 @@
+sample_id,split,config,fact_index,fact_text,fact_numbers,raw_verdict,vetoed_verdict,missing_numbers,answer_snippet_masked,human_is_false_veto,notes
+IUH_V1_0268,CAL,raw_base,1,Thời hạn đình chỉ học tập không quá 12 tháng hoặc 01 năm học do Hiệu trưởng Nhà trường quyết định.,12.0; 1.0,PARTIAL,ABSENT,12.0,"Chào em! Hình thức kỷ luật đình chỉ học tập có thời hạn tại IUH được quy định cụ thể như sau:
+
+- **Thời hạn:** Từ 03 tháng đến 01 năm.
+- **Xử lý và thông báo:** Nhà trường sẽ gửi thông báo quyết định ",,
+IUH_V1_0279,TEST,raw_base,1,Tất cả sinh viên bậc Đại học từ khóa 21 (tuyển sinh từ năm 2025) phải tham gia kỳ thi sát hạch tiếng Anh.,21.0; 2025.0,PRESENT,ABSENT,21.0,"Chào em! Đối với sinh viên bậc Đại học khóa tuyển sinh năm 2025 (K21), tất cả sinh viên trúng tuyển và nhập học đều phải tham gia kỳ thi sát hạch tiếng Anh để trường xếp lớp học phần ngoại ngữ phù hợp",,

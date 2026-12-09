@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Báo cho trình duyệt biết theme hiện tại để thanh cuộn, <select>, hộp kiểm, autofill... đổi theo. */
+:root {
+  color-scheme: light;
+}
+:root.dark {
+  color-scheme: dark;
+}
+
+/* Màu bôi chọn chữ theo màu chủ đạo (xanh nhẹ). */
+::selection {
+  background: rgb(191 219 254 / 0.7); /* brand-200 */
+}
+:root.dark ::selection {
+  background: rgb(30 64 175 / 0.6); /* brand-800 */
+}
+
+/* Chặn cuộn ngang ngoài ý muốn ở cấp trang (từng khối có bảng/code tự cuộn ngang bên trong). */
+html,
+body {
+  overflow-x: clip;
+}
+
+/* iOS Safari tự phóng to trang khi focus vào ô nhập có cỡ chữ < 16px: ép 16px trên thiết bị cảm ứng. */
+@media (pointer: coarse) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+  select,
+  textarea {
+    font-size: 16px;
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.5;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.06);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 3.8s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 3.2s ease-in-out infinite;
+}

@@ -1,0 +1,104 @@
+# Bỏ qua môi trường ảo (Thêm tên thư mục môi trường ảo của bạn vào đây)
+chatbot/
+venv/
+env/
+backend/data/
+node_modules/
+
+# Bỏ qua cache của Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# Bỏ qua các file tạm/IDE
+.vscode/
+scratch/
+
+# Bỏ qua file môi trường
+.env
+# Bí mật triển khai (chỉ file mẫu *.example được commit)
+.env.prod
+.env.*.local
+
+# skip agent skills
+.agent/
+.plan/
+
+PROJECT_LOG.md
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Vite dep-optimizer cache và log chạy test của frontend
+frontend/.vite/
+frontend/frontend_test_results.txt
+# File trạng thái build tăng dần do `tsc -b` sinh ra
+frontend/tsconfig.tsbuildinfo
+# Ảnh chụp kiểm tra giao diện (lớn, giữ cục bộ, không đưa vào git)
+frontend/screenshots-responsive/
+
+# log and data
+/data/
+# Ngoại lệ: dữ liệu tĩnh của frontend là mã nguồn (được import khi build), không phải dữ liệu chạy.
+!frontend/src/data/
+logs/
+hf_models/
+
+venv_marker/
+venv_marker_latest/
+
+# Evaluation and Test outputs
+services/doc_translation_service/eval_outputs/
+services/doc_translation_service/eval_reports/
+services/doc_translation_service/temp_translated/
+test_render.pdf
+Translated_*.pdf
+
+# ==============================================================================
+# Evaluation Artifacts: Keep official results/data/runs, exclude ephemeral logs/caches
+# ==============================================================================
+evaluation/**/__pycache__/
+evaluation/**/.pytest_cache/
+evaluation/**/*.log
+evaluation/data/judge_cache*.jsonl
+evaluation/data/triage_cache.jsonl
+evaluation/data/rewriter_cache.jsonl
+evaluation/review/cache/
+evaluation/review/*_progress.jsonl
+
+# Legacy & archive patterns
+evaluation/**/archive/
+**/archive/
+evaluation/archive/
+evaluation/results/selftest_*
+evaluation/review/*.jsonl
+evaluation_context/*.diff
+evaluation_context/snapshots/
+
+
+docs/
+IUH ChatBot*.png
+# ==============================================================================
+# Không đưa lên repo công khai (file vẫn giữ trên máy)
+# ==============================================================================
+# Model NLLB 600 MB: tải lại bằng services/realtime_translation_service/download_model.py
+services/realtime_translation_service/models/
+# Bài báo tham khảo (PDF của tác giả khác)
+paper/
+# Nháp nội bộ của đợt đánh giá; bản chọn lọc nằm ở evaluation_result/
+evaluation_context/
+# Kết quả chạy thô của đợt đánh giá (908 file)
+evaluation/runs/
+run_mod.md
+
+# Tuỳ chọn: bỏ dấu # nếu muốn ẩn thêm
+# services/realtime_translation_service/tests/test_results/test_artifacts/
+# services/doc_translation_service/font_word/

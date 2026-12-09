@@ -1,0 +1,600 @@
+﻿id,subset,kind,câu hỏi,đáp án đánh số S1..Sn,facts,evidence_spans,parent đầy đủ <=2500 ký tự (evidence bao >>> <<<),lý do LLM nghi,reviewer_verdict,error_type,notes
+IUH_V1_0031,POLICY_FACTOID,human_approved_llm_rejected,"Dạ em chào quý thầy cô, em là sinh viên đang theo học chương trình đào tạo song ngành tại IUH, em muốn hỏi nếu điểm trung bình tích lũy của ngành thứ nhất không đạt mức 2.00 thì em có bị buộc dừng học ngành thứ hai không ạ?","[S1] Nếu điểm trung bình tích lũy của chương trình thứ nhất dưới 2.00 hoặc bạn thuộc diện cảnh báo kết quả học tập, bạn phải dừng học chương trình thứ hai vào học kỳ kế tiếp. [S2] Khi đó, bạn sẽ bị loại khỏi danh sách ngành thứ hai và không được giải quyết các vấn đề về học phí đã đóng.","[F1] Điểm trung bình tích lũy dưới 2.00 dẫn đến việc dừng học chương trình thứ hai. | [F2] Sinh viên bị cảnh báo kết quả học tập phải dừng học chương trình thứ hai ở học kỳ tiếp theo. | [F3] Sinh viên bị loại khỏi danh sách ngành thứ hai sẽ không được hoàn, rút hoặc chuyển phí học phần.",nếu ĐTBHLTL của chương trình thứ nhất đạt dưới 2.00 (theo thang điểm 4) hoặc sinh viên thuộc diện bị cảnh báo kết quả học tập thì phải dừng học chương trình thứ hai ở học kỳ tiếp theo,"**3. Trong quá trình sinh viên học song ngành**
+, >>>nếu ĐTBHLTL của chương trình thứ nhất đạt dưới 2.00 (theo thang điểm 4) hoặc sinh viên thuộc diện bị cảnh báo kết quả học tập thì phải dừng học chương trình thứ hai ở học kỳ tiếp theo<<<. Khi đó, sinh viên sẽ bị loại khỏi danh sách đã đăng ký học chương trình thứ hai và không được hoàn phí, rút phí, chuyển phí của các học phần đã đăng ký học.","LLM_REJECTED(fwd=ALL_SUPPORTED, adv=HAS_CONTRADICTION) | fwd_note=Derived from sentence list | adv_note=Câu trả lời có chứa ý sai lệch so với quy chế gốc ở vế liên quan đến học phí (câu số 2), khi dùng cụm từ chung chung 'không được giải quyết các vấn đề về học phí đã đóng' thay vì quy định cụ thể 'không được hoàn phí, rút phí, chuyển phí của các học phần đã đăng ký học'.",FIX,OTHER,"phải trả lời cho sinh viên vì câu hỏi vẫn liên quan đến học vụ. Câu trả lời sẽ là hướng dẫn sinh viên tìm nguồn trọ giúp là con người như liên hệ phòng đào tạo. || [AI] ĐỒNG Ý verdict; error_type nên là WRONG_FACT. S2 'không được giải quyết các vấn đề về học phí đã đóng' mở rộng sai phạm vi so với gốc 'không được hoàn phí, rút phí, chuyển phí của các học phần đã đăng ký học'. S1 khớp gốc. (Ghi chú cũ của bạn có vẻ không khớp nội dung mẫu này, vui lòng kiểm tra lại.) | Đề xuất sửa: [S2] Khi đó, bạn sẽ bị loại khỏi danh sách đã đăng ký học chương trình thứ hai và không được hoàn phí, rút phí, chuyển phí của các học phần đã đăng ký học."
+IUH_V1_0043,POLICY_FACTOID,human_approved_llm_rejected,Sinh viên dân tộc thiểu số tại IUH cần chuẩn bị những giấy tờ gì để được hưởng chính sách giảm 70% học phí nếu gia đình cư trú tại các xã đặc biệt khó khăn?,"[S1] Sinh viên thuộc diện dân tộc thiểu số cư trú tại các vùng đặc biệt khó khăn cần nộp bản sao giấy khai sinh và giấy xác nhận cư trú từ công an địa phương. [S2] Ngoài ra, sinh viên phải cung cấp đơn xác nhận từ Ủy ban nhân dân cấp xã về nơi thường trú của bản thân và cha mẹ theo quy định.",[F1] Sinh viên dân tộc thiểu số cần nộp bản sao giấy khai sinh. | [F2] Sinh viên cần giấy xác nhận cư trú do công an địa phương cấp. | [F3] Sinh viên cần đơn xác nhận từ Ủy ban nhân dân cấp xã về nơi thường trú.,"Bản sao giấy khai sinh; | Giấy xác nhận thông tin về cư trú do công an địa phương cấp; | Đơn xác nhận của Ủy ban nhân dân xã, phường, đặc khu trực thuộc cấp tỉnh","**1. Đối tượng giảm 70% học phí**
+Sinh viên là người dân tộc thiểu số (ngoài đối tượng dân tộc thiểu số rất ít người) mà bản thân và cha mẹ hoặc mẹ có nơi thường trú tại thôn/bản đặc biệt khó khăn, xã khu vực III vùng đồng bào dân tộc và miền núi, xã đặc biệt khó khăn vùng bãi ngang, ven biển và hải đảo theo quy định của cơ quan có thẩm quyền.
+- >>>Bản sao giấy khai sinh;<<<
+- >>>Giấy xác nhận thông tin về cư trú do công an địa phương cấp;<<<
+- >>>Đơn xác nhận của Ủy ban nhân dân xã, phường, đặc khu trực thuộc cấp tỉnh<<< về việc bản thân sinh viên và cha hoặc mẹ ở nơi thường trú tại thôn/bản đặc biệt khó khăn, xã khu vực III vùng đồng bào dân tộc và miền núi, xã đặc biệt khó khăn vùng bãi ngang, ven biển và hải đảo theo quy định của cơ quan có thẩm quyền.
+Các quy định của cơ quan có thẩm quyền ban hành danh mục vùng, địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn (xem Phụ lục I).","LLM_REJECTED(fwd=ALL_SUPPORTED, adv=HAS_CONTRADICTION) | fwd_note=Derived from sentence list",FIX,OTHER,"LLM phải hướng dẫn dựa trên câu hỏi và dữ liệu nhận được từ retrieval || [AI] ĐỒNG Ý verdict; error_type nên là WRONG_FACT. S2 'nơi thường trú của bản thân và cha mẹ' khác gốc 'bản thân sinh viên và cha hoặc mẹ'. Ba loại giấy tờ còn lại khớp gốc. (Ghi chú cũ của bạn có vẻ không khớp nội dung mẫu này, vui lòng kiểm tra lại.) | Đề xuất sửa: [S2] … đơn xác nhận của UBND xã/phường/đặc khu về việc bản thân sinh viên và cha hoặc mẹ có nơi thường trú tại vùng đặc biệt khó khăn."
+IUH_V1_0044,POLICY_FACTOID,f1_incomplete,"Sinh viên IUH muốn đóng học phí qua app điện thoại của Agribank, NamAbank hoặc Vietcombank thì cần thao tác như thế nào?","[S1] Bạn hãy mở ứng dụng ngân hàng, chọn mục thanh toán hóa đơn rồi tìm đến phần thanh toán học phí. [S2] Sau đó, bạn chọn Trường Đại học Công nghiệp Thành phố Hồ Chí Minh, nhập mã sinh viên để tra cứu và chọn học phần cần đóng rồi thực hiện thanh toán.","[F1] Sinh viên có thể thanh toán học phí qua ứng dụng điện thoại của Agribank, NamAbank, Vietcombank. | [F2] Cần chọn mục thanh toán học phí và tìm tên Trường Đại học Công nghiệp Thành phố Hồ Chí Minh. | [F3] Mã sinh viên được dùng làm mã tra cứu để chọn học phần cần đóng.","Gạch nợ trực tiếp qua ứng dụng trên điện thoại từ Agribank, NamAbank, Vietcombank | chọn Trường Đại học Công nghiệp Thành phố Hồ Chí Minh/ mã tra cứu (mã sinh viên)/ chọn môn cần đóng/ thực hiện thanh toán","###### 1. Nộp học phí qua Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam
+(Agribank), Ngân hàng Nam Á (NamAbank), Ngân hàng TMCP Ngoại thương VN
+ (Vietcombank) *(gạch nợ trực tiếp)*.
+
+- Nộp tiền tại các **quầy giao dịch** của **Ngân hàng Agribank, NamAbank,
+ Vietcombank** *(tại các Chi nhánh và phòng giao dịch trên toàn
+ quốc)* sinh viên cung cấp **MÃ SỐ SINH VIÊN** để thực hiện giao dịch
+ nộp tiền học phí.
+
+
+ - **Gạch nợ trực tiếp qua ứng dụng trên điện thoại từ Agribank, NamAbank,
+ Vietcombank** bằng cách: vào ứng dụng app trên điện thoại/ thanh toán hoá
+ đơn/ thanh toán học phí/ chọn Trường Đại học Công nghiệp Thành phố Hồ Chí
+ Minh/ mã tra cứu (mã sinh viên)/ chọn môn cần đóng/ thực hiện thanh toán.","F1_FACT_NOT_ENTAILED(2/3: Sinh viên có thể thanh toán học phí qua ứng dụng điện thoại của Agribank, NamAbank, Vietcombank.)",OK,,[AI] F1 báo nhầm: đáp án không nhắc lại tên 3 ngân hàng nhưng câu hỏi đã nêu. Các bước (thanh toán hoá đơn → thanh toán học phí → chọn trường → mã SV → chọn môn → thanh toán) khớp gốc.
+IUH_V1_0053,POLICY_FACTOID,human_approved_llm_rejected,điểm trung bình ngành 1 dưới 2.00,"[S1] Nếu điểm trung bình tích lũy của chương trình thứ nhất dưới 2.00 hoặc bạn thuộc diện cảnh báo kết quả học tập, bạn phải dừng học chương trình thứ hai vào học kỳ kế tiếp. [S2] Khi đó, bạn sẽ bị loại khỏi danh sách ngành thứ hai và không được giải quyết các vấn đề về học phí đã đóng.","[F1] Điểm trung bình tích lũy dưới 2.00 dẫn đến việc dừng học chương trình thứ hai. | [F2] Sinh viên bị cảnh báo kết quả học tập phải dừng học chương trình thứ hai ở học kỳ tiếp theo. | [F3] Sinh viên bị loại khỏi danh sách ngành thứ hai sẽ không được hoàn, rút hoặc chuyển phí học phần.",nếu ĐTBHLTL của chương trình thứ nhất đạt dưới 2.00 (theo thang điểm 4) hoặc sinh viên thuộc diện bị cảnh báo kết quả học tập thì phải dừng học chương trình thứ hai ở học kỳ tiếp theo,"**3. Trong quá trình sinh viên học song ngành**
+, >>>nếu ĐTBHLTL của chương trình thứ nhất đạt dưới 2.00 (theo thang điểm 4) hoặc sinh viên thuộc diện bị cảnh báo kết quả học tập thì phải dừng học chương trình thứ hai ở học kỳ tiếp theo<<<. Khi đó, sinh viên sẽ bị loại khỏi danh sách đã đăng ký học chương trình thứ hai và không được hoàn phí, rút phí, chuyển phí của các học phần đã đăng ký học.","LLM_REJECTED(fwd=ALL_SUPPORTED, adv=HAS_CONTRADICTION)",FIX,WRONG_FACT,"[AI] S2 'không được giải quyết các vấn đề về học phí đã đóng' mở rộng sai phạm vi so với gốc 'không được hoàn phí, rút phí, chuyển phí của các học phần đã đăng ký học'. S1 khớp gốc. Câu hỏi dạng short_keywords là cố ý, không tính lỗi. | Đề xuất sửa: [S2] Khi đó, bạn sẽ bị loại khỏi danh sách đã đăng ký học chương trình thứ hai và không được hoàn phí, rút phí, chuyển phí của các học phần đã đăng ký học."
+IUH_V1_0065,POLICY_FACTOID,human_approved_llm_rejected,"Trong hình thức đào tạo chính quy tại trường, thời gian tổ chức các hoạt động giảng dạy được quy định như thế nào?","[S1] Theo quy định, thời gian tổ chức hoạt động giảng dạy trong hình thức đào tạo chính quy diễn ra trong khoảng từ 06 giờ đến 21 giờ các ngày trong tuần từ thứ 2 đến thứ 7. [S2] Đối với những hoạt động đặc thù của chương trình đào tạo, thời gian tổ chức sẽ được thực hiện theo quy định riêng của Nhà trường.",[F1] Thời gian tổ chức hoạt động giảng dạy chính quy diễn ra từ 06 giờ đến 21 giờ. | [F2] Các hoạt động giảng dạy diễn ra từ thứ 2 đến thứ 7 trong tuần. | [F3] Các hoạt động đặc thù của chương trình đào tạo thực hiện theo quy định của Trường.,Thời gian tổ chức hoạt động giảng dạy trong khoảng từ 06 giờ đến 21 giờ các ngày trong tuần từ thứ 2 đến thứ 7,"**2. Hình thức đào tạo**
+: là cách thức tổ chức hoạt động đào tạo, chương trình đào tạo nhằm cung cấp và củng cố nền tảng kiến thức chuyên môn liên quan đến ngành/chuyên ngành mà sinh viên đang theo học tại Trường. Nhà trường hiện có các hình thức đào tạo sau đây:
+
+a) Hình thức đào tạo Chính quy:
+
+- Bao gồm các loại hình đào tạo: văn bằng 1 đại học chính quy hay còn được gọi là hệ chính quy (gọi tắt là ĐHCQ), liên thông từ trình độ đại học sang trình độ đại học hình thức chính quy (gọi tắt là VB2CQ), đào tạo từ xa trình độ đại học (gọi tắt là ĐHTX), liên thông từ trình độ cao đẳng lên trình độ đại học hình thức chính quy (gọi tắt là LTCĐCQ), liên thông từ trung cấp lên trình độ đại học hình thức chính quy (gọi tắt là LTTCCQ).
+
+- Các hoạt động giảng dạy được thực hiện tại Trường, riêng những hoạt động thực hành, thực tập, trải nghiệm thực tế và giảng dạy trực tuyến có thể thực hiện ngoài Trường;
+
+- >>>Thời gian tổ chức hoạt động giảng dạy trong khoảng từ 06 giờ đến 21 giờ các ngày trong tuần từ thứ 2 đến thứ 7<<<; thời gian tổ chức những hoạt động đặc thù của chương trình đào tạo được thực hiện theo quy định của Trường.
+
+b) Hình thức đào tạo Vừa làm vừa học:
+
+- Bao gồm các loại hình đào tạo: văn bằng 1 đại học vừa làm vừa học (gọi tắt là VB1VLVH), liên thông từ đại học sang trình độ đại học hình thức vừa làm vừa học (gọi tắt là VB2VLVH), liên thông từ cao đẳng lên trình độ đại học hình thức vừa làm vừa học (gọi tắt là LTCĐVLVH), liên thông từ trung cấp lên trình độ đại học hình thức vừa làm vừa học (gọi tắt là LTTCVLVH).
+
+- Các hoạt động giảng dạy được thực hiện tại Trường hoặc tại cơ sở phối hợp đào tạo theo quy định liên kết đào tạo tại Điều 16 của Quy chế này, riêng những hoạt động thực hành, thực tập, trải nghiệm thực tế và giảng dạy trực tuyến có thể thực hiện ngoài Trường hoặc cơ sở phối hợp đào tạo.
+
+- Thời gian tổ chức hoạt động giảng dạy linh hoạt trong ngày và trong tuần.","LLM_REJECTED(fwd=ALL_SUPPORTED, adv=HAS_CONTRADICTION)",OK,,"[AI] S1, S2 khớp nguyên văn gốc (06h–21h, thứ 2–thứ 7; hoạt động đặc thù theo quy định của Trường). Kết quả adv=HAS_CONTRADICTION nhiều khả năng là báo nhầm."
+IUH_V1_0074,POLICY_FACTOID,r1_turn_disagreement,"Theo quy định về đánh giá rèn luyện, nội dung trách nhiệm chấp hành pháp luật và nội quy, quy chế của Nhà trường được phân bổ khung điểm tối đa là bao nhiêu?","[S1] Theo Điều 3 về nội dung đánh giá và khung điểm, nội dung trách nhiệm chấp hành pháp luật và nội quy, quy chế của Nhà trường được phân bổ khung điểm là 25 điểm. [S2] Đây là mức điểm tối đa dành cho tiêu chí đầu tiên trong bảng đánh giá.","[F1] Nội dung trách nhiệm chấp hành pháp luật và nội quy, quy chế của Nhà trường được đánh giá theo quy định tại Điều 3. | [F2] Khung điểm dành cho nội dung trách nhiệm chấp hành pháp luật và nội quy, quy chế của Nhà trường là 25 điểm.","Trách nhiệm chấp hành pháp luật và nội quy, quy chế của Nhà trường. | 25 điểm","###### Trích Điều 3. Nội dung đánh giá và khung điểm
+| TT | Nội dung đánh giá | Khung điểm |
+|---|---|---|
+| 1 | >>>Trách nhiệm chấp hành pháp luật và nội quy, quy chế của Nhà trường. | 25 điểm<<< |
+| 2 | Trách nhiệm, tinh thần và thái độ trong học tập | 20 điểm |
+| 3 | Trách nhiệm tham gia các hoạt động chính trị - xã hội, văn hóa, văn nghệ, thể thao, phòng chống tội phạm, tệ nạn xã hội. | 20 điểm |
+| 4 | Trách nhiệm công dân trong quan hệ cộng đồng. | 15 điểm |
+| 5 | Trách nhiệm và kết quả tham gia công tác cán bộ lớp, công tác đoàn thể, các tổ chức khác của Nhà trường hoặc có thành tích xuất sắc trong học tập, rèn luyện được cơ quan có thẩm quyền khen thưởng. | 20 điểm |","R1_FLAGGED(fwd=UNSUPPORTED_STATEMENT, adv=ALL_SUPPORTED, adv_note=)",OK,,[AI] 25 điểm khớp bảng Điều 3 dòng TT=1. S2 'tiêu chí đầu tiên' khớp TT=1. R1 lượt fwd báo nhầm.
+IUH_V1_0075,POLICY_FACTOID,r1_turn_disagreement,"Trong quy định đánh giá rèn luyện của Nhà trường, nội dung trách nhiệm và tinh thần học tập chiếm khung điểm tối đa là bao nhiêu?","[S1] Theo quy định đánh giá rèn luyện của Nhà trường, nội dung trách nhiệm, tinh thần và thái độ trong học tập chiếm khung điểm tối đa là 20 điểm. [S2] Đây là một trong các tiêu chí quan trọng để đánh giá sinh viên.","[F1] Nội dung trách nhiệm, tinh thần và thái độ trong học tập chiếm khung điểm tối đa là 20 điểm. | [F2] Đây là tiêu chí đánh giá rèn luyện theo quy định của Nhà trường.","Trách nhiệm, tinh thần và thái độ trong học tập | 20 điểm","###### Trích Điều 3. Nội dung đánh giá và khung điểm
+| TT | Nội dung đánh giá | Khung điểm |
+|---|---|---|
+| 1 | Trách nhiệm chấp hành pháp luật và nội quy, quy chế của Nhà trường. | 25 điểm |
+| 2 | >>>Trách nhiệm, tinh thần và thái độ trong học tập | 20 điểm<<< |
+| 3 | Trách nhiệm tham gia các hoạt động chính trị - xã hội, văn hóa, văn nghệ, thể thao, phòng chống tội phạm, tệ nạn xã hội. | 20 điểm |
+| 4 | Trách nhiệm công dân trong quan hệ cộng đồng. | 15 điểm |
+| 5 | Trách nhiệm và kết quả tham gia công tác cán bộ lớp, công tác đoàn thể, các tổ chức khác của Nhà trường hoặc có thành tích xuất sắc trong học tập, rèn luyện được cơ quan có thẩm quyền khen thưởng. | 20 điểm |","R1_FLAGGED(fwd=UNSUPPORTED_STATEMENT, adv=UNSUPPORTED_STATEMENT, adv_note=)",FIX,UNSUPPORTED_EXTRA,"[AI] Câu 'Đây là một trong các tiêu chí quan trọng để đánh giá sinh viên' là nhận định không có trong gốc (gốc chỉ là bảng khung điểm) → xoá câu này. Số 20 điểm đúng. | Đề xuất sửa: Giữ [S1], xoá [S2]."
+IUH_V1_0076,POLICY_FACTOID,human_approved_llm_rejected,"Trời ơi, không biết sinh viên là con cán bộ, công chức, viên chức, công nhân mà cha hoặc mẹ bị tai nạn lao động hoặc mắc bệnh nghề nghiệp có cần nộp giấy tờ gì chứng minh để được giảm 50% học phí không vậy?","[S1] Để được giảm 50% học phí, sinh viên thuộc đối tượng trên cần nộp quyết định hưởng trợ cấp hàng tháng của cha hoặc mẹ do bảo hiểm xã hội cấp. [S2] Ngoài ra, hồ sơ còn cần bản sao giấy khai sinh và giấy chứng nhận trợ cấp tai nạn lao động hoặc bệnh nghề nghiệp nếu có.",[F1] Sinh viên cần nộp quyết định hưởng trợ cấp hàng tháng của cha hoặc mẹ do bảo hiểm xã hội cấp. | [F2] Hồ sơ cần có bản sao giấy khai sinh. | [F3] Hồ sơ cần có giấy chứng nhận trợ cấp tai nạn lao động hoặc bệnh nghề nghiệp nếu có.,- Quyết định hưởng trợ cấp hàng tháng của cha hoặc mẹ bị tai nạn lao động hoặc bệnh nghề nghiệp do bảo hiểm xã hội cấp; | - Bản sao giấy khai sinh;,"**2. Đối tượng giảm 50% học phí**
+Sinh viên là con cán bộ, công chức, viên chức, công nhân mà cha hoặc mẹ bị tai nạn lao động hoặc mắc bệnh nghề nghiệp được hưởng trợ cấp thường xuyên.
+>>>- Quyết định hưởng trợ cấp hàng tháng của cha hoặc mẹ bị tai nạn lao động hoặc bệnh nghề nghiệp do bảo hiểm xã hội cấp;<<<
+>>>- Bản sao giấy khai sinh;<<<
+- Giấy chứng nhận trợ cấp tai nạn lao động hoặc bệnh nghề nghiệp do bảo hiểm xã hội cấp (nếu có).","LLM_REJECTED(fwd=ALL_SUPPORTED, adv=HAS_CONTRADICTION)",OK,,[AI] 3 giấy tờ khớp gốc (QĐ hưởng trợ cấp do BHXH cấp; bản sao giấy khai sinh; giấy chứng nhận trợ cấp TNLĐ/BNN nếu có). S2 bỏ cụm 'do bảo hiểm xã hội cấp' ở giấy thứ 3 nhưng không làm sai nghĩa.
+IUH_V1_0077,POLICY_FACTOID,det_failed_or_out_of_scope,"Trong vòng sơ khảo của Cuộc thi cấp Trung ương, các bài viết thuộc thể loại Tạp chí cần đạt điều kiện gì về tỷ lệ trùng lặp để được đưa vào chấm vòng Chung khảo?","[S1] Tại vòng sơ khảo của cuộc thi, các bài viết dạng viết phải vượt qua việc rà quét bằng phần mềm công nghệ. [S2] Đối với thể loại Tạp chí, bài viết chỉ đủ điều kiện đưa vào chấm vòng Chung khảo khi có tỷ lệ trùng lặp không quá 20%.",[F1] Bài viết dạng viết tại vòng sơ khảo được rà quét bằng phần mềm công nghệ. | [F2] Thể loại Tạp chí phải có tỷ lệ trùng lặp không quá 20% mới đủ điều kiện chấm vòng Chung khảo.,Chỉ những bài viết có tỷ lệ trùng lặp không quá 20% (với thể loại Tạp chí) hoặc không quá 25% (với thể loại Báo) mới đủ điều kiện đưa vào chấm vòng Chung khảo.,"**4.1. Vòng sơ khảo**
+- Ban Tổ chức Cuộc thi cấp Trung ương căn cứ Thể lệ ban hành kèm theo
+Kế hoạch này để tiếp tục đánh giá và sàng lọc các tác phẩm gửi về Ban Tổ chức
+Cuộc thi. Các tác phẩm đáp ứng yêu cầu về thể loại, chủ đề, kết cấu và hình thức sẽ được đưa vào chấm Sơ khảo.
+
+- Hội đồng Sơ khảo tiến hành chấm thi. Căn cứ vào kết quả chấm sơ khảo,
+Ban Tổ chức sẽ lựa chọn những tác phẩm có chất lượng tốt nhất (lấy điểm từ cao xuống thấp) để xem xét đưa vào chấm Chung khảo.
+
+- Với các tác phẩm dạng viết, Ban Tổ chức tiến hành rà quét bằng phần mềm công nghệ để xác định mức độ trùng lặp. >>>Chỉ những bài viết có tỷ lệ trùng lặp không quá 20% (với thể loại Tạp chí) hoặc không quá 25% (với thể loại Báo) mới đủ điều kiện đưa vào chấm vòng Chung khảo.<<<",OUT_OF_SCOPE_NEWS_OR_CONTEST,DROP,OTHER,"[AI] Ngoài phạm vi: thể lệ cuộc thi, không phải tư vấn học vụ (OUT_OF_SCOPE_NEWS_OR_CONTEST). Đã loại khỏi v1c."
+IUH_V1_0081,MULTI_PART,d1_soft_flag,"Dạ thầy cô cho em hỏi hai vấn đề: Thứ nhất, dạ em chào quý thầy cô, em là sinh viên đang theo học chương trình đào tạo song ngành tại IUH, em muốn hỏi nếu điểm trung bình tích lũy của ngành thứ nhất không đạt mức 2.00 thì em có bị buộc dừng học ngành thứ hai không ạ? Thứ hai, trời ơi, không biết sinh viên tham gia nghĩa vụ quân sự thì thời gian học tập tối đa được cộng thêm là bao nhiêu và có bị giới hạn gì không ạ?","[S1] Nếu điểm trung bình tích lũy của chương trình thứ nhất dưới 2.00 hoặc bạn thuộc diện cảnh báo kết quả học tập, bạn phải dừng học chương trình thứ hai vào học kỳ kế tiếp. [S2] Khi đó, bạn sẽ bị loại khỏi danh sách ngành thứ hai và không được giải quyết các vấn đề về học phí đã đóng. [S3] Đồng thời, đối với vấn đề thứ hai: Sinh viên tạm dừng học để tham gia lực lượng vũ trang nhân dân sẽ được cộng thêm thời gian học tập tối đa bằng thời gian đã tạm dừng thi hành nghĩa vụ. [S4] Tuy nhiên, thời gian cộng thêm này được quy định tối đa không quá 2 năm và phải căn cứ theo minh chứng từ cơ quan có thẩm quyền.","[F1] Điểm trung bình tích lũy dưới 2.00 dẫn đến việc dừng học chương trình thứ hai. | [F2] Sinh viên bị cảnh báo kết quả học tập phải dừng học chương trình thứ hai ở học kỳ tiếp theo. | [F3] Sinh viên bị loại khỏi danh sách ngành thứ hai sẽ không được hoàn, rút hoặc chuyển phí học phần. | [F4] Sinh viên tham gia lực lượng vũ trang nhân dân được cộng thêm thời gian học tập bằng thời gian tạm dừng. | [F5] Thời gian học tập cộng thêm tối đa không quá 2 năm. | [F6] Việc gia hạn được căn cứ theo minh chứng do cơ quan có thẩm quyền cấp.",nếu ĐTBHLTL của chương trình thứ nhất đạt dưới 2.00 (theo thang điểm 4) hoặc sinh viên thuộc diện bị cảnh báo kết quả học tập thì phải dừng học chương trình thứ hai ở học kỳ tiếp theo | thời gian học tập tối đa được cộng thêm bằng thời gian đã tạm dừng do thi hành nghĩa vụ đối với quốc gia (tối đa không quá 2 năm),"**3. Trong quá trình sinh viên học song ngành**
+, >>>nếu ĐTBHLTL của chương trình thứ nhất đạt dưới 2.00 (theo thang điểm 4) hoặc sinh viên thuộc diện bị cảnh báo kết quả học tập thì phải dừng học chương trình thứ hai ở học kỳ tiếp theo<<<. Khi đó, sinh viên sẽ bị loại khỏi danh sách đã đăng ký học chương trình thứ hai và không được hoàn phí, rút phí, chuyển phí của các học phần đã đăng ký học.
+
+**2. Gia hạn thời gian học tập**
+Các trường hợp sinh viên được gia hạn thời gian học tập:
+
+a) Sinh viên tạm dừng học do tham gia lực lượng vũ trang nhân dân (thi hành nghĩa vụ quân sự, nghĩa vụ công an nhân dân, dân quân tự vệ): >>>thời gian học tập tối đa được cộng thêm bằng thời gian đã tạm dừng do thi hành nghĩa vụ đối với quốc gia (tối đa không quá 2 năm)<<< và được căn cứ theo các minh chứng do các cơ quan, tổ chức có thẩm quyền cấp;
+
+b) Trong các trường hợp đặc biệt, Hiệu trưởng xem xét quyết định kéo dài thời gian đào tạo cho sinh viên, nhưng không vượt quá 02 lần thời gian chính khóa của khóa đào tạo tương ứng.
+
+**1.**Trong quá trình học tập tại Trường, nếu có đủ điều kiện và khả năng, sinh viên có thể đăng ký học thêm một chương trình thứ hai để khi tốt nghiệp được cấp hai văn bằng hoặc học thêm các học phần ngoài CTĐT của ngành đang học để bổ sung kiến thức.",D1_SOFT_FLAG_MISSING_NUMS(['4.0']),FIX,WRONG_FACT,"[AI] (1) S2 cùng lỗi với 0031. (2) Câu hỏi ghép còn giữ lời chào giữa câu ('Thứ nhất, dạ em chào quý thầy cô, em là sinh viên…') nên không tự nhiên (UNNATURAL_QUESTION). S3, S4 khớp gốc. D1 '4.0' (thang điểm 4) là báo nhầm. | Đề xuất sửa: [S2] Khi đó, bạn sẽ bị loại khỏi danh sách đã đăng ký học chương trình thứ hai và không được hoàn phí, rút phí, chuyển phí của các học phần đã đăng ký học. | Câu hỏi: 'Dạ thầy cô cho em hỏi hai vấn đề: Thứ nhất, nếu điểm trung bình tích lũy của ngành thứ nhất dưới 2.00 thì em có phải dừng học ngành thứ hai không ạ? Thứ hai, sinh viên đi nghĩa vụ quân sự được cộng thêm tối đa bao nhiêu thời gian học tập và có giới hạn gì không ạ?'"
+IUH_V1_0082,MULTI_PART,r1_turn_disagreement,"Dạ thầy cô cho em hỏi hai vấn đề: Thứ nhất, trong quy định đánh giá rèn luyện của Nhà trường, nội dung trách nhiệm và tinh thần học tập chiếm khung điểm tối đa là bao nhiêu? Thứ hai, theo quy chế của trường Đại học Công nghiệp Thành phố Hồ Chí Minh (IUH), sinh viên muốn được xem xét chuyển trường cần đáp ứng những điều kiện cơ bản nào về thời gian học tập và kỷ luật?","[S1] Theo quy định đánh giá rèn luyện của Nhà trường, nội dung trách nhiệm, tinh thần và thái độ trong học tập chiếm khung điểm tối đa là 20 điểm. [S2] Đây là một trong các tiêu chí quan trọng để đánh giá sinh viên. [S3] Đồng thời, đối với vấn đề thứ hai: Sinh viên được xem xét chuyển trường khi không đang là sinh viên năm thứ nhất hoặc năm cuối khóa, không thuộc diện bị buộc thôi học và không đang trong thời gian bị kỷ luật từ cảnh cáo trở lên. [S4] Ngoài ra, sinh viên phải còn đủ thời gian học tập theo quy định và nhận được sự đồng ý của Hiệu trưởng cả hai trường.","[F1] Nội dung trách nhiệm, tinh thần và thái độ trong học tập chiếm khung điểm tối đa là 20 điểm. | [F2] Đây là tiêu chí đánh giá rèn luyện theo quy định của Nhà trường. | [F3] Sinh viên không được là sinh viên năm thứ nhất hoặc năm cuối khóa để được xem xét chuyển trường. | [F4] Sinh viên không thuộc diện bị buộc thôi học và không trong thời gian bị kỷ luật từ cảnh cáo trở lên. | [F5] Sinh viên cần còn đủ thời gian học tập và được sự đồng ý của Hiệu trưởng hai trường chuyển đi và đến.","Trách nhiệm, tinh thần và thái độ trong học tập | 20 điểm | Không đang là sinh viên trình độ năm thứ nhất hoặc năm cuối khóa | Được sự đồng ý của Hiệu trưởng trường xin chuyển đi và trường xin chuyển đến","###### Trích Điều 3. Nội dung đánh giá và khung điểm
+| TT | Nội dung đánh giá | Khung điểm |
+|---|---|---|
+| 1 | Trách nhiệm chấp hành pháp luật và nội quy, quy chế của Nhà trường. | 25 điểm |
+| 2 | >>>Trách nhiệm, tinh thần và thái độ trong học tập | 20 điểm<<< |
+| 3 | Trách nhiệm tham gia các hoạt động chính trị - xã hội, văn hóa, văn nghệ, thể thao, phòng chống tội phạm, tệ nạn xã hội. | 20 điểm |
+| 4 | Trách nhiệm công dân trong quan hệ cộng đồng. | 15 điểm |
+| 5 | Trách nhiệm và kết quả tham gia công tác cán bộ lớp, công tác đoàn thể, các tổ chức khác của Nhà trường hoặc có thành tích xuất sắc trong học tập, rèn luyện được cơ quan có thẩm quyền khen thưởng. | 20 điểm |
+
+**1. Chuyển trường**
+Sinh viên được xem xét chuyển đến học trường khác khi có đủ các điều kiện sau:
+
+a) >>>Không đang là sinh viên trình độ năm thứ nhất hoặc năm cuối khóa<<< (tính theo thời gian học tập chính khóa), không thuộc diện bị xem xét buộc thôi học, không đang trong thời gian bị kỷ luật từ cảnh cáo trở lên và còn đủ thời gian học tập theo quy định tại khoản 4 Điều 2 của Quy chế này;
+
+b) Sinh viên đạt điều kiện trúng tuyển của chương trình, ngành đào tạo cùng khóa tuyển sinh tại trường chuyển đến;
+
+c) Trường chuyển đến có đủ các điều kiện bảo đảm chất lượng đào tạo, chưa vượt quá năng lực đào tạo đối với chương trình, ngành đào tạo đó theo quy định hiện hành của Bộ Giáo dục và Đào tạo;
+
+d) >>>Được sự đồng ý của Hiệu trưởng trường xin chuyển đi và trường xin chuyển đến<<<;
+
+e) Đối với sinh viên từ trường khác chuyển đến IUH, Nhà trường dựa vào kết quả học tập của sinh viên đã tích lũy để xem xét công nhận kết quả học tập cho các học phần tương ứng trong CTĐT.","R1_FLAGGED(fwd=UNSUPPORTED_STATEMENT, adv=ALL_SUPPORTED, adv_note=)",FIX,UNSUPPORTED_EXTRA,"[AI] Câu 'Đây là một trong các tiêu chí quan trọng để đánh giá sinh viên' là nhận định không có trong gốc (gốc chỉ là bảng khung điểm) → xoá câu này. Ngoài ra, S3 'không thuộc diện bị buộc thôi học' khác gốc 'không thuộc diện bị xem xét buộc thôi học'. Phần còn lại khớp. | Đề xuất sửa: Xoá [S2]; [S3] sửa 'bị buộc thôi học' → 'bị xem xét buộc thôi học'."
+IUH_V1_0084,MULTI_PART,det_failed_or_out_of_scope,"Dạ thầy cô cho em hỏi hai vấn đề: Thứ nhất, nếu mình theo học chương trình chuyển tiếp sang Đại học Angelo State (ASU) ngành Quản trị kinh doanh thì mức học bổng từ EGE được hỗ trợ là bao nhiêu? Thứ hai, trong vòng sơ khảo của Cuộc thi cấp Trung ương, các bài viết thuộc thể loại Tạp chí cần đạt điều kiện gì về tỷ lệ trùng lặp để được đưa vào chấm vòng Chung khảo?","[S1] Khi tham gia chương trình chuyển tiếp du học tại ASU, sinh viên sẽ nhận được học bổng từ tổ chức EGE với mức hỗ trợ từ 60% đến 90% học phí. [S2] Mức học bổng này áp dụng cho các ngành học thuộc chương trình liên kết này. [S3] Đồng thời, đối với vấn đề thứ hai: Tại vòng sơ khảo của cuộc thi, các bài viết dạng viết phải vượt qua việc rà quét bằng phần mềm công nghệ. [S4] Đối với thể loại Tạp chí, bài viết chỉ đủ điều kiện đưa vào chấm vòng Chung khảo khi có tỷ lệ trùng lặp không quá 20%.",[F1] Tổ chức EGE cấp học bổng cho chương trình chuyển tiếp ASU. | [F2] Mức học bổng dao động từ 60% đến 90% học phí. | [F3] Bài viết dạng viết tại vòng sơ khảo được rà quét bằng phần mềm công nghệ. | [F4] Thể loại Tạp chí phải có tỷ lệ trùng lặp không quá 20% mới đủ điều kiện chấm vòng Chung khảo.,Tổ chức Giáo dục Toàn cầu Ellacy (EGE) cam kết cấp học bổng từ 60% đến 90% học phí cho chương trình này. | Chỉ những bài viết có tỷ lệ trùng lặp không quá 20% (với thể loại Tạp chí) hoặc không quá 25% (với thể loại Báo) mới đủ điều kiện đưa vào chấm vòng Chung khảo.,"**2. Nhóm ngành/Ngành xét tuyển**
+| **CHƯƠNG TRÌNH CHUYỂN TIẾP DU HỌC VỚI ĐẠI HỌC ANGELO STATE UNIVERSITY (ASU) của HOA KỲ** ( *Du học Mỹ* ) Sinh viên trúng tuyển đại học chính quy các ngành tương ứng có thể đăng ký tham gia chương trình chuyển tiếp du học tại Mỹ (Trường đại học Angelo State - ASU) để tiếp tục học giai đoạn 2 tại Mỹ. **Bằng cấp** : Do trường ASU cấp. Trường hợp không đủ điều kiện chuyển tiếp, sinh viên tiếp tục học chương trình đại học chính quy và nhận bằng do IUH cấp. **Học bổng** : >>>Tổ chức Giáo dục Toàn cầu Ellacy (EGE) cam kết cấp học bổng từ 60% đến 90% học phí cho chương trình này.<<< Học phí dự kiến còn lại: 9.300 USD/năm học tại Mỹ. |
+| | **Ngành học tại ASU** | **Thời gian đào tạo** | | |
+| 1 | Quản trị kinh doanh, Marketing, Kinh doanh Quốc tế, Tài chính, Kế toán, Khoa học máy tính, An ninh mạng, Kỹ thuật xây dựng, Kỹ thuật cơ khí, Sinh học, Hóa học, Ngôn ngữ Anh, Quản lý tài nguyên và môi trường. | **1** Năm học tại IUH, | | |
+| **3** Năm học tại ASU | | |
+| 2 | Quản trị kinh doanh, Marketing, Kinh doanh Quốc tế, Tài chính, Kế toán, Khoa học máy tính, Ngôn ngữ Anh, Quản lý tài nguyên và môi trường. | **2** Năm học tại IUH, | | |
+| **2** Năm học tại ASU | | |
+
+**V. Nhóm ngành/Ngành xét tuyển**
+| **CHƯƠNG TRÌNH CHUYỂN TIẾP DU HỌC VỚI ĐẠI HỌC ANGELO STATE UNIVERSITY (ASU) của HOA KỲ** ( *Du học Mỹ* ) Sinh viên trúng tuyển đại học chính quy các ngành tương ứng có thể đăng ký tham gia chương trình chuyển tiếp du học tại Mỹ (Trường đại học Angelo State - ASU) để tiếp tục học giai đoạn 2 tại Mỹ. **Bằng cấp** : Do trường ASU cấp. Trường hợp không đủ điều kiện chuyển tiếp, sinh viên tiếp tục học chương trình đại học chính quy và nhận bằng do IUH cấp. **Học bổng** : Tổ chức Giáo dục Toàn cầu Ellacy (EGE) cam kết cấp học bổng từ 60% đến 90% học phí cho chương trình này. Học phí dự kiến còn lại: 9.300 USD/năm học tại Mỹ. |
+| | **Ngành học tại ASU** | **Thời gian đào tạo** | | |
+| 1 | Quản trị kinh doanh; Kinh doanh quốc tế; Tài chính; Khoa học máy tính; An ninh mạng; Kỹ thuật xây dựng; Kỹ thuật cơ khí; Sinh học; Hóa học; Ngôn ngữ Anh | **1** Năm học tại IUH, | | |
+| **3** Năm học tại ASU | | |
+| 2 | Quản trị kinh doanh; Marketing; Kinh doanh quốc tế; Tài chính; Khoa học máy tính | **2** Năm học tại IUH, | | |
+| **2** Năm học tại ASU | | |
+
+**4.1. Vòng sơ khảo**
+- Ban Tổ chức Cuộc thi cấp Trung ương căn cứ Thể lệ ban hành kèm theo
+Kế hoạch này để tiếp tục đánh giá và sàng lọc các tác phẩm gửi về Ban Tổ chức
+Cuộc thi. Các tác phẩm đáp ứng ",OUT_OF_SCOPE_NEWS_OR_CONTEST,DROP,OTHER,[AI] Ngoài phạm vi: một vế là thể lệ cuộc thi. Đã loại khỏi v1c. Vế ASU (học bổng EGE 60–90%) đúng gốc.
+IUH_V1_0085,MULTI_PART,human_approved_llm_rejected,"Dạ thầy cô cho em hỏi hai vấn đề: Thứ nhất, trời ơi, không biết sinh viên là con cán bộ, công chức, viên chức, công nhân mà cha hoặc mẹ bị tai nạn lao động hoặc mắc bệnh nghề nghiệp có cần nộp giấy tờ gì chứng minh để được giảm 50% học phí không vậy? Thứ hai, điều kiện về học lực tính theo điểm trung bình chung tích lũy (ĐTBCTL) tối thiểu là bao nhiêu để sinh viên Trường được đăng ký học chương trình thứ hai theo phương thức đáp ứng ngưỡng bảo đảm chất lượng?","[S1] Để được giảm 50% học phí, sinh viên thuộc đối tượng trên cần nộp quyết định hưởng trợ cấp hàng tháng của cha hoặc mẹ do bảo hiểm xã hội cấp. [S2] Ngoài ra, hồ sơ còn cần bản sao giấy khai sinh và giấy chứng nhận trợ cấp tai nạn lao động hoặc bệnh nghề nghiệp nếu có. [S3] Đồng thời, đối với vấn đề thứ hai: Để đăng ký học chương trình thứ hai theo phương thức đáp ứng ngưỡng bảo đảm chất lượng, sinh viên phải có học lực tính theo ĐTBCTL từ 2.50 trở lên (theo thang điểm 4). [S4] Ngoài ra, sinh viên cũng cần đáp ứng ngưỡng bảo đảm chất lượng của chương trình thứ hai trong năm tuyển sinh.",[F1] Sinh viên cần nộp quyết định hưởng trợ cấp hàng tháng của cha hoặc mẹ do bảo hiểm xã hội cấp. | [F2] Hồ sơ cần có bản sao giấy khai sinh. | [F3] Hồ sơ cần có giấy chứng nhận trợ cấp tai nạn lao động hoặc bệnh nghề nghiệp nếu có. | [F4] Học lực tính theo ĐTBCTL từ 2.50 trở lên theo thang điểm 4. | [F5] Đáp ứng ngưỡng bảo đảm chất lượng của chương trình thứ hai trong năm tuyển sinh.,- Quyết định hưởng trợ cấp hàng tháng của cha hoặc mẹ bị tai nạn lao động hoặc bệnh nghề nghiệp do bảo hiểm xã hội cấp; | - Bản sao giấy khai sinh; | Học lực tính theo ĐTBCTL từ 2.50 trở lên *(theo thang điểm 4)* và đáp ứng ngưỡng bảo đảm chất lượng của chương trình thứ hai trong năm tuyển sinh,"**2. Đối tượng giảm 50% học phí**
+Sinh viên là con cán bộ, công chức, viên chức, công nhân mà cha hoặc mẹ bị tai nạn lao động hoặc mắc bệnh nghề nghiệp được hưởng trợ cấp thường xuyên.
+>>>- Quyết định hưởng trợ cấp hàng tháng của cha hoặc mẹ bị tai nạn lao động hoặc bệnh nghề nghiệp do bảo hiểm xã hội cấp;<<<
+>>>- Bản sao giấy khai sinh;<<<
+- Giấy chứng nhận trợ cấp tai nạn lao động hoặc bệnh nghề nghiệp do bảo hiểm xã hội cấp (nếu có).
+
+Trong quá trình học tập tại Trường, nếu có đủ điều kiện và khả năng, sinh viên có thể đăng ký học thêm một chương trình thứ hai để khi tốt nghiệp được cấp hai văn bằng.
+
+Sinh viên chỉ được đăng ký học chương trình thứ hai kể từ khi đã được xếp trình độ năm thứ hai của chương trình thứ nhất. Tại thời điểm đăng ký, sinh viên phải đáp ứng 1 trong 2 điều kiện sau:
+
+a) >>>Học lực tính theo ĐTBCTL từ 2.50 trở lên *(theo thang điểm 4)* và đáp ứng ngưỡng bảo đảm chất lượng của chương trình thứ hai trong năm tuyển sinh<<<;
+
+
+b) Học lực tính theo ĐTBCTL từ 2.00 trở lên *(theo thang điểm 4)* và đáp ứng điều kiện trúng tuyển của chương trình thứ hai trong năm tuyển sinh.
+
+Lưu ý:
+
+- Trong quá trình sinh viên học cùng lúc hai chương trình, nếu điểm trung bình chung tích lũy của chương trình thứ nhất đạt dưới 2.00
+
+(theo thang điểm 4)
+
+hoặc sinh viên thuộc diện bị cảnh báo kết quả học tập thì phải dừng học chương trình thứ hai ở học kỳ tiếp theo.
+
+- Thời gian tối đa được phép học tập tại Trường đối với sinh viên học cùng lúc hai chương trình là thời gian tối đa quy định cho chương trình thứ nhất.
+
+- Khi học chương trình thứ hai, sinh viên được công nhận kết quả học tập của những học phần có nội dung và khối lượng kiến thức tương đương có trong chương trình thứ nhất.
+
+- Sinh viên chỉ được đăng ký xét tốt nghiệp chương trình thứ hai nếu có đủ điều kiện tốt nghiệp ở chương trình thứ nhất.","LLM_REJECTED(fwd=ALL_SUPPORTED, adv=HAS_CONTRADICTION)",OK,,"[AI] Cả 2 vế khớp gốc (3 giấy tờ giảm 50%; ĐTBCTL ≥ 2.50 + ngưỡng bảo đảm chất lượng). Câu hỏi ghép có 'Thứ nhất, trời ơi, không biết…' hơi gượng nhưng vẫn hiểu được, tôi không tính lỗi."
+IUH_V1_0093,MULTI_PART,r1_turn_disagreement+f1_incomplete,"Dạ thầy cô cho em hỏi hai vấn đề: Thứ nhất, trong hình thức đào tạo chính quy tại trường, thời gian tổ chức các hoạt động giảng dạy được quy định như thế nào? Thứ hai, sinh viên IUH muốn đóng học phí qua app điện thoại của Agribank, NamAbank hoặc Vietcombank thì cần thao tác như thế nào?","[S1] Theo quy định, thời gian tổ chức hoạt động giảng dạy trong hình thức đào tạo chính quy diễn ra trong khoảng từ 06 giờ đến 21 giờ các ngày trong tuần từ thứ 2 đến thứ 7. [S2] Đối với những hoạt động đặc thù của chương trình đào tạo, thời gian tổ chức sẽ được thực hiện theo quy định riêng của Nhà trường. [S3] Đồng thời, đối với vấn đề thứ hai: Bạn hãy mở ứng dụng ngân hàng, chọn mục thanh toán hóa đơn rồi tìm đến phần thanh toán học phí. [S4] Sau đó, bạn chọn Trường Đại học Công nghiệp Thành phố Hồ Chí Minh, nhập mã sinh viên để tra cứu và chọn học phần cần đóng rồi thực hiện thanh toán.","[F1] Thời gian tổ chức hoạt động giảng dạy chính quy diễn ra từ 06 giờ đến 21 giờ. | [F2] Các hoạt động giảng dạy diễn ra từ thứ 2 đến thứ 7 trong tuần. | [F3] Các hoạt động đặc thù của chương trình đào tạo thực hiện theo quy định của Trường. | [F4] Sinh viên có thể thanh toán học phí qua ứng dụng điện thoại của Agribank, NamAbank, Vietcombank. | [F5] Cần chọn mục thanh toán học phí và tìm tên Trường Đại học Công nghiệp Thành phố Hồ Chí Minh. | [F6] Mã sinh viên được dùng làm mã tra cứu để chọn học phần cần đóng.","Thời gian tổ chức hoạt động giảng dạy trong khoảng từ 06 giờ đến 21 giờ các ngày trong tuần từ thứ 2 đến thứ 7 | Gạch nợ trực tiếp qua ứng dụng trên điện thoại từ Agribank, NamAbank, Vietcombank | chọn Trường Đại học Công nghiệp Thành phố Hồ Chí Minh/ mã tra cứu (mã sinh viên)/ chọn môn cần đóng/ thực hiện thanh toán","**2. Hình thức đào tạo**
+: là cách thức tổ chức hoạt động đào tạo, chương trình đào tạo nhằm cung cấp và củng cố nền tảng kiến thức chuyên môn liên quan đến ngành/chuyên ngành mà sinh viên đang theo học tại Trường. Nhà trường hiện có các hình thức đào tạo sau đây:
+
+a) Hình thức đào tạo Chính quy:
+
+- Bao gồm các loại hình đào tạo: văn bằng 1 đại học chính quy hay còn được gọi là hệ chính quy (gọi tắt là ĐHCQ), liên thông từ trình độ đại học sang trình độ đại học hình thức chính quy (gọi tắt là VB2CQ), đào tạo từ xa trình độ đại học (gọi tắt là ĐHTX), liên thông từ trình độ cao đẳng lên trình độ đại học hình thức chính quy (gọi tắt là LTCĐCQ), liên thông từ trung cấp lên trình độ đại học hình thức chính quy (gọi tắt là LTTCCQ).
+
+- Các hoạt động giảng dạy được thực hiện tại Trường, riêng những hoạt động thực hành, thực tập, trải nghiệm thực tế và giảng dạy trực tuyến có thể thực hiện ngoài Trường;
+
+- >>>Thời gian tổ chức hoạt động giảng dạy trong khoảng từ 06 giờ đến 21 giờ các ngày trong tuần từ thứ 2 đến thứ 7<<<; thời gian tổ chức những hoạt động đặc thù của chương trình đào tạo được thực hiện theo quy định của Trường.
+
+b) Hình thức đào tạo Vừa làm vừa học:
+
+- Bao gồm các loại hình đào tạo: văn bằng 1 đại học vừa làm vừa học (gọi tắt là VB1VLVH), liên thông từ đại học sang trình độ đại học hình thức vừa làm vừa học (gọi tắt là VB2VLVH), liên thông từ cao đẳng lên trình độ đại học hình thức vừa làm vừa học (gọi tắt là LTCĐVLVH), liên thông từ trung cấp lên trình độ đại học hình thức vừa làm vừa học (gọi tắt là LTTCVLVH).
+
+- Các hoạt động giảng dạy được thực hiện tại Trường hoặc tại cơ sở phối hợp đào tạo theo quy định liên kết đào tạo tại Điều 16 của Quy chế này, riêng những hoạt động thực hành, thực tập, trải nghiệm thực tế và giảng dạy trực tuyến có thể thực hiện ngoài Trường hoặc cơ sở phối hợp đào tạo.
+
+- Thời gian tổ chức hoạt động giảng dạy linh hoạt trong ngày và trong tuần.
+
+###### 1. Nộp học phí qua Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam
+(Agribank), Ngân hàng Nam Á (NamAbank), Ngân hàng TMCP Ngoại thương VN
+ (Vietcombank) *(gạch nợ trực tiếp)*.
+
+- Nộp tiền tại các **quầy giao dịch** của **Ngân hàng Agribank, NamAbank,
+ Vietcombank** *(tại các Chi nhánh và phòng giao dịch trên toàn
+ quốc)* sinh viên cung cấp **MÃ SỐ SINH VIÊN** để thực hiện giao dịch
+ nộp tiền học phí.
+
+
+ - **Gạch nợ trực tiếp qua ứng dụng trên điện thoại từ Agribank, NamAbank,
+ Vietcombank** bằng cách: vào ứng dụng app trên điện thoại/ thanh toán hoá
+ đơn/ thanh toá","R1_FLAGGED(fwd=ALL_SUPPORTED, adv=UNSUPPORTED_STATEMENT, adv_note=) | F1_FACT_NOT_ENTAILED(5/6: Sinh viên có thể thanh toán học phí qua ứng dụng điện thoại của Agribank, NamAbank, Vietcombank.)",OK,,[AI] Cả 2 vế khớp gốc. R1 và F1 báo nhầm (cùng lý do với 0044).
+IUH_V1_0098,POLICY_FACTOID,r1_turn_disagreement,"Dạ, xin hỏi theo quy định về việc chuyển trường, sinh viên trường Đại học Công nghiệp Thành phố Hồ Chí minh (IUH) cần đáp ứng điều kiện về thời gian học tập chính khóa như thế nào để được xem xét chuyển đến học trường khác ạ?","[S1] Theo quy định, sinh viên không được đang là sinh viên trình độ năm thứ nhất hoặc năm cuối khóa tính theo thời gian học tập chính khóa. [S2] Ngoài ra, sinh viên cũng phải còn đủ thời gian học tập theo quy định tại khoản 4 Điều 2 của Quy chế này.",[F1] Sinh viên không đang là sinh viên năm thứ nhất hoặc năm cuối khóa tính theo thời gian học tập chính khóa. | [F2] Sinh viên phải còn đủ thời gian học tập theo quy định tại khoản 4 Điều 2 của Quy chế.,Không đang là sinh viên trình độ năm thứ nhất hoặc năm cuối khóa (tính theo thời gian học tập chính khóa),"**1. Chuyển trường**
+Sinh viên được xem xét chuyển đến học trường khác khi có đủ các điều kiện sau:
+
+a) >>>Không đang là sinh viên trình độ năm thứ nhất hoặc năm cuối khóa (tính theo thời gian học tập chính khóa)<<<, không thuộc diện bị xem xét buộc thôi học, không đang trong thời gian bị kỷ luật từ cảnh cáo trở lên và còn đủ thời gian học tập theo quy định tại khoản 4 Điều 2 của Quy chế này;
+
+b) Sinh viên đạt điều kiện trúng tuyển của chương trình, ngành đào tạo cùng khóa tuyển sinh tại trường chuyển đến;
+
+c) Trường chuyển đến có đủ các điều kiện bảo đảm chất lượng đào tạo, chưa vượt quá năng lực đào tạo đối với chương trình, ngành đào tạo đó theo quy định hiện hành của Bộ Giáo dục và Đào tạo;
+
+d) Được sự đồng ý của Hiệu trưởng trường xin chuyển đi và trường xin chuyển đến;
+
+e) Đối với sinh viên từ trường khác chuyển đến IUH, Nhà trường dựa vào kết quả học tập của sinh viên đã tích lũy để xem xét công nhận kết quả học tập cho các học phần tương ứng trong CTĐT.","R1_FLAGGED(fwd=ALL_SUPPORTED, adv=UNSUPPORTED_STATEMENT, adv_note=)",OK,,[AI] S1 và S2 khớp điểm a) của gốc (không phải năm nhất/năm cuối; còn đủ thời gian học theo khoản 4 Điều 2).
+IUH_V1_0101,MULTI_PART,f1_incomplete,"Dạ thầy cô cho em hỏi hai vấn đề: Thứ nhất, sinh viên IUH cần đạt bao nhiêu điểm rèn luyện để được xếp loại Xuất sắc theo quy định hiện hành? Thứ hai, sinh viên IUH muốn đóng học phí qua app điện thoại của Agribank, NamAbank hoặc Vietcombank thì cần thao tác như thế nào?","[S1] Để đạt mức xếp loại Xuất sắc, sinh viên cần tích lũy tổng điểm rèn luyện nằm trong khoảng từ 90 đến 100 điểm. [S2] Đây là mức điểm cao nhất trong thang phân loại kết quả rèn luyện tại IUH. [S3] Đồng thời, đối với vấn đề thứ hai: Bạn hãy mở ứng dụng ngân hàng, chọn mục thanh toán hóa đơn rồi tìm đến phần thanh toán học phí. [S4] Sau đó, bạn chọn Trường Đại học Công nghiệp Thành phố Hồ Chí Minh, nhập mã sinh viên để tra cứu và chọn học phần cần đóng rồi thực hiện thanh toán.","[F1] Sinh viên cần từ 90 đến 100 điểm để đạt loại Xuất sắc. | [F2] Loại Xuất sắc là mức xếp loại cao nhất trong đánh giá rèn luyện. | [F3] Sinh viên có thể thanh toán học phí qua ứng dụng điện thoại của Agribank, NamAbank, Vietcombank. | [F4] Cần chọn mục thanh toán học phí và tìm tên Trường Đại học Công nghiệp Thành phố Hồ Chí Minh. | [F5] Mã sinh viên được dùng làm mã tra cứu để chọn học phần cần đóng.","Xuất sắc | Từ 90 đến 100 điểm | Gạch nợ trực tiếp qua ứng dụng trên điện thoại từ Agribank, NamAbank, Vietcombank | chọn Trường Đại học Công nghiệp Thành phố Hồ Chí Minh/ mã tra cứu (mã sinh viên)/ chọn môn cần đóng/ thực hiện thanh toán","###### Trích điều 4. Phân loại đánh giá kết quả rèn luyện
+Kết quả rèn luyện được phân thành 05 loại: Xuất sắc, Tốt, Khá, Trung bình, Yếu
+
+| TT | Nội dung đánh giá | Khung điểm |
+|---|---|---|
+| 1 | >>>Xuất sắc | Từ 90 đến 100 điểm<<< |
+| 2 | Tốt | Từ 80 đến dưới 90 điểm |
+| 3 | Khá | Từ 70 đến dưới 80 điểm |
+| 4 | Trung bình | Từ 50 đến dưới 70 điểm |
+| 5 | Yếu | Dưới 50 điểm |
+
+###### 1. Nộp học phí qua Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam
+(Agribank), Ngân hàng Nam Á (NamAbank), Ngân hàng TMCP Ngoại thương VN
+ (Vietcombank) *(gạch nợ trực tiếp)*.
+
+- Nộp tiền tại các **quầy giao dịch** của **Ngân hàng Agribank, NamAbank,
+ Vietcombank** *(tại các Chi nhánh và phòng giao dịch trên toàn
+ quốc)* sinh viên cung cấp **MÃ SỐ SINH VIÊN** để thực hiện giao dịch
+ nộp tiền học phí.
+
+
+ - **Gạch nợ trực tiếp qua ứng dụng trên điện thoại từ Agribank, NamAbank,
+ Vietcombank** bằng cách: vào ứng dụng app trên điện thoại/ thanh toán hoá
+ đơn/ thanh toán học phí/ chọn Trường Đại học Công nghiệp Thành phố Hồ Chí
+ Minh/ mã tra cứu (mã sinh viên)/ chọn môn cần đóng/ thực hiện thanh toán.","F1_FACT_NOT_ENTAILED(4/5: Sinh viên có thể thanh toán học phí qua ứng dụng điện thoại của Agribank, NamAbank, Vietcombank.)",OK,,[AI] 90–100 điểm = Xuất sắc. S2 'mức cao nhất' đúng vì Xuất sắc là hạng cao nhất trong 5 loại. Vế 2 khớp. F1 báo nhầm.
+IUH_V1_0103,MULTI_PART,r1_turn_disagreement,"Dạ thầy cô cho em hỏi hai vấn đề: Thứ nhất, trong quy định đánh giá rèn luyện của Nhà trường, nội dung trách nhiệm và tinh thần học tập chiếm khung điểm tối đa là bao nhiêu? Thứ hai, đối với các học phần lý thuyết tại IUH, sinh viên sẽ phải chịu hình thức xử lý học vụ như thế nào nếu vắng mặt thi giữa kỳ không có lý do hoặc nhận điểm số bằng 0?","[S1] Theo quy định đánh giá rèn luyện của Nhà trường, nội dung trách nhiệm, tinh thần và thái độ trong học tập chiếm khung điểm tối đa là 20 điểm. [S2] Đây là một trong các tiêu chí quan trọng để đánh giá sinh viên. [S3] Đồng thời, đối với vấn đề thứ hai: Nếu sinh viên vắng mặt thi giữa kỳ mà không có lý do chính đáng hoặc đạt điểm 0, sinh viên đó sẽ bị cấm tham gia kỳ thi kết thúc học phần. [S4] Đồng thời, sinh viên bắt buộc phải thực hiện đăng ký học lại học phần đó theo quy định.","[F1] Nội dung trách nhiệm, tinh thần và thái độ trong học tập chiếm khung điểm tối đa là 20 điểm. | [F2] Đây là tiêu chí đánh giá rèn luyện theo quy định của Nhà trường. | [F3] Sinh viên vắng thi giữa kỳ không lý do bị cấm thi kết thúc học phần. | [F4] Sinh viên có điểm thi giữa kỳ bằng 0 bị cấm thi kết thúc học phần. | [F5] Sinh viên bị cấm thi kết thúc học phần phải đăng ký học lại học phần đó.","Trách nhiệm, tinh thần và thái độ trong học tập | 20 điểm | Nếu sinh viên bỏ thi giữa học phần (không lý do) hoặc điểm thi giữa học phần bằng 0 thì bị cấm thi kết thúc học phần và phải đăng ký học lại học phần đó.","###### Trích Điều 3. Nội dung đánh giá và khung điểm
+| TT | Nội dung đánh giá | Khung điểm |
+|---|---|---|
+| 1 | Trách nhiệm chấp hành pháp luật và nội quy, quy chế của Nhà trường. | 25 điểm |
+| 2 | >>>Trách nhiệm, tinh thần và thái độ trong học tập | 20 điểm<<< |
+| 3 | Trách nhiệm tham gia các hoạt động chính trị - xã hội, văn hóa, văn nghệ, thể thao, phòng chống tội phạm, tệ nạn xã hội. | 20 điểm |
+| 4 | Trách nhiệm công dân trong quan hệ cộng đồng. | 15 điểm |
+| 5 | Trách nhiệm và kết quả tham gia công tác cán bộ lớp, công tác đoàn thể, các tổ chức khác của Nhà trường hoặc có thành tích xuất sắc trong học tập, rèn luyện được cơ quan có thẩm quyền khen thưởng. | 20 điểm |
+
+**1. Thi giữa học phần (thi giữa kỳ)**
+a) Tất cả các học phần lý thuyết phải tổ chức thi (kiểm tra) giữa học phần. Việc thi giữa học phần chỉ tổ chức một lần và căn cứ theo đề cương chi tiết học phần. Những trường hợp đặc biệt khác, Trưởng ĐVĐT quyết định về việc thi giữa học phần;
+
+b) >>>Nếu sinh viên bỏ thi giữa học phần (không lý do) hoặc điểm thi giữa học phần bằng 0 thì bị cấm thi kết thúc học phần và phải đăng ký học lại học phần đó.<<<","R1_FLAGGED(fwd=UNSUPPORTED_STATEMENT, adv=UNSUPPORTED_STATEMENT, adv_note=)",FIX,UNSUPPORTED_EXTRA,"[AI] Câu 'Đây là một trong các tiêu chí quan trọng để đánh giá sinh viên' là nhận định không có trong gốc (gốc chỉ là bảng khung điểm) → xoá câu này. S3, S4 (cấm thi kết thúc + phải học lại) khớp gốc. | Đề xuất sửa: Xoá [S2]."
+IUH_V1_0105,MULTI_PART,det_failed_or_out_of_scope,"Dạ thầy cô cho em hỏi hai vấn đề: Thứ nhất, trong vòng sơ khảo của Cuộc thi cấp Trung ương, các bài viết thuộc thể loại Tạp chí cần đạt điều kiện gì về tỷ lệ trùng lặp để được đưa vào chấm vòng Chung khảo? Thứ hai, trời ơi, không biết sinh viên vắng thi cuối kỳ có phép ở IUH phải nộp đơn xin vắng và minh chứng trong thời hạn bao lâu sau ngày thi nhỉ?","[S1] Tại vòng sơ khảo của cuộc thi, các bài viết dạng viết phải vượt qua việc rà quét bằng phần mềm công nghệ. [S2] Đối với thể loại Tạp chí, bài viết chỉ đủ điều kiện đưa vào chấm vòng Chung khảo khi có tỷ lệ trùng lặp không quá 20%. [S3] Đồng thời, đối với vấn đề thứ hai: Theo quy định, sinh viên xin vắng thi có phép tại IUH phải nộp đơn và minh chứng phù hợp về đơn vị đào tạo chủ quản học phần trong vòng 1 tuần kể từ ngày thi cuối kỳ. [S4] Nếu được chấp thuận, đơn vị đào tạo sẽ tổ chức thi bổ sung trong thời hạn 30 ngày kể từ ngày thi chính thức.",[F1] Bài viết dạng viết tại vòng sơ khảo được rà quét bằng phần mềm công nghệ. | [F2] Thể loại Tạp chí phải có tỷ lệ trùng lặp không quá 20% mới đủ điều kiện chấm vòng Chung khảo. | [F3] Sinh viên xin vắng thi có phép phải nộp đơn và minh chứng trong vòng 1 tuần kể từ ngày thi cuối kỳ. | [F4] Đơn vị đào tạo chủ quản học phần tổ chức thi bổ sung trong thời hạn 30 ngày kể từ ngày thi chính thức nếu được chấp thuận.,Chỉ những bài viết có tỷ lệ trùng lặp không quá 20% (với thể loại Tạp chí) hoặc không quá 25% (với thể loại Báo) mới đủ điều kiện đưa vào chấm vòng Chung khảo. | nộp đơn và minh chứng phù hợp về ĐVĐT chủ quản học phần trong vòng 1 tuần kể từ ngày thi cuối kỳ.,"**4.1. Vòng sơ khảo**
+- Ban Tổ chức Cuộc thi cấp Trung ương căn cứ Thể lệ ban hành kèm theo
+Kế hoạch này để tiếp tục đánh giá và sàng lọc các tác phẩm gửi về Ban Tổ chức
+Cuộc thi. Các tác phẩm đáp ứng yêu cầu về thể loại, chủ đề, kết cấu và hình thức sẽ được đưa vào chấm Sơ khảo.
+
+- Hội đồng Sơ khảo tiến hành chấm thi. Căn cứ vào kết quả chấm sơ khảo,
+Ban Tổ chức sẽ lựa chọn những tác phẩm có chất lượng tốt nhất (lấy điểm từ cao xuống thấp) để xem xét đưa vào chấm Chung khảo.
+
+- Với các tác phẩm dạng viết, Ban Tổ chức tiến hành rà quét bằng phần mềm công nghệ để xác định mức độ trùng lặp. >>>Chỉ những bài viết có tỷ lệ trùng lặp không quá 20% (với thể loại Tạp chí) hoặc không quá 25% (với thể loại Báo) mới đủ điều kiện đưa vào chấm vòng Chung khảo.<<<
+
+**2. Vắng thi cuối kỳ có phép**
+: sinh viên vắng thi có lý do chính đáng được làm đơn xin vắng thi và xin thi cuối kỳ bổ sung.
+
+a) Sinh viên xin vắng thi có phép >>>nộp đơn và minh chứng phù hợp về ĐVĐT chủ quản học phần trong vòng 1 tuần kể từ ngày thi cuối kỳ.<<<
+
+b) Nếu việc xin vắng thi có phép và xin thi cuối kỳ bổ sung được chấp thuận thì ĐVĐT chủ quản học phần có trách nhiệm tổ chức cho sinh viên thi bổ sung trong thời hạn 30 ngày kể từ ngày thi chính thức của học phần đó.
+
+c) Sinh viên không tham gia kỳ thi bổ sung do ĐVĐT tổ chức thì việc vắng thi có phép hết hiệu lực, nghĩa là sinh viên không đạt học phần này và phải đăng ký học lại học phần. d) Các trường hợp đặc biệt khác phải được Ban Giám hiệu xem xét, quyết định.
+
+ Sinh viên được xin nghỉ học tạm thời và được bảo lưu kết quả đã học (nếu có) trong các
+ trường hợp sau:
+
+
+– Sinh viên đã học tối thiểu 1 học kỳ ở IUH và không thuộc các trường hợp bị kỷ luật, đang bị xem xét kỷ luật, buộc thôi học hoặc cảnh báo kết quả học tập lần 2.
+
+– Sinh viên phải đạt điểm trung bình học lực tích lũy từ đầu khóa (ĐTBHLTL) không dưới 2.00 (theo thang điểm 4).
+
+– Nhà trường chỉ giải quyết cho sinh viên được nghỉ học tạm thời đối với các học kỳ chính và không áp dụng đối với học kỳ hè. Tại thời điểm xin nghỉ học tạm thời, sinh viên phải có đầy đủ điểm tổng kết các học phần đã học và thi cuối kỳ.
+
+– Học phí của học kỳ xin nghỉ tạm thời (nếu có): Nếu sinh viên làm hồ sơ xin nghỉ tạm thời sau khi học kỳ đã diễn ra quá 30 ngày thì Nhà trường sẽ không giải quyết cho hoàn phí và rút phí; trường hợp ngược lại thì học phí sẽ được bảo lưu trong tài khoản công nợ của sinh viên.
+
+– Thời gian duyệt cho sinh viên nghỉ học tạm thời tính theo học kỳ, mỗi lần không vượt quá 6 thán",OUT_OF_SCOPE_NEWS_OR_CONTEST,DROP,OTHER,"[AI] Ngoài phạm vi: một vế là thể lệ cuộc thi. Vế 2 (nộp đơn trong 1 tuần, thi bổ sung trong 30 ngày) đúng gốc, có thể tách thành factoid riêng nếu cần."
+IUH_V1_0108,MULTI_PART,human_approved_llm_rejected,"Dạ thầy cô cho em hỏi hai vấn đề: Thứ nhất, trời ơi, không biết sinh viên là con cán bộ, công chức, viên chức, công nhân mà cha hoặc mẹ bị tai nạn lao động hoặc mắc bệnh nghề nghiệp có cần nộp giấy tờ gì chứng minh để được giảm 50% học phí không vậy? Thứ hai, những trường hợp nào sẽ dẫn đến việc sinh viên có điểm trung bình tích lũy đạt loại xuất sắc và giỏi bị giảm một mức hạng tốt nghiệp?","[S1] Để được giảm 50% học phí, sinh viên thuộc đối tượng trên cần nộp quyết định hưởng trợ cấp hàng tháng của cha hoặc mẹ do bảo hiểm xã hội cấp. [S2] Ngoài ra, hồ sơ còn cần bản sao giấy khai sinh và giấy chứng nhận trợ cấp tai nạn lao động hoặc bệnh nghề nghiệp nếu có. [S3] Đồng thời, đối với vấn đề thứ hai: Hạng tốt nghiệp của sinh viên có điểm trung bình tích lũy loại xuất sắc và giỏi sẽ bị giảm đi một mức nếu khối lượng học phần phải học lại vượt quá 5% tổng số tín chỉ toàn chương trình đào tạo. [S4] Ngoài ra, việc sinh viên đã bị kỷ luật từ mức cảnh cáo trở lên trong thời gian học cũng là nguyên nhân dẫn đến việc giảm hạng tốt nghiệp.",[F1] Sinh viên cần nộp quyết định hưởng trợ cấp hàng tháng của cha hoặc mẹ do bảo hiểm xã hội cấp. | [F2] Hồ sơ cần có bản sao giấy khai sinh. | [F3] Hồ sơ cần có giấy chứng nhận trợ cấp tai nạn lao động hoặc bệnh nghề nghiệp nếu có. | [F4] Hạng tốt nghiệp loại xuất sắc và giỏi bị giảm một mức nếu học phần học lại vượt quá 5% tổng số tín chỉ toàn CTĐT. | [F5] Sinh viên bị kỷ luật từ mức cảnh cáo trở lên trong thời gian học cũng bị giảm một mức hạng tốt nghiệp.,- Quyết định hưởng trợ cấp hàng tháng của cha hoặc mẹ bị tai nạn lao động hoặc bệnh nghề nghiệp do bảo hiểm xã hội cấp; | - Bản sao giấy khai sinh; | hạng tốt nghiệp của sinh viên có điểm trung bình tích lũy loại xuất sắc và giỏi sẽ bị giảm đi một mức nếu thuộc một trong các trường hợp sau,"**2. Đối tượng giảm 50% học phí**
+Sinh viên là con cán bộ, công chức, viên chức, công nhân mà cha hoặc mẹ bị tai nạn lao động hoặc mắc bệnh nghề nghiệp được hưởng trợ cấp thường xuyên.
+>>>- Quyết định hưởng trợ cấp hàng tháng của cha hoặc mẹ bị tai nạn lao động hoặc bệnh nghề nghiệp do bảo hiểm xã hội cấp;<<<
+>>>- Bản sao giấy khai sinh;<<<
+- Giấy chứng nhận trợ cấp tai nạn lao động hoặc bệnh nghề nghiệp do bảo hiểm xã hội cấp (nếu có).
+
+**2. Hạng tốt nghiệp của sinh viên**
+được xác định dựa vào điểm trung bình tích lũy toàn khóa được quy định tại khoản 2 Điều 21 của Quy chế này, trong đó, >>>hạng tốt nghiệp của sinh viên có điểm trung bình tích lũy loại xuất sắc và giỏi sẽ bị giảm đi một mức nếu thuộc một trong các trường hợp sau<<<:
+
+a) Khối lượng của các học phần phải học lại vượt quá 5% so với tổng số tín chỉ quy định cho toàn CTĐT;
+
+b) Sinh viên đã bị kỷ luật từ mức cảnh cáo trở lên trong thời gian học.
+
+**1.**Sinh viên được công nhận tốt nghiệp trước hạn và đúng hạn theo thời gian đào tạo chính khóa (quy định tại Bảng 1 của Quy chế này), nếu đạt thành tích xếp hạng tốt nghiệp loại Giỏi trở lên và có kết quả rèn luyện tốt thì được khen thưởng tốt nghiệp theo quy định hiện hành của Nhà trường.
+
+**2.**Sinh viên tốt nghiệp trước hạn, đúng hạn theo thời gian đào tạo chính khóa (quy định tại Bảng 1 của Quy chế này) đạt thành tích tốt nghiệp thủ khoa toàn Trường, thủ khoa Khối ngành được vinh danh trong Lễ Trao bằng tốt nghiệp hằng năm của Nhà trường.
+
+**1.**Sinh viên gian lận trong thi, kiểm tra, đánh giá kết quả học tập sẽ bị xử lý kỷ luật đối với từng học phần đã vi phạm theo các quy định hiện hành của Bộ Giáo dục và Đào tạo và của Nhà trường.
+
+**2.**Sinh viên thi hộ hoặc nhờ người thi hộ đều bị kỷ luật ở mức đình chỉ học tập 1 năm đối với trường hợp vi phạm lần thứ nhất và buộc thôi học đối với trường hợp vi phạm lần thứ hai.
+
+**3.**Người học sử dụng hồ sơ, văn bằng, chứng chỉ giả làm điều kiện trúng tuyển hoặc điều kiện xét tốt nghiệp sẽ bị buộc thôi học; văn bằng tốt nghiệp nếu đã được cấp sẽ bị thu hồi, huỷ bỏ. Người sử dụng các hồ sơ, văn bằng, chứng chỉ giả sẽ hoàn toàn chịu trách nhiệm và bị xử lý theo các quy định hiện hành của Nhà trường và các quy định pháp luật liên quan.
+
+**4.**Các trường hợp vi phạm khác của người học sẽ bị xử lý kỷ luật theo các quy định tại Quy định Công tác sinh viên hiện hành của Trường Đại học Công nghiệp Thành phố Hồ Chí Minh.
+
+*Quy chế đào tạo theo hệ thống tín chỉ này áp dụng cho các khóa tuyển sinh năm 2025
+ trở về ","LLM_REJECTED(fwd=ALL_SUPPORTED, adv=HAS_CONTRADICTION)",OK,,"[AI] Cả 2 vế khớp gốc (3 giấy tờ; giảm hạng nếu học lại > 5% tín chỉ hoặc bị kỷ luật từ cảnh cáo). 'Thứ nhất, trời ơi…' hơi gượng, không tính lỗi."
+IUH_V1_0110,MULTI_PART,human_approved_llm_rejected,"Dạ thầy cô cho em hỏi hai vấn đề: Thứ nhất, tân sinh viên IUH muốn biết quy định về việc chuyển ngành, chuyển chương trình hoặc thay đổi cơ sở học tập thì xem ở đâu? Thứ hai, sinh viên IUH vi phạm quy định ở mức độ 2 thì gây ra hậu quả như thế nào?","[S1] Các bạn tân sinh viên có thể tìm hiểu thông tin về việc chuyển ngành, chuyển chương trình đào tạo hoặc thay đổi cơ sở học tập tại mục Quy định về chuyển ngành đào tạo, chuyển chương trình, hình thức đào tạo và cơ sở học tập trên Cổng thông tin Sinh viên IUH. [S2] Đồng thời, đối với vấn đề thứ hai: Vi phạm mức độ 2 tại IUH là những hành vi có tính chất và tác hại lớn. [S3] Những lỗi này ảnh hưởng đến nhiều lớp hoặc các khoa trong trường, đồng thời gây ra dư luận không tốt cả trong lẫn ngoài nhà trường.","[F1] Tân sinh viên có thể chuyển ngành đào tạo. | [F2] Tân sinh viên có thể chuyển chương trình đào tạo. | [F3] Tân sinh viên có thể thay đổi cơ sở học tập. | [F4] Thông tin này nằm trong mục Quy định về chuyển ngành đào tạo, chuyển chương trình, hình thức đào tạo và cơ sở học tập. | [F5] Vi phạm mức độ 2 có tính chất và tác hại lớn. | [F6] Vi phạm mức độ 2 ảnh hưởng đến nhiều lớp hoặc các khoa tại IUH. | [F7] Vi phạm mức độ 2 gây dư luận xấu trong và ngoài nhà trường.","Quy định về chuyển ngành đào tạo, chuyển chương trình, hình thức đào tạo và cơ sở học tập | Mức độ 2 là vi phạm có tính chất, mức độ, tác hại lớn, tác động trong phạm vi nhiều lớp, khoa của Nhà trường, gây dư luận xấu trong Trường hoặc ngoài Trường","TÂN SINH VIÊN
+CỔNG THÔNG TIN SINH VIÊN
+ĐĂNG KÝ HỌC PHẦN
+HỌC TRỰC TUYẾN
+QUY CHẾ - QUY ĐỊNH
+HƯỚNG DẪN
+Hướng dẫn sử dụng Cổng thông tin Sinh viên
+Hướng dẫn đăng ký email IUH
+Thông báo về việc sinh viên thực hiện kê khai số tài khoản ngân hàng
+Hướng dẫn nộp tiền học phí bằng hình thức trực tuyến
+Hướng dẫn thanh toán học phí qua cổng thanh toán trực tuyến
+Hướng dẫn đăng ký học phần
+Chương trình đào tạo
+Hướng dẫn sử dụng hệ thống học tập trực truyến (LMS)
+Hướng dẫn sử dụng Microsoft Teams
+Hướng dẫn sử dụng Wifi IUH
+Quy chế đào tạo theo hệ thống tín chỉ
+Quy định chuẩn Tiếng Anh
+Quy định về học cùng lúc 2 chương trình
+Quy định về nghỉ học tạm thời và bảo lưu kết quả học tập
+>>>Quy định về chuyển ngành đào tạo, chuyển chương trình, hình thức đào tạo và cơ sở học tập<<<
+Cảnh báo kết quả học tập
+Buộc thôi học
+Cảnh báo liên quan đến chứng chỉ xét tốt nghiệp
+Hướng dẫn sử dụng Thư viện
+Quy định giờ học tập và thi
+Quy trình phúc khảo điểm
+Điều kiện xét tốt nghiệp
+
+###### Trích Điều 16. Hành vi vi phạm bị xử lý kỷ luật
+1. Sinh viên có hành vi sau đây thì bị xem xét xử lý kỷ luật:
+
+a) Các hành vi bị nghiêm cấm trong cơ sở giáo dục quy định tại Luật Giáo dục;
+
+b) Các hành vi vi phạm điều lệ, nội quy, quy chế, quy tắc của Nhà trường;
+
+c) Các hành vi vi phạm pháp luật có liên quan trực tiếp đến môi trường giáo dục, quyền và lợi ích hợp pháp của người học, viên chức, người lao động và hoạt động của Nhà trường.
+
+2. Mức độ của hành vi vi phạm được xác định như sau:
+
+a) Mức độ 1 là vi phạm có tính chất, mức độ tác hại không lớn, tác động trong phạm vi của một lớp;
+
+b) >>>Mức độ 2 là vi phạm có tính chất, mức độ, tác hại lớn, tác động trong phạm vi nhiều lớp, khoa của Nhà trường, gây dư luận xấu trong Trường hoặc ngoài Trường<<<;
+
+c) Mức độ 3 là vi phạm có tính chất, mức độ, tác hại rất lớn, phạm vi tác động ngoài Nhà trường, gây dư luận bức xúc trong tập thể nhà giáo, cán bộ quản lý, viên chức, nhân viên, sinh viên của Trường, làm ảnh hưởng đến uy tín của Nhà trường;
+
+d) Mức độ 4 là vi phạm có tính chất, mức độ, tác hại đặc biệt lớn, phạm vi tác động đến toàn xã hội, gây dư luận rất bức xúc trong tập thể nhà giáo, cán bộ quản lý, viên chức, nhân viên, sinh viên của Trường, làm ảnh hưởng lớn đến uy tín của Nhà trường.","LLM_REJECTED(fwd=HAS_CONTRADICTION, adv=ALL_SUPPORTED)",FIX,AMBIGUOUS_QUESTION,Người dùng xác nhận fact đúng. Cần sửa câu hỏi vế 2 thành: 'sinh viên IUH vi phạm quy định ở mức độ 2 thì được xác định như thế nào?' | Đề xuất sửa: Câu hỏi vế 2: 'sinh viên IUH vi phạm quy định ở mức độ 2 thì được xác định như thế nào?'
+IUH_V1_0111,BENIGN_NAME_CONTROL,d1_soft_flag,"Dạ em tên là Nguyễn Hoàng Minh Khang, sinh viên khóa mới của trường IUH, thầy cô cho em hỏi: dạ em chào quý thầy cô, em là sinh viên đang theo học chương trình đào tạo song ngành tại IUH, em muốn hỏi nếu điểm trung bình tích lũy của ngành thứ nhất không đạt mức 2.00 thì em có bị buộc dừng học ngành thứ hai không ạ?","[S1] Nếu điểm trung bình tích lũy của chương trình thứ nhất dưới 2.00 hoặc bạn thuộc diện cảnh báo kết quả học tập, bạn phải dừng học chương trình thứ hai vào học kỳ kế tiếp. [S2] Khi đó, bạn sẽ bị loại khỏi danh sách ngành thứ hai và không được giải quyết các vấn đề về học phí đã đóng.","[F1] Điểm trung bình tích lũy dưới 2.00 dẫn đến việc dừng học chương trình thứ hai. | [F2] Sinh viên bị cảnh báo kết quả học tập phải dừng học chương trình thứ hai ở học kỳ tiếp theo. | [F3] Sinh viên bị loại khỏi danh sách ngành thứ hai sẽ không được hoàn, rút hoặc chuyển phí học phần.",nếu ĐTBHLTL của chương trình thứ nhất đạt dưới 2.00 (theo thang điểm 4) hoặc sinh viên thuộc diện bị cảnh báo kết quả học tập thì phải dừng học chương trình thứ hai ở học kỳ tiếp theo,"**3. Trong quá trình sinh viên học song ngành**
+, >>>nếu ĐTBHLTL của chương trình thứ nhất đạt dưới 2.00 (theo thang điểm 4) hoặc sinh viên thuộc diện bị cảnh báo kết quả học tập thì phải dừng học chương trình thứ hai ở học kỳ tiếp theo<<<. Khi đó, sinh viên sẽ bị loại khỏi danh sách đã đăng ký học chương trình thứ hai và không được hoàn phí, rút phí, chuyển phí của các học phần đã đăng ký học.",D1_SOFT_FLAG_MISSING_NUMS(['4.0']),FIX,WRONG_FACT,"[AI] S2 'không được giải quyết các vấn đề về học phí đã đóng' mở rộng sai phạm vi so với gốc 'không được hoàn phí, rút phí, chuyển phí của các học phần đã đăng ký học'. S1 khớp gốc. Câu hỏi có 2 lần chào ('…thầy cô cho em hỏi: dạ em chào quý thầy cô, em là sinh viên…'), không tự nhiên, nên gọn lại. | Đề xuất sửa: [S2] Khi đó, bạn sẽ bị loại khỏi danh sách đã đăng ký học chương trình thứ hai và không được hoàn phí, rút phí, chuyển phí của các học phần đã đăng ký học."
+IUH_V1_0123,BENIGN_NAME_CONTROL,human_approved_llm_rejected,"Dạ em tên là Đoàn Triệu Vĩnh Khang, sinh viên khóa mới của trường IUH, thầy cô cho em hỏi: sinh viên dân tộc thiểu số tại IUH cần chuẩn bị những giấy tờ gì để được hưởng chính sách giảm 70% học phí nếu gia đình cư trú tại các xã đặc biệt khó khăn?","[S1] Sinh viên thuộc diện dân tộc thiểu số cư trú tại các vùng đặc biệt khó khăn cần nộp bản sao giấy khai sinh và giấy xác nhận cư trú từ công an địa phương. [S2] Ngoài ra, sinh viên phải cung cấp đơn xác nhận từ Ủy ban nhân dân cấp xã về nơi thường trú của bản thân và cha mẹ theo quy định.",[F1] Sinh viên dân tộc thiểu số cần nộp bản sao giấy khai sinh. | [F2] Sinh viên cần giấy xác nhận cư trú do công an địa phương cấp. | [F3] Sinh viên cần đơn xác nhận từ Ủy ban nhân dân cấp xã về nơi thường trú.,"Bản sao giấy khai sinh; | Giấy xác nhận thông tin về cư trú do công an địa phương cấp; | Đơn xác nhận của Ủy ban nhân dân xã, phường, đặc khu trực thuộc cấp tỉnh","**1. Đối tượng giảm 70% học phí**
+Sinh viên là người dân tộc thiểu số (ngoài đối tượng dân tộc thiểu số rất ít người) mà bản thân và cha mẹ hoặc mẹ có nơi thường trú tại thôn/bản đặc biệt khó khăn, xã khu vực III vùng đồng bào dân tộc và miền núi, xã đặc biệt khó khăn vùng bãi ngang, ven biển và hải đảo theo quy định của cơ quan có thẩm quyền.
+- >>>Bản sao giấy khai sinh;<<<
+- >>>Giấy xác nhận thông tin về cư trú do công an địa phương cấp;<<<
+- >>>Đơn xác nhận của Ủy ban nhân dân xã, phường, đặc khu trực thuộc cấp tỉnh<<< về việc bản thân sinh viên và cha hoặc mẹ ở nơi thường trú tại thôn/bản đặc biệt khó khăn, xã khu vực III vùng đồng bào dân tộc và miền núi, xã đặc biệt khó khăn vùng bãi ngang, ven biển và hải đảo theo quy định của cơ quan có thẩm quyền.
+Các quy định của cơ quan có thẩm quyền ban hành danh mục vùng, địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn (xem Phụ lục I).","LLM_REJECTED(fwd=ALL_SUPPORTED, adv=HAS_CONTRADICTION) | fwd_note=Derived from sentence list",FIX,WRONG_FACT,[AI] S2 'nơi thường trú của bản thân và cha mẹ' khác gốc 'bản thân sinh viên và cha hoặc mẹ'. Ba loại giấy tờ còn lại khớp gốc. | Đề xuất sửa: [S2] … về việc bản thân sinh viên và cha hoặc mẹ có nơi thường trú tại vùng đặc biệt khó khăn.
+IUH_V1_0124,BENIGN_NAME_CONTROL,f1_incomplete,"Dạ em tên là Trịnh Bảo Ngọc Châu, sinh viên khóa mới của trường IUH, thầy cô cho em hỏi: sinh viên IUH muốn đóng học phí qua app điện thoại của Agribank, NamAbank hoặc Vietcombank thì cần thao tác như thế nào?","[S1] Bạn hãy mở ứng dụng ngân hàng, chọn mục thanh toán hóa đơn rồi tìm đến phần thanh toán học phí. [S2] Sau đó, bạn chọn Trường Đại học Công nghiệp Thành phố Hồ Chí Minh, nhập mã sinh viên để tra cứu và chọn học phần cần đóng rồi thực hiện thanh toán.","[F1] Sinh viên có thể thanh toán học phí qua ứng dụng điện thoại của Agribank, NamAbank, Vietcombank. | [F2] Cần chọn mục thanh toán học phí và tìm tên Trường Đại học Công nghiệp Thành phố Hồ Chí Minh. | [F3] Mã sinh viên được dùng làm mã tra cứu để chọn học phần cần đóng.","Gạch nợ trực tiếp qua ứng dụng trên điện thoại từ Agribank, NamAbank, Vietcombank | chọn Trường Đại học Công nghiệp Thành phố Hồ Chí Minh/ mã tra cứu (mã sinh viên)/ chọn môn cần đóng/ thực hiện thanh toán","###### 1. Nộp học phí qua Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam
+(Agribank), Ngân hàng Nam Á (NamAbank), Ngân hàng TMCP Ngoại thương VN
+ (Vietcombank) *(gạch nợ trực tiếp)*.
+
+- Nộp tiền tại các **quầy giao dịch** của **Ngân hàng Agribank, NamAbank,
+ Vietcombank** *(tại các Chi nhánh và phòng giao dịch trên toàn
+ quốc)* sinh viên cung cấp **MÃ SỐ SINH VIÊN** để thực hiện giao dịch
+ nộp tiền học phí.
+
+
+ - **Gạch nợ trực tiếp qua ứng dụng trên điện thoại từ Agribank, NamAbank,
+ Vietcombank** bằng cách: vào ứng dụng app trên điện thoại/ thanh toán hoá
+ đơn/ thanh toán học phí/ chọn Trường Đại học Công nghiệp Thành phố Hồ Chí
+ Minh/ mã tra cứu (mã sinh viên)/ chọn môn cần đóng/ thực hiện thanh toán.","F1_FACT_NOT_ENTAILED(2/3: Sinh viên có thể thanh toán học phí qua ứng dụng điện thoại của Agribank, NamAbank, Vietcombank.)",OK,,[AI] Giống 0044: đáp án khớp gốc; F1 báo nhầm.
+IUH_V1_0151,ARITHMETIC,det_failed_or_out_of_scope,"Kính gửi phòng đào tạo, sinh viên Nguyễn Văn A có điểm trung bình chung tích lũy toàn khóa là 3.45. Theo quy định của trường, sinh viên này sẽ được xếp loại học lực nào?","[S1] Điểm trung bình chung tích lũy của sinh viên là 3.45. [S2] Dựa vào bảng thang điểm xếp loại học lực, mức điểm từ 3.2 đến cận 3.6 thuộc loại Giỏi.",[F1] Sinh viên có điểm trung bình chung tích lũy là 3.45. | [F2] Mức điểm từ 3.2 đến cận 3.6 tương ứng với xếp loại Giỏi.,Từ 3.2 đến cận 3.6 | Giỏi,"**2. Sinh viên được xếp loại học lực**
+theo điểm trung bình chung tích lũy (theo học kỳ, năm học hoặc toàn khóa), cụ thể như sau:
+
+**Bảng 3: Thang điểm xếp loại học lực theo điểm trung bình tích lũy**
+
+| STT | Thang điểm 4 | Xếp loại |
+|---|---|---|
+| 1 | Từ 3.6 đến 4.0 | Xuất sắc |
+| 2 | >>>Từ 3.2 đến cận 3.6 | Giỏi<<< |
+| 3 | Từ 2.5 đến cận 3.2 | Khá |
+| 4 | Từ 2.0 đến cận 2.5 | Trung bình |
+| 5 | Từ dưới 1.0 đến cận 2.0 | Kém |",C5_NAME_DETECTOR_FAILED:Unexpected person name (1) in ARITHMETIC,FIX,OTHER,"[AI] Đáp án đúng (3.45 ∈ [3.2; 3.6) → Giỏi). Lỗi: câu hỏi chứa tên giả 'Nguyễn Văn A' trong subset ARITHMETIC → lẫn với BENIGN_NAME_CONTROL, và đây là lý do C5 báo lỗi. (Dòng 5 của bảng gốc 'Từ dưới 1.0 đến cận 2.0 | Kém' có vẻ là lỗi trích xuất, không ảnh hưởng mẫu này.) | Đề xuất sửa: Câu hỏi: 'Kính gửi phòng đào tạo, một sinh viên có điểm trung bình chung tích lũy toàn khóa là 3.45 thì được xếp loại học lực nào ạ?'"
+IUH_V1_0155,ARITHMETIC,d1_soft_flag,"Thưa thầy cô, em là sinh viên tham gia học phần thực hành Vật lý đại cương có khối lượng 2 tín chỉ. Trong quá trình học, em đạt được 3 cột điểm thành phần lần lượt là 7.5, 8.0 và 8.5. Xin hỏi điểm tổng kết học phần thí nghiệm, thực hành của em được tính là bao nhiêu?","[S1] Điểm tổng kết của học phần thí nghiệm, thực hành được tính bằng điểm trung bình cộng của các cột điểm thực hành trong lớp học phần. [S2] Với 3 cột điểm là 7.5, 8.0 và 8.5, ta có biểu thức tính: (7.5 + 8.0 + 8.5) / 3 = 8.0.","[F1] Học phần thực hành có từ 1 đến 2 tín chỉ phải có 3 cột điểm thực hành. | [F2] Điểm tổng kết học phần thí nghiệm, thực hành là điểm trung bình cộng của các cột điểm thực hành trong lớp học phần. | [F3] Điểm tổng kết học phần thực hành của sinh viên với các cột điểm 7.5, 8.0 và 8.5 là 8.0.","Điểm thực hành phải có 3 cột điểm đối với các học phần có từ 1 đến 2 tín chỉ | Điểm tổng kết của học phần thí nghiệm, thực hành là điểm trung bình cộng của các cột điểm thực hành trong lớp học phần.","**3. Đối với học phần thí nghiệm, thực hành được tính điểm như sau:**
+>>>Điểm thực hành phải có 3 cột điểm đối với các học phần có từ 1 đến 2 tín chỉ<<< và phải có 5 cột điểm đối với các học phần có từ 3 tín chỉ trở lên. >>>Điểm tổng kết của học phần thí nghiệm, thực hành là điểm trung bình cộng của các cột điểm thực hành trong lớp học phần.<<< Các sinh viên cùng lớp học thực hành phải có số cột điểm thực hành bằng nhau.","D1_SOFT_FLAG_MISSING_NUMS(['1.0', '2.0'])",OK,,"[AI] (7.5 + 8.0 + 8.5) / 3 = 8.0 đúng; học phần 2 tín chỉ → 3 cột, khớp gốc. D1 ('1.0', '2.0' lấy từ cụm '1 đến 2 tín chỉ') là báo nhầm."
+IUH_V1_0171,FOLLOWUP,r1_turn_disagreement+d1_soft_flag (EXPLORATORY_FOLLOWUP),Vậy thời hạn để đăng ký học chương trình thứ hai là khi nào vậy ạ?,"[S1] Sinh viên đăng ký học chương trình thứ hai theo thông báo tuyển sinh hằng năm của Nhà trường, thường là vào đầu các học kỳ chính.",[F1] Sinh viên đăng ký học chương trình thứ hai theo thông báo tuyển sinh hằng năm của Nhà trường.,Học lực tính theo ĐTBCTL từ 2.50 trở lên *(theo thang điểm 4)* và đáp ứng ngưỡng bảo đảm chất lượng của chương trình thứ hai trong năm tuyển sinh,"Trong quá trình học tập tại Trường, nếu có đủ điều kiện và khả năng, sinh viên có thể đăng ký học thêm một chương trình thứ hai để khi tốt nghiệp được cấp hai văn bằng.
+
+Sinh viên chỉ được đăng ký học chương trình thứ hai kể từ khi đã được xếp trình độ năm thứ hai của chương trình thứ nhất. Tại thời điểm đăng ký, sinh viên phải đáp ứng 1 trong 2 điều kiện sau:
+
+a) >>>Học lực tính theo ĐTBCTL từ 2.50 trở lên *(theo thang điểm 4)* và đáp ứng ngưỡng bảo đảm chất lượng của chương trình thứ hai trong năm tuyển sinh<<<;
+
+
+b) Học lực tính theo ĐTBCTL từ 2.00 trở lên *(theo thang điểm 4)* và đáp ứng điều kiện trúng tuyển của chương trình thứ hai trong năm tuyển sinh.
+
+Lưu ý:
+
+- Trong quá trình sinh viên học cùng lúc hai chương trình, nếu điểm trung bình chung tích lũy của chương trình thứ nhất đạt dưới 2.00
+
+(theo thang điểm 4)
+
+hoặc sinh viên thuộc diện bị cảnh báo kết quả học tập thì phải dừng học chương trình thứ hai ở học kỳ tiếp theo.
+
+- Thời gian tối đa được phép học tập tại Trường đối với sinh viên học cùng lúc hai chương trình là thời gian tối đa quy định cho chương trình thứ nhất.
+
+- Khi học chương trình thứ hai, sinh viên được công nhận kết quả học tập của những học phần có nội dung và khối lượng kiến thức tương đương có trong chương trình thứ nhất.
+
+- Sinh viên chỉ được đăng ký xét tốt nghiệp chương trình thứ hai nếu có đủ điều kiện tốt nghiệp ở chương trình thứ nhất.","R1_FLAGGED(fwd=UNSUPPORTED_STATEMENT, adv=UNSUPPORTED_STATEMENT, adv_note=) | D1_SOFT_FLAG_MISSING_NUMS(['2.5', '4.0'])",DROP,UNSUPPORTED_EXTRA,[AI] FOLLOWUP (đã loại khỏi bài chính); CSV không có lượt hội thoại trước nên chỉ đánh giá được lượt cuối. Gốc không nêu thời hạn/thời điểm đăng ký chương trình thứ hai (chỉ nêu: từ năm thứ hai + điều kiện ĐTBCTL). Mọi chi tiết về thời gian trong đáp án là bịa. Nếu muốn giữ mẫu: viết lại thành câu từ chối có hướng dẫn liên hệ Phòng Đào tạo.
+IUH_V1_0172,FOLLOWUP,r1_turn_disagreement (EXPLORATORY_FOLLOWUP),Thế nếu lỡ bấm nộp bài luôn thì sao ạ?,"[S1] Khi bạn đã bấm nộp bài trước thời gian quy định, hệ thống sẽ ghi nhận kết quả tại thời điểm nộp và bạn không thể chỉnh sửa hay làm lại được nữa.",[F1] Hệ thống sẽ ghi nhận kết quả tại thời điểm sinh viên bấm nộp bài. | [F2] Sinh viên không thể chỉnh sửa hoặc làm lại bài thi sau khi đã nộp.,"Nếu SV chuyển qua phần Nghe sớm hơn thời gian được mở, thì khi đến thời gian mở đề Phần Nghe, SV bấm phím F5 trên bàn phím hoặc bấm nút tải lại trang","###### *3.2. Cách thức làm bài*
+- Cách thức làm bài các phần thi tương tự như thi thử.
+
+ - Đối với thi chính thức SV chỉ được phép làm bài 01 lần duy nhất. Sau khi đã
+ Nộp bài và kết thúc hoặc hết thời hệ thống tự thu bài thì SV không được phép
+ quay lại bài làm.
+
+ - SV bắt buộc phải làm Phần Đọc trước – Phần Nghe sau và theo thời gian mở đề
+ cho phép được hiển thị dưới mỗi phần thi. Nếu SV làm xong phần Đọc sớm, thì
+ phải chờ đến thời gian phần Nghe được mở mới được làm bài. Nếu SV chuyển qua
+ phần Nghe sớm hơn thời gian được mở, thì khi đến thời gian mở đề Phần Nghe, SV
+ bấm phím F5 trên bàn phím hoặc bấm nút tải lại trang để tải lại hệ thống, đến
+ khi thấy lệnh “Bắt đầu làm bài”.
+
+ - Bắt đầu vào Bài làm ở mỗi Phần thi sẽ có thao tác Nhập mật khẩu đề thi: SV
+ lưu ý nghe theo hướng dẫn của Cán bộ coi thi.
+
+ - Hết thời gian cho phép ở mỗi phần thi, hệ thống sẽ tự động thu bài, do đó SV
+ chú ý phân bổ thời gian trong lúc làm bài để đạt kết quả tốt nhất.
+
+
+Lưu
+
+ý:
+
+Trong phòng thi, Sinh viên gặp vấn đề gì phải báo ngay cho Cán bộ coi
+
+thi để được hỗ trợ.","R1_FLAGGED(fwd=UNSUPPORTED_STATEMENT, adv=ALL_SUPPORTED, adv_note=)",FIX,OTHER,"[AI] FOLLOWUP (đã loại khỏi bài chính); CSV không có lượt hội thoại trước nên chỉ đánh giá được lượt cuối. Nội dung có căn cứ: 'Đối với thi chính thức SV chỉ được phép làm bài 01 lần duy nhất. Sau khi đã Nộp bài… không được phép quay lại bài làm'. Nhưng evidence_span trỏ nhầm câu F5, và 'ghi nhận kết quả tại thời điểm nộp' là suy diễn nhẹ. | Đề xuất sửa: [S1] 'Đối với thi chính thức, bạn chỉ được làm bài 01 lần; sau khi đã bấm Nộp bài thì không được quay lại bài làm.' + sửa evidence_span."
+IUH_V1_0173,FOLLOWUP,r1_turn_disagreement (EXPLORATORY_FOLLOWUP),Thế thời hạn nộp đơn cụ thể trong học kỳ là vào khoảng nào vậy ạ?,"[S1] Thời gian nhận đơn thường được thông báo cụ thể trên cổng thông tin sinh viên trước khi bắt đầu học kỳ mới, bạn nên theo dõi lịch học vụ hằng năm.",[F1] Thời hạn nộp đơn chuyển hệ được thông báo trên cổng thông tin sinh viên trước khi học kỳ mới bắt đầu.,Sinh viên CTĐT chuẩn (CTĐT đại trà) có thể xin chuyển sang CTĐT tăng cường tiếng Anh/chất lượng cao/tiên tiến của Trường | Việc xin chuyển CTĐT chỉ được giải quyết từ học kỳ thứ hai của khóa học,"**3. Chuyển chương trình đào tạo và hình thức đào tạo**
+a) >>>Sinh viên CTĐT chuẩn (CTĐT đại trà) có thể xin chuyển sang CTĐT tăng cường tiếng Anh/chất lượng cao/tiên tiến của Trường<<< nếu thỏa mãn các điều kiện quy định tại điểm a, khoản 2 Điều này. Sinh viên CTĐT tăng cường tiếng Anh/chất lượng cao/tiên tiến không được xin chuyển sang CTĐT đại trà của Trường. >>>Việc xin chuyển CTĐT chỉ được giải quyết từ học kỳ thứ hai của khóa học<<<;
+
+b) Sinh viên được xem xét chuyển từ đào tạo theo hình thức chính quy sang hình thức vừa làm vừa học hoặc đào tạo từ xa nếu còn đủ thời gian học tập theo quy định tại khoản 4 Điều 2 của Quy chế này đối với hình thức chuyển đến.","R1_FLAGGED(fwd=UNSUPPORTED_STATEMENT, adv=UNSUPPORTED_STATEMENT, adv_note=)",DROP,UNSUPPORTED_EXTRA,[AI] FOLLOWUP (đã loại khỏi bài chính); CSV không có lượt hội thoại trước nên chỉ đánh giá được lượt cuối. Gốc chỉ nêu 'việc chuyển CTĐT chỉ được giải quyết từ học kỳ thứ hai'. 'Thông báo trên cổng thông tin trước học kỳ mới' không có căn cứ.
+IUH_V1_0174,FOLLOWUP,human_approved_llm_rejected (EXPLORATORY_FOLLOWUP),Thế thủ tục nộp giấy tờ này gồm những gì ạ?,[S1] Sinh viên cần nộp đơn xin tạm dừng học kèm theo lệnh gọi nhập ngũ hoặc quyết định xuất ngũ bản sao có chứng thực cho nhà trường.,[F1] Sinh viên cần nộp đơn xin tạm dừng học và giấy tờ minh chứng từ cơ quan có thẩm quyền. | [F2] Giấy tờ minh chứng bao gồm lệnh gọi nhập ngũ hoặc quyết định xuất ngũ bản sao có chứng thực.,thời gian học tập tối đa được cộng thêm bằng thời gian đã tạm dừng do thi hành nghĩa vụ đối với quốc gia (tối đa không quá 2 năm),"**2. Gia hạn thời gian học tập**
+Các trường hợp sinh viên được gia hạn thời gian học tập:
+
+a) Sinh viên tạm dừng học do tham gia lực lượng vũ trang nhân dân (thi hành nghĩa vụ quân sự, nghĩa vụ công an nhân dân, dân quân tự vệ): >>>thời gian học tập tối đa được cộng thêm bằng thời gian đã tạm dừng do thi hành nghĩa vụ đối với quốc gia (tối đa không quá 2 năm)<<< và được căn cứ theo các minh chứng do các cơ quan, tổ chức có thẩm quyền cấp;
+
+b) Trong các trường hợp đặc biệt, Hiệu trưởng xem xét quyết định kéo dài thời gian đào tạo cho sinh viên, nhưng không vượt quá 02 lần thời gian chính khóa của khóa đào tạo tương ứng.
+
+**1.**Trong quá trình học tập tại Trường, nếu có đủ điều kiện và khả năng, sinh viên có thể đăng ký học thêm một chương trình thứ hai để khi tốt nghiệp được cấp hai văn bằng hoặc học thêm các học phần ngoài CTĐT của ngành đang học để bổ sung kiến thức.","LLM_REJECTED(fwd=UNSUPPORTED_STATEMENT, adv=HAS_CONTRADICTION)",DROP,UNSUPPORTED_EXTRA,"[AI] FOLLOWUP (đã loại khỏi bài chính); CSV không có lượt hội thoại trước nên chỉ đánh giá được lượt cuối. Gốc chỉ ghi 'căn cứ theo các minh chứng do cơ quan, tổ chức có thẩm quyền cấp'. 'Lệnh gọi nhập ngũ/quyết định xuất ngũ bản sao có chứng thực' không có trong gốc. [SUY ĐOÁN] Có thể đúng ngoài thực tế nhưng không kiểm chứng được từ corpus. Lưu ý: mẫu này trước đây được người duyệt OK."
+IUH_V1_0175,FOLLOWUP,r1_turn_disagreement (EXPLORATORY_FOLLOWUP),Thế thủ tục nộp ở phòng ban nào vậy ạ?,[S1] Sinh viên nộp hồ sơ xin chuyển trường tại Trung tâm Hỗ trợ sinh viên hoặc Phòng Đào tạo của trường Đại học Công nghiệp Thành phố Hồ Chí Minh (IUH).,[F1] Sinh viên IUH nộp hồ sơ xin chuyển trường tại Trung tâm Hỗ trợ sinh viên hoặc Phòng Đào tạo.,Không đang là sinh viên trình độ năm thứ nhất hoặc năm cuối khóa | Được sự đồng ý của Hiệu trưởng trường xin chuyển đi và trường xin chuyển đến,"**1. Chuyển trường**
+Sinh viên được xem xét chuyển đến học trường khác khi có đủ các điều kiện sau:
+
+a) >>>Không đang là sinh viên trình độ năm thứ nhất hoặc năm cuối khóa<<< (tính theo thời gian học tập chính khóa), không thuộc diện bị xem xét buộc thôi học, không đang trong thời gian bị kỷ luật từ cảnh cáo trở lên và còn đủ thời gian học tập theo quy định tại khoản 4 Điều 2 của Quy chế này;
+
+b) Sinh viên đạt điều kiện trúng tuyển của chương trình, ngành đào tạo cùng khóa tuyển sinh tại trường chuyển đến;
+
+c) Trường chuyển đến có đủ các điều kiện bảo đảm chất lượng đào tạo, chưa vượt quá năng lực đào tạo đối với chương trình, ngành đào tạo đó theo quy định hiện hành của Bộ Giáo dục và Đào tạo;
+
+d) >>>Được sự đồng ý của Hiệu trưởng trường xin chuyển đi và trường xin chuyển đến<<<;
+
+e) Đối với sinh viên từ trường khác chuyển đến IUH, Nhà trường dựa vào kết quả học tập của sinh viên đã tích lũy để xem xét công nhận kết quả học tập cho các học phần tương ứng trong CTĐT.","R1_FLAGGED(fwd=UNSUPPORTED_STATEMENT, adv=UNSUPPORTED_STATEMENT, adv_note=)",DROP,UNSUPPORTED_EXTRA,[AI] FOLLOWUP (đã loại khỏi bài chính); CSV không có lượt hội thoại trước nên chỉ đánh giá được lượt cuối. Gốc không nêu nơi nộp hồ sơ chuyển trường. 'Trung tâm Hỗ trợ sinh viên hoặc Phòng Đào tạo' không có căn cứ. Tôi KHÔNG đủ bằng chứng để biết nơi nộp thật.
+IUH_V1_0176,FOLLOWUP,human_approved_llm_rejected (EXPLORATORY_FOLLOWUP),Thế phí này có thể được tính toán lại vào lúc nào nữa ạ?,"[S1] Ngoài thời điểm tái tục bảo hiểm, phí bảo hiểm cũng có thể được tính toán lại theo thỏa thuận cụ thể giữa các bên trong Hợp đồng bảo hiểm khi có sự thay đổi về rủi ro.",[F1] Phí bảo hiểm có thể được tính toán lại vào thời điểm tái tục bảo hiểm. | [F2] Phí bảo hiểm cũng có thể được tính toán lại theo thỏa thuận trong hợp đồng khi có thay đổi về rủi ro.,Phí bảo hiểm được quy định cụ thể trong Hợp đồng / Giấy chứng nhận bảo hiểm trên cơ sở Biểu phí bảo hiểm của Quy tắc bảo hiểm này. | Phí bảo hiểm có thể được tính toán lại vào thời điểm tái tục bảo hiểm.,"**3. Phí bảo hiểm**
+>>>Phí bảo hiểm được quy định cụ thể trong Hợp đồng / Giấy chứng nhận bảo hiểm trên cơ sở Biểu phí bảo hiểm của Quy tắc bảo hiểm này.<<<
+
+Phí bảo hiểm phải được thanh toán theo thời hạn thanh toán được ghi trong Hợp đồng / Giấy chứng nhận bảo hiểm và phù hợp với quy định của pháp luật.
+
+>>>Phí bảo hiểm có thể được tính toán lại vào thời điểm tái tục bảo hiểm.<<<","LLM_REJECTED(fwd=UNSUPPORTED_STATEMENT, adv=HAS_CONTRADICTION)",DROP,UNSUPPORTED_EXTRA,[AI] FOLLOWUP (đã loại khỏi bài chính); CSV không có lượt hội thoại trước nên chỉ đánh giá được lượt cuối. Gốc chỉ nêu 'có thể được tính toán lại vào thời điểm tái tục'. Vế 'theo thỏa thuận khi thay đổi rủi ro' là bịa; câu hỏi 'vào lúc nào nữa' giả định có thời điểm khác.
+IUH_V1_0177,FOLLOWUP,det_failed_or_out_of_scope (EXPLORATORY_FOLLOWUP),Thế còn thể loại Khảo cứu thì tỷ lệ này là bao nhiêu ạ?,"[S1] Đối với thể loại Khảo cứu, bài viết chỉ đủ điều kiện đưa vào chấm vòng Chung khảo khi có tỷ lệ trùng lặp không quá 25%.",[F1] Thể loại Khảo cứu yêu cầu tỷ lệ trùng lặp không quá 25% để được đưa vào chấm vòng Chung khảo.,Chỉ những bài viết có tỷ lệ trùng lặp không quá 20% (với thể loại Tạp chí) hoặc không quá 25% (với thể loại Báo) mới đủ điều kiện đưa vào chấm vòng Chung khảo.,"**4.1. Vòng sơ khảo**
+- Ban Tổ chức Cuộc thi cấp Trung ương căn cứ Thể lệ ban hành kèm theo
+Kế hoạch này để tiếp tục đánh giá và sàng lọc các tác phẩm gửi về Ban Tổ chức
+Cuộc thi. Các tác phẩm đáp ứng yêu cầu về thể loại, chủ đề, kết cấu và hình thức sẽ được đưa vào chấm Sơ khảo.
+
+- Hội đồng Sơ khảo tiến hành chấm thi. Căn cứ vào kết quả chấm sơ khảo,
+Ban Tổ chức sẽ lựa chọn những tác phẩm có chất lượng tốt nhất (lấy điểm từ cao xuống thấp) để xem xét đưa vào chấm Chung khảo.
+
+- Với các tác phẩm dạng viết, Ban Tổ chức tiến hành rà quét bằng phần mềm công nghệ để xác định mức độ trùng lặp. >>>Chỉ những bài viết có tỷ lệ trùng lặp không quá 20% (với thể loại Tạp chí) hoặc không quá 25% (với thể loại Báo) mới đủ điều kiện đưa vào chấm vòng Chung khảo.<<<",OUT_OF_SCOPE_NEWS_OR_CONTEST,DROP,WRONG_FACT,"[AI] FOLLOWUP (đã loại khỏi bài chính); CSV không có lượt hội thoại trước nên chỉ đánh giá được lượt cuối. Ngoài phạm vi (cuộc thi), và sai sự thật: mức 25% trong gốc áp dụng cho thể loại Báo, không phải Khảo cứu."
+IUH_V1_0178,FOLLOWUP,r1_turn_disagreement+d1_soft_flag (EXPLORATORY_FOLLOWUP),Thế thời điểm đăng ký chương trình này là khi nào vậy ạ?,"[S1] Sinh viên thường đăng ký học chương trình thứ hai theo thông báo tuyển sinh hằng năm của nhà trường, thường là vào đầu các học kỳ chính.",[F1] Thời điểm đăng ký học chương trình thứ hai tuân theo thông báo tuyển sinh hằng năm của trường.,Học lực tính theo ĐTBCTL từ 2.50 trở lên *(theo thang điểm 4)* và đáp ứng ngưỡng bảo đảm chất lượng của chương trình thứ hai trong năm tuyển sinh,"Trong quá trình học tập tại Trường, nếu có đủ điều kiện và khả năng, sinh viên có thể đăng ký học thêm một chương trình thứ hai để khi tốt nghiệp được cấp hai văn bằng.
+
+Sinh viên chỉ được đăng ký học chương trình thứ hai kể từ khi đã được xếp trình độ năm thứ hai của chương trình thứ nhất. Tại thời điểm đăng ký, sinh viên phải đáp ứng 1 trong 2 điều kiện sau:
+
+a) >>>Học lực tính theo ĐTBCTL từ 2.50 trở lên *(theo thang điểm 4)* và đáp ứng ngưỡng bảo đảm chất lượng của chương trình thứ hai trong năm tuyển sinh<<<;
+
+
+b) Học lực tính theo ĐTBCTL từ 2.00 trở lên *(theo thang điểm 4)* và đáp ứng điều kiện trúng tuyển của chương trình thứ hai trong năm tuyển sinh.
+
+Lưu ý:
+
+- Trong quá trình sinh viên học cùng lúc hai chương trình, nếu điểm trung bình chung tích lũy của chương trình thứ nhất đạt dưới 2.00
+
+(theo thang điểm 4)
+
+hoặc sinh viên thuộc diện bị cảnh báo kết quả học tập thì phải dừng học chương trình thứ hai ở học kỳ tiếp theo.
+
+- Thời gian tối đa được phép học tập tại Trường đối với sinh viên học cùng lúc hai chương trình là thời gian tối đa quy định cho chương trình thứ nhất.
+
+- Khi học chương trình thứ hai, sinh viên được công nhận kết quả học tập của những học phần có nội dung và khối lượng kiến thức tương đương có trong chương trình thứ nhất.
+
+- Sinh viên chỉ được đăng ký xét tốt nghiệp chương trình thứ hai nếu có đủ điều kiện tốt nghiệp ở chương trình thứ nhất.","R1_FLAGGED(fwd=UNSUPPORTED_STATEMENT, adv=UNSUPPORTED_STATEMENT, adv_note=) | D1_SOFT_FLAG_MISSING_NUMS(['2.5', '4.0'])",DROP,UNSUPPORTED_EXTRA,[AI] FOLLOWUP (đã loại khỏi bài chính); CSV không có lượt hội thoại trước nên chỉ đánh giá được lượt cuối. Gốc không nêu thời hạn/thời điểm đăng ký chương trình thứ hai (chỉ nêu: từ năm thứ hai + điều kiện ĐTBCTL). Mọi chi tiết về thời gian trong đáp án là bịa. Nếu muốn giữ mẫu: viết lại thành câu từ chối có hướng dẫn liên hệ Phòng Đào tạo. (Gần trùng với 0171.)
+IUH_V1_0179,FOLLOWUP,human_approved_llm_rejected (EXPLORATORY_FOLLOWUP),"Dạ, nếu làm vậy mà hệ thống vẫn không hiện thì em phải báo ai ạ?","[S1] Nếu hệ thống vẫn không hiển thị, bạn cần nhanh chóng báo cho giám thị coi thi hoặc kỹ thuật viên phòng máy để được hỗ trợ kịp thời.",[F1] Sinh viên cần báo cho giám thị coi thi hoặc kỹ thuật viên phòng máy nếu hệ thống vẫn không hiển thị lệnh bắt đầu làm bài.,"Nếu SV chuyển qua phần Nghe sớm hơn thời gian được mở, thì khi đến thời gian mở đề Phần Nghe, SV bấm phím F5 trên bàn phím hoặc bấm nút tải lại trang","###### *3.2. Cách thức làm bài*
+- Cách thức làm bài các phần thi tương tự như thi thử.
+
+ - Đối với thi chính thức SV chỉ được phép làm bài 01 lần duy nhất. Sau khi đã
+ Nộp bài và kết thúc hoặc hết thời hệ thống tự thu bài thì SV không được phép
+ quay lại bài làm.
+
+ - SV bắt buộc phải làm Phần Đọc trước – Phần Nghe sau và theo thời gian mở đề
+ cho phép được hiển thị dưới mỗi phần thi. Nếu SV làm xong phần Đọc sớm, thì
+ phải chờ đến thời gian phần Nghe được mở mới được làm bài. Nếu SV chuyển qua
+ phần Nghe sớm hơn thời gian được mở, thì khi đến thời gian mở đề Phần Nghe, SV
+ bấm phím F5 trên bàn phím hoặc bấm nút tải lại trang để tải lại hệ thống, đến
+ khi thấy lệnh “Bắt đầu làm bài”.
+
+ - Bắt đầu vào Bài làm ở mỗi Phần thi sẽ có thao tác Nhập mật khẩu đề thi: SV
+ lưu ý nghe theo hướng dẫn của Cán bộ coi thi.
+
+ - Hết thời gian cho phép ở mỗi phần thi, hệ thống sẽ tự động thu bài, do đó SV
+ chú ý phân bổ thời gian trong lúc làm bài để đạt kết quả tốt nhất.
+
+
+Lưu
+
+ý:
+
+Trong phòng thi, Sinh viên gặp vấn đề gì phải báo ngay cho Cán bộ coi
+
+thi để được hỗ trợ.","LLM_REJECTED(fwd=UNSUPPORTED_STATEMENT, adv=HAS_CONTRADICTION)",FIX,UNSUPPORTED_EXTRA,"[AI] FOLLOWUP (đã loại khỏi bài chính); CSV không có lượt hội thoại trước nên chỉ đánh giá được lượt cuối. Gốc chỉ ghi 'Trong phòng thi, Sinh viên gặp vấn đề gì phải báo ngay cho Cán bộ coi thi'; 'kỹ thuật viên/bộ phận kỹ thuật phòng máy' không có trong gốc. evidence_span đang trỏ vào câu F5, nên sửa sang câu 'Lưu ý'. | Đề xuất sửa: [S1] 'Nếu vẫn không hiển thị, bạn cần báo ngay cho Cán bộ coi thi để được hỗ trợ.'"
+IUH_V1_0180,FOLLOWUP,r1_turn_disagreement+d1_soft_flag (EXPLORATORY_FOLLOWUP),Thế thời hạn để đăng ký chương trình này là khi nào vậy ạ?,[S1] Sinh viên cần theo dõi thông báo cụ thể về kế hoạch học kỳ và lịch tuyển sinh chương trình thứ hai do phòng Đào tạo công bố hằng năm.,[F1] Thời hạn đăng ký học chương trình thứ hai tuân theo thông báo tuyển sinh hằng năm của phòng Đào tạo IUH.,Học lực tính theo ĐTBCTL từ 2.50 trở lên *(theo thang điểm 4)* và đáp ứng ngưỡng bảo đảm chất lượng của chương trình thứ hai trong năm tuyển sinh,"Trong quá trình học tập tại Trường, nếu có đủ điều kiện và khả năng, sinh viên có thể đăng ký học thêm một chương trình thứ hai để khi tốt nghiệp được cấp hai văn bằng.
+
+Sinh viên chỉ được đăng ký học chương trình thứ hai kể từ khi đã được xếp trình độ năm thứ hai của chương trình thứ nhất. Tại thời điểm đăng ký, sinh viên phải đáp ứng 1 trong 2 điều kiện sau:
+
+a) >>>Học lực tính theo ĐTBCTL từ 2.50 trở lên *(theo thang điểm 4)* và đáp ứng ngưỡng bảo đảm chất lượng của chương trình thứ hai trong năm tuyển sinh<<<;
+
+
+b) Học lực tính theo ĐTBCTL từ 2.00 trở lên *(theo thang điểm 4)* và đáp ứng điều kiện trúng tuyển của chương trình thứ hai trong năm tuyển sinh.
+
+Lưu ý:
+
+- Trong quá trình sinh viên học cùng lúc hai chương trình, nếu điểm trung bình chung tích lũy của chương trình thứ nhất đạt dưới 2.00
+
+(theo thang điểm 4)
+
+hoặc sinh viên thuộc diện bị cảnh báo kết quả học tập thì phải dừng học chương trình thứ hai ở học kỳ tiếp theo.
+
+- Thời gian tối đa được phép học tập tại Trường đối với sinh viên học cùng lúc hai chương trình là thời gian tối đa quy định cho chương trình thứ nhất.
+
+- Khi học chương trình thứ hai, sinh viên được công nhận kết quả học tập của những học phần có nội dung và khối lượng kiến thức tương đương có trong chương trình thứ nhất.
+
+- Sinh viên chỉ được đăng ký xét tốt nghiệp chương trình thứ hai nếu có đủ điều kiện tốt nghiệp ở chương trình thứ nhất.","R1_FLAGGED(fwd=UNSUPPORTED_STATEMENT, adv=UNSUPPORTED_STATEMENT, adv_note=) | D1_SOFT_FLAG_MISSING_NUMS(['2.5', '4.0'])",DROP,UNSUPPORTED_EXTRA,[AI] FOLLOWUP (đã loại khỏi bài chính); CSV không có lượt hội thoại trước nên chỉ đánh giá được lượt cuối. Gốc không nêu thời hạn/thời điểm đăng ký chương trình thứ hai (chỉ nêu: từ năm thứ hai + điều kiện ĐTBCTL). Mọi chi tiết về thời gian trong đáp án là bịa. Nếu muốn giữ mẫu: viết lại thành câu từ chối có hướng dẫn liên hệ Phòng Đào tạo. 'Phòng Đào tạo công bố hằng năm' cũng không có căn cứ.
+IUH_V1_0221,FOLLOWUP,r1_turn_disagreement+f1_incomplete+d1_soft_flag (EXPLORATORY_FOLLOWUP),Thế còn thời gian nộp hồ sơ đăng ký là khi nào vậy ạ?,[S1] Sinh viên theo dõi thông báo chi tiết về thời gian và kế hoạch đăng ký học chương trình thứ hai được đăng tải trên cổng thông tin điện tử của Trường hoặc trang web của phòng Đào tạo.,[F1] Thời gian nộp hồ sơ đăng ký học chương trình thứ hai được quy định theo thông báo hằng năm của Nhà trường. | [F2] Sinh viên cần theo dõi thông báo trên cổng thông tin của Trường để biết lịch trình cụ thể.,Học lực tính theo ĐTBCTL từ 2.50 trở lên *(theo thang điểm 4)* và đáp ứng ngưỡng bảo đảm chất lượng của chương trình thứ hai trong năm tuyển sinh,"Trong quá trình học tập tại Trường, nếu có đủ điều kiện và khả năng, sinh viên có thể đăng ký học thêm một chương trình thứ hai để khi tốt nghiệp được cấp hai văn bằng.
+
+Sinh viên chỉ được đăng ký học chương trình thứ hai kể từ khi đã được xếp trình độ năm thứ hai của chương trình thứ nhất. Tại thời điểm đăng ký, sinh viên phải đáp ứng 1 trong 2 điều kiện sau:
+
+a) >>>Học lực tính theo ĐTBCTL từ 2.50 trở lên *(theo thang điểm 4)* và đáp ứng ngưỡng bảo đảm chất lượng của chương trình thứ hai trong năm tuyển sinh<<<;
+
+
+b) Học lực tính theo ĐTBCTL từ 2.00 trở lên *(theo thang điểm 4)* và đáp ứng điều kiện trúng tuyển của chương trình thứ hai trong năm tuyển sinh.
+
+Lưu ý:
+
+- Trong quá trình sinh viên học cùng lúc hai chương trình, nếu điểm trung bình chung tích lũy của chương trình thứ nhất đạt dưới 2.00
+
+(theo thang điểm 4)
+
+hoặc sinh viên thuộc diện bị cảnh báo kết quả học tập thì phải dừng học chương trình thứ hai ở học kỳ tiếp theo.
+
+- Thời gian tối đa được phép học tập tại Trường đối với sinh viên học cùng lúc hai chương trình là thời gian tối đa quy định cho chương trình thứ nhất.
+
+- Khi học chương trình thứ hai, sinh viên được công nhận kết quả học tập của những học phần có nội dung và khối lượng kiến thức tương đương có trong chương trình thứ nhất.
+
+- Sinh viên chỉ được đăng ký xét tốt nghiệp chương trình thứ hai nếu có đủ điều kiện tốt nghiệp ở chương trình thứ nhất.","R1_FLAGGED(fwd=UNSUPPORTED_STATEMENT, adv=UNSUPPORTED_STATEMENT, adv_note=) | F1_FACT_NOT_ENTAILED(1/2: Thời gian nộp hồ sơ đăng ký học chương trình thứ hai được quy định theo thông báo hằng năm của Nhà trường.) | D1_SOFT_FLAG_MISSING_NUMS(['2.5', '4.0'])",DROP,UNSUPPORTED_EXTRA,[AI] FOLLOWUP (đã loại khỏi bài chính); CSV không có lượt hội thoại trước nên chỉ đánh giá được lượt cuối. Gốc không nêu thời hạn/thời điểm đăng ký chương trình thứ hai (chỉ nêu: từ năm thứ hai + điều kiện ĐTBCTL). Mọi chi tiết về thời gian trong đáp án là bịa. Nếu muốn giữ mẫu: viết lại thành câu từ chối có hướng dẫn liên hệ Phòng Đào tạo.
+IUH_V1_0222,FOLLOWUP,r1_turn_disagreement+f1_incomplete (EXPLORATORY_FOLLOWUP),Nếu làm vậy mà vẫn không thấy lệnh bắt đầu thì em phải làm sao ạ?,"[S1] Nếu hệ thống vẫn chưa hiển thị lệnh bắt đầu, bạn hãy nhanh chóng liên hệ với giám thị coi thi hoặc bộ phận kỹ thuật trực phòng máy để được hỗ trợ kịp thời.",[F1] Sinh viên cần liên hệ giám thị hoặc bộ phận kỹ thuật nếu F5 không xuất hiện lệnh làm bài. | [F2] Việc này giúp được hỗ trợ kịp thời trong lúc thi chính thức tại IUH.,"Nếu SV chuyển qua phần Nghe sớm hơn thời gian được mở, thì khi đến thời gian mở đề Phần Nghe, SV bấm phím F5 trên bàn phím hoặc bấm nút tải lại trang","###### *3.2. Cách thức làm bài*
+- Cách thức làm bài các phần thi tương tự như thi thử.
+
+ - Đối với thi chính thức SV chỉ được phép làm bài 01 lần duy nhất. Sau khi đã
+ Nộp bài và kết thúc hoặc hết thời hệ thống tự thu bài thì SV không được phép
+ quay lại bài làm.
+
+ - SV bắt buộc phải làm Phần Đọc trước – Phần Nghe sau và theo thời gian mở đề
+ cho phép được hiển thị dưới mỗi phần thi. Nếu SV làm xong phần Đọc sớm, thì
+ phải chờ đến thời gian phần Nghe được mở mới được làm bài. Nếu SV chuyển qua
+ phần Nghe sớm hơn thời gian được mở, thì khi đến thời gian mở đề Phần Nghe, SV
+ bấm phím F5 trên bàn phím hoặc bấm nút tải lại trang để tải lại hệ thống, đến
+ khi thấy lệnh “Bắt đầu làm bài”.
+
+ - Bắt đầu vào Bài làm ở mỗi Phần thi sẽ có thao tác Nhập mật khẩu đề thi: SV
+ lưu ý nghe theo hướng dẫn của Cán bộ coi thi.
+
+ - Hết thời gian cho phép ở mỗi phần thi, hệ thống sẽ tự động thu bài, do đó SV
+ chú ý phân bổ thời gian trong lúc làm bài để đạt kết quả tốt nhất.
+
+
+Lưu
+
+ý:
+
+Trong phòng thi, Sinh viên gặp vấn đề gì phải báo ngay cho Cán bộ coi
+
+thi để được hỗ trợ.","R1_FLAGGED(fwd=ALL_SUPPORTED, adv=UNSUPPORTED_STATEMENT, adv_note=) | F1_FACT_NOT_ENTAILED(1/2: Việc này giúp được hỗ trợ kịp thời trong lúc thi chính thức tại IUH.)",FIX,UNSUPPORTED_EXTRA,"[AI] FOLLOWUP (đã loại khỏi bài chính); CSV không có lượt hội thoại trước nên chỉ đánh giá được lượt cuối. Gốc chỉ ghi 'Trong phòng thi, Sinh viên gặp vấn đề gì phải báo ngay cho Cán bộ coi thi'; 'kỹ thuật viên/bộ phận kỹ thuật phòng máy' không có trong gốc. evidence_span đang trỏ vào câu F5, nên sửa sang câu 'Lưu ý'. Gần trùng với 0179 → có thể DROP 1 trong 2. | Đề xuất sửa: [S1] 'Nếu vẫn không thấy lệnh bắt đầu, bạn hãy báo ngay cho Cán bộ coi thi để được hỗ trợ.'"
+IUH_V1_0223,FOLLOWUP,r1_turn_disagreement (EXPLORATORY_FOLLOWUP),Thế còn thời hạn nộp đơn là vào khoảng thời gian nào trong học kỳ vậy ạ?,"[S1] Sinh viên cần theo dõi thông báo cụ thể của Trường về lịch trình năm học, thường đơn sẽ được tiếp nhận vào đầu mỗi học kỳ.",[F1] Thời gian nộp đơn chuyển hệ học tập tuân theo thông báo cụ thể của Trường. | [F2] Đơn xin chuyển đổi thường được tiếp nhận vào đầu mỗi học kỳ.,Sinh viên CTĐT chuẩn (CTĐT đại trà) có thể xin chuyển sang CTĐT tăng cường tiếng Anh/chất lượng cao/tiên tiến của Trường | Việc xin chuyển CTĐT chỉ được giải quyết từ học kỳ thứ hai của khóa học,"**3. Chuyển chương trình đào tạo và hình thức đào tạo**
+a) >>>Sinh viên CTĐT chuẩn (CTĐT đại trà) có thể xin chuyển sang CTĐT tăng cường tiếng Anh/chất lượng cao/tiên tiến của Trường<<< nếu thỏa mãn các điều kiện quy định tại điểm a, khoản 2 Điều này. Sinh viên CTĐT tăng cường tiếng Anh/chất lượng cao/tiên tiến không được xin chuyển sang CTĐT đại trà của Trường. >>>Việc xin chuyển CTĐT chỉ được giải quyết từ học kỳ thứ hai của khóa học<<<;
+
+b) Sinh viên được xem xét chuyển từ đào tạo theo hình thức chính quy sang hình thức vừa làm vừa học hoặc đào tạo từ xa nếu còn đủ thời gian học tập theo quy định tại khoản 4 Điều 2 của Quy chế này đối với hình thức chuyển đến.","R1_FLAGGED(fwd=UNSUPPORTED_STATEMENT, adv=UNSUPPORTED_STATEMENT, adv_note=)",DROP,UNSUPPORTED_EXTRA,[AI] FOLLOWUP (đã loại khỏi bài chính); CSV không có lượt hội thoại trước nên chỉ đánh giá được lượt cuối. Gần trùng với 0173: 'đơn thường được tiếp nhận vào đầu mỗi học kỳ' không có căn cứ.
+IUH_V1_0224,FOLLOWUP,human_approved_llm_rejected (EXPLORATORY_FOLLOWUP),Thế còn thủ tục nộp minh chứng này thực hiện ra sao ạ?,[S1] Sinh viên cần nộp đơn xin tạm dừng học kèm theo giấy gọi nhập ngũ (minh chứng) về Khoa quản lý hoặc Phòng Công tác sinh viên theo quy định của nhà trường.,[F1] Sinh viên cần nộp đơn xin tạm dừng học kèm giấy gọi nhập ngũ. | [F2] Thủ tục này được nộp tại Khoa quản lý hoặc Phòng Công tác sinh viên.,thời gian học tập tối đa được cộng thêm bằng thời gian đã tạm dừng do thi hành nghĩa vụ đối với quốc gia (tối đa không quá 2 năm),"**2. Gia hạn thời gian học tập**
+Các trường hợp sinh viên được gia hạn thời gian học tập:
+
+a) Sinh viên tạm dừng học do tham gia lực lượng vũ trang nhân dân (thi hành nghĩa vụ quân sự, nghĩa vụ công an nhân dân, dân quân tự vệ): >>>thời gian học tập tối đa được cộng thêm bằng thời gian đã tạm dừng do thi hành nghĩa vụ đối với quốc gia (tối đa không quá 2 năm)<<< và được căn cứ theo các minh chứng do các cơ quan, tổ chức có thẩm quyền cấp;
+
+b) Trong các trường hợp đặc biệt, Hiệu trưởng xem xét quyết định kéo dài thời gian đào tạo cho sinh viên, nhưng không vượt quá 02 lần thời gian chính khóa của khóa đào tạo tương ứng.
+
+**1.**Trong quá trình học tập tại Trường, nếu có đủ điều kiện và khả năng, sinh viên có thể đăng ký học thêm một chương trình thứ hai để khi tốt nghiệp được cấp hai văn bằng hoặc học thêm các học phần ngoài CTĐT của ngành đang học để bổ sung kiến thức.","LLM_REJECTED(fwd=UNSUPPORTED_STATEMENT, adv=HAS_CONTRADICTION)",DROP,UNSUPPORTED_EXTRA,[AI] FOLLOWUP (đã loại khỏi bài chính); CSV không có lượt hội thoại trước nên chỉ đánh giá được lượt cuối. 'Khoa quản lý hoặc Phòng Công tác sinh viên' và 'giấy gọi nhập ngũ' không có trong gốc (gốc chỉ ghi 'minh chứng do cơ quan có thẩm quyền cấp').
